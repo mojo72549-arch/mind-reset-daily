@@ -1,0 +1,139 @@
+{
+  "passed": true,
+  "human_review_allowed": true,
+  "quality_gates_weakened": false,
+  "visual_review": {
+    "passed": true,
+    "scenes": [
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "visual": "clocks",
+        "caption": "Zwei richtige Uhren. Zwei Zeiten.",
+        "final_export_checked": true,
+        "scene_export_sha256": "0b983dbba81e7b4d605a93483a4c7a1a4017ad9e9c0f4dcbd1b3f960307185d4"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "visual": "sun",
+        "caption": "Ortszeit folgt dem Sonnenstand",
+        "final_export_checked": true,
+        "scene_export_sha256": "01813cbaf491c9ff401041991f2a8e5f2b9c549aab1e6faea755e546b04475cc"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "visual": "route",
+        "caption": "Schnellere Reisen verbinden Orte",
+        "final_export_checked": true,
+        "scene_export_sha256": "b15802313c6b425b2f15e70ce25e5d2643fc5350b0987d7d85562d387c019ee5"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "visual": "railway",
+        "caption": "Ein Fahrplan braucht eine gemeinsame Zeit",
+        "replaced_failed_stock_export": {
+          "source": "pexels",
+          "asset_id": 14536989,
+          "scene_export_sha256": "eee3fd922ddde3d45b7bebf2e33c6950a6eed0e95ea08664ae23e6321c9543ee",
+          "failure_code": "STORY_STOCK_SUBJECT_MISMATCH"
+        },
+        "final_export_checked": true,
+        "scene_export_sha256": "9a4082f70ee166837b8513ad17803f859072d23f29508381b0861d07a2b1c383"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "visual": "route",
+        "caption": "Eine gemeinsame Zeit für die Strecke",
+        "final_export_checked": true,
+        "scene_export_sha256": "25406032a6a81f2418d1b808dc0cf13ad89382525ea105d13e2a3f0520dd7513"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "visual": "clocks",
+        "caption": "Verschiedene Bahnzeiten treffen aufeinander",
+        "final_export_checked": true,
+        "scene_export_sha256": "380ad3328116c8f1deab7f5f0c1ca6ea880be86df3a5af32d63f4ecc892a6088"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "visual": "document",
+        "caption": "1. April 1893",
+        "final_export_checked": true,
+        "scene_export_sha256": "e80457541c008f1ed75c2f4d54ed06f4af99d0f84fd11e8c1be64912c6d6b4b4"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "visual": "timeline",
+        "caption": "Ein gemeinsamer Bezug für Deutschland",
+        "final_export_checked": true,
+        "scene_export_sha256": "14768cb3f277e0afb711bd35ea6a224e347689b09147f870323b0a9fddf4c508"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "visual": "clocks",
+        "caption": "Das Netz braucht Abstimmung",
+        "final_export_checked": true,
+        "scene_export_sha256": "9a2441510a794094db24ee5f48768d2ddc71acd2476cee060fa20cf30547d545"
+      },
+      {
+        "source": "pexels",
+        "asset_id": 35743550,
+        "source_url": "https://www.pexels.com/video/monochrome-empty-train-platform-scene-35743550/",
+        "creator": "Reyhan  🖤",
+        "illustration": true,
+        "sha256": "62dd56e2552f53dada660046037afaf07feadb6ecbac6275278f017925504c01",
+        "passed": true,
+        "subject_audit": {
+          "passed": true,
+          "model": "openai/clip-vit-base-patch32",
+          "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+          "tested_subject": "A real railway station with tracks or a passenger train.",
+          "margins": [
+            6.037145614624023,
+            4.539407730102539,
+            5.1629791259765625
+          ]
+        },
+        "export_subject_audit": {
+          "passed": true,
+          "model": "openai/clip-vit-base-patch32",
+          "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+          "tested_subject": "A real railway station with tracks or a passenger train.",
+          "margins": [
+            6.566141128540039,
+            4.365392684936523,
+            5.23750114440918
+          ]
+        },
+        "final_export_checked": true,
+        "scene_export_sha256": "29772557ba33b9829880bac127ec17ac44e2aca5a06a6c107461b5dc47dcb9b2"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "visual": "clocks",
+        "caption": "Welche Geschichte interessiert dich?",
+        "final_export_checked": true,
+        "scene_export_sha256": "0ee6fbcbb53a1e2ff1f2e689999781f2e161c293349a6f3d3c9b2f798ea6bd1b"
+      }
+    ]
+  },
+  "audio_reports": {
+    "youtube_shorts": {
+      "passed": true,
+      "postmux_checked": true
+    },
+    "tiktok": {
+      "passed": true,
+      "postmux_checked": true
+    }
+  }
+}

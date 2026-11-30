@@ -1,0 +1,3776 @@
+{
+  "audio_assembly": {
+    "method": "single_pcm_stream_before_one_aac_encode",
+    "sample_rate": 24000,
+    "sha256": "c1f5d96528854ec77ac9fde6cbca12ae8b05bf12456badc7855eb27c226f4edd",
+    "scenes": [
+      {
+        "scene_id": "frage",
+        "source_audio_sha256": "b87b4dff64bd0552d7aafc28a9053c29ce474f52fd0663f7b159da2665ae11b2",
+        "source_frames": 247927,
+        "head_frames": 4800,
+        "tail_frames": 2273,
+        "total_frames": 255000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "sonne",
+        "source_audio_sha256": "2ab0ebc35482cadef0580278e0f3df262f3682fb69d87244a2a576c7a82666fd",
+        "source_frames": 209463,
+        "head_frames": 4800,
+        "tail_frames": 2737,
+        "total_frames": 217000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "reisen",
+        "source_audio_sha256": "d51620b9eefbd602dffbc6afd3adf39c50db30fe2849bd4c93b6e7ff1e3491a8",
+        "source_frames": 213617,
+        "head_frames": 4800,
+        "tail_frames": 2583,
+        "total_frames": 221000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "fahrplan",
+        "source_audio_sha256": "437a4a7b8fa829807cc96e531182035cf52a7ee95eae255bc71172538a8910fd",
+        "source_frames": 221925,
+        "head_frames": 4800,
+        "tail_frames": 2275,
+        "total_frames": 229000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "bahnzeit",
+        "source_audio_sha256": "0963b4c542465cf4fc69ac01f914a933bb5e23a61f6795a934326dbceed3d1a8",
+        "source_frames": 277044,
+        "head_frames": 4800,
+        "tail_frames": 2156,
+        "total_frames": 284000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "grenzen",
+        "source_audio_sha256": "3691ec1fc1c8c6f723a49a7feac3d8bc891fafd869bd3f3f79d7bcb894c51153",
+        "source_frames": 258312,
+        "head_frames": 4800,
+        "tail_frames": 2888,
+        "total_frames": 266000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "gesetz",
+        "source_audio_sha256": "9d63ee280fe967524c574d92b7f2f9981cd7dc646556ee84265190b71178d9d4",
+        "source_frames": 228156,
+        "head_frames": 4800,
+        "tail_frames": 2044,
+        "total_frames": 235000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "meridian",
+        "source_audio_sha256": "933ee64fb64f8d253195698a6261b9db48312ebe73c6929866229e36081033cd",
+        "source_frames": 245850,
+        "head_frames": 4800,
+        "tail_frames": 2350,
+        "total_frames": 253000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "erklaerung",
+        "source_audio_sha256": "82352615ecfe1c043072306837f86cdb30d942400658aaa2857aa3e7c3ea9a76",
+        "source_frames": 282237,
+        "head_frames": 4800,
+        "tail_frames": 1963,
+        "total_frames": 289000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "heute",
+        "source_audio_sha256": "13e39d095cbb2f7dc2f11f4a2dc337781139251905e0a6f4bf50aa01d4d093ff",
+        "source_frames": 250004,
+        "head_frames": 4800,
+        "tail_frames": 2196,
+        "total_frames": 257000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "schluss",
+        "source_audio_sha256": "a906d12ebc80b3c4d4ed9b652489fe1a4fc927100304d4041e155cb9f2847b2d",
+        "source_frames": 174075,
+        "head_frames": 4800,
+        "tail_frames": 2125,
+        "total_frames": 181000,
+        "all_source_samples_preserved": true
+      }
+    ]
+  },
+  "plan_sha256": "aa7e4444175e7d565dfbae2314e827115753cdd5f9818279607f3e92d8e85e8a",
+  "source_context_sha256": "22bb047978b6244159046f64333d8c6921dcbc1ad3ed4526004d1d9d434f4fe4",
+  "masters": {
+    "youtube_shorts": {
+      "sha256": "58c9c766187aefec2c998d2ec0ddac7de9b4b569aada6ad2aa72940cdb595a6a",
+      "postmux_checked": true,
+      "audio_sha256": "0be4a109235402eeabfd884621a5c1959633ce493141222729e2aa46c9e50bf4",
+      "scenes": [
+        {
+          "scene_id": "frage",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "clocks",
+            "caption": "Zwei richtige Uhren. Zwei Zeiten.",
+            "final_export_checked": true,
+            "scene_export_sha256": "0b983dbba81e7b4d605a93483a4c7a1a4017ad9e9c0f4dcbd1b3f960307185d4"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9886363636363636,
+            "transcript": " Stell dir vor, du kommst pünktlich zum Bahnhof, deine Uhr stimmt, die Uhr am Weiß stimmt  auch.  Trotzdem zeigen beide unterschiedliche Zeiten.  Wie soll da ein Fahrplan funktionieren?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "3643b255e70d001da16f7cc7bcc232822592a7118c8a0845638bdc94e4dbc884",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "314e339680accb0ca82b7c5cb1fc5fe950b552df53ddfa9b90d500f94ed73dda",
+            "recognition": {
+              "text": " Stell dir vor, du kommst pünktlich zum Bahnhof, deine Uhr stimmt, die Uhr am Weiß stimmt  auch.  Trotzdem zeigen beide unterschiedliche Zeiten.  Wie soll da ein Fahrplan funktionieren?",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.7,
+                  "text": " Stell dir vor, du kommst pünktlich zum Bahnhof, deine Uhr stimmt, die Uhr am Weiß stimmt",
+                  "words": [
+                    {
+                      "word": " Stell",
+                      "start": 0.0,
+                      "end": 0.54
+                    },
+                    {
+                      "word": " dir",
+                      "start": 0.54,
+                      "end": 0.68
+                    },
+                    {
+                      "word": " vor,",
+                      "start": 0.68,
+                      "end": 0.92
+                    },
+                    {
+                      "word": " du",
+                      "start": 1.0,
+                      "end": 1.06
+                    },
+                    {
+                      "word": " kommst",
+                      "start": 1.06,
+                      "end": 1.34
+                    },
+                    {
+                      "word": " pünktlich",
+                      "start": 1.34,
+                      "end": 1.7
+                    },
+                    {
+                      "word": " zum",
+                      "start": 1.7,
+                      "end": 1.86
+                    },
+                    {
+                      "word": " Bahnhof,",
+                      "start": 1.86,
+                      "end": 2.32
+                    },
+                    {
+                      "word": " deine",
+                      "start": 2.56,
+                      "end": 2.7
+                    },
+                    {
+                      "word": " Uhr",
+                      "start": 2.7,
+                      "end": 2.9
+                    },
+                    {
+                      "word": " stimmt,",
+                      "start": 2.9,
+                      "end": 3.24
+                    },
+                    {
+                      "word": " die",
+                      "start": 3.58,
+                      "end": 3.72
+                    },
+                    {
+                      "word": " Uhr",
+                      "start": 3.72,
+                      "end": 3.9
+                    },
+                    {
+                      "word": " am",
+                      "start": 3.9,
+                      "end": 4.14
+                    },
+                    {
+                      "word": " Weiß",
+                      "start": 4.14,
+                      "end": 4.38
+                    },
+                    {
+                      "word": " stimmt",
+                      "start": 4.38,
+                      "end": 4.7
+                    }
+                  ]
+                },
+                {
+                  "start": 4.7,
+                  "end": 5.1,
+                  "text": " auch.",
+                  "words": [
+                    {
+                      "word": " auch.",
+                      "start": 4.7,
+                      "end": 5.1
+                    }
+                  ]
+                },
+                {
+                  "start": 5.36,
+                  "end": 7.52,
+                  "text": " Trotzdem zeigen beide unterschiedliche Zeiten.",
+                  "words": [
+                    {
+                      "word": " Trotzdem",
+                      "start": 5.36,
+                      "end": 5.76
+                    },
+                    {
+                      "word": " zeigen",
+                      "start": 5.76,
+                      "end": 6.14
+                    },
+                    {
+                      "word": " beide",
+                      "start": 6.14,
+                      "end": 6.5
+                    },
+                    {
+                      "word": " unterschiedliche",
+                      "start": 6.5,
+                      "end": 7.16
+                    },
+                    {
+                      "word": " Zeiten.",
+                      "start": 7.16,
+                      "end": 7.52
+                    }
+                  ]
+                },
+                {
+                  "start": 8.1,
+                  "end": 9.86,
+                  "text": " Wie soll da ein Fahrplan funktionieren?",
+                  "words": [
+                    {
+                      "word": " Wie",
+                      "start": 8.1,
+                      "end": 8.3
+                    },
+                    {
+                      "word": " soll",
+                      "start": 8.3,
+                      "end": 8.46
+                    },
+                    {
+                      "word": " da",
+                      "start": 8.46,
+                      "end": 8.62
+                    },
+                    {
+                      "word": " ein",
+                      "start": 8.62,
+                      "end": 8.84
+                    },
+                    {
+                      "word": " Fahrplan",
+                      "start": 8.84,
+                      "end": 9.22
+                    },
+                    {
+                      "word": " funktionieren?",
+                      "start": 9.22,
+                      "end": 9.86
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "78b1ac232f1567a0fb93b1698d2bb65d8db479c18a20717a0203a1b04bf1b6c7",
+          "start": 0,
+          "duration": 10.625
+        },
+        {
+          "scene_id": "sonne",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "sun",
+            "caption": "Ortszeit folgt dem Sonnenstand",
+            "final_export_checked": true,
+            "scene_export_sha256": "01813cbaf491c9ff401041991f2a8e5f2b9c549aab1e6faea755e546b04475cc"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Lange orientierte sich die Zeit eines Ortes am Sonnenstand, weil die Sonne nicht überall  gleichzeitig ihren höchsten Stand erreicht, unterschieden sich die Ortszeiten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "24dc50a9b7d1e140eb4c3547bbe6b7fc016a5ef9d6c17a2c72040e06099e3ced",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "cfe965c0e38ffb990dea50a225fdbd0dd0931c1e8570f836533a0b1b80176c0a",
+            "recognition": {
+              "text": " Lange orientierte sich die Zeit eines Ortes am Sonnenstand, weil die Sonne nicht überall  gleichzeitig ihren höchsten Stand erreicht, unterschieden sich die Ortszeiten.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.56,
+                  "text": " Lange orientierte sich die Zeit eines Ortes am Sonnenstand, weil die Sonne nicht überall",
+                  "words": [
+                    {
+                      "word": " Lange",
+                      "start": 0.0,
+                      "end": 0.62
+                    },
+                    {
+                      "word": " orientierte",
+                      "start": 0.62,
+                      "end": 1.2
+                    },
+                    {
+                      "word": " sich",
+                      "start": 1.2,
+                      "end": 1.4
+                    },
+                    {
+                      "word": " die",
+                      "start": 1.4,
+                      "end": 1.6
+                    },
+                    {
+                      "word": " Zeit",
+                      "start": 1.6,
+                      "end": 1.82
+                    },
+                    {
+                      "word": " eines",
+                      "start": 1.82,
+                      "end": 2.06
+                    },
+                    {
+                      "word": " Ortes",
+                      "start": 2.06,
+                      "end": 2.48
+                    },
+                    {
+                      "word": " am",
+                      "start": 2.48,
+                      "end": 2.7
+                    },
+                    {
+                      "word": " Sonnenstand,",
+                      "start": 2.7,
+                      "end": 3.2
+                    },
+                    {
+                      "word": " weil",
+                      "start": 3.5,
+                      "end": 3.62
+                    },
+                    {
+                      "word": " die",
+                      "start": 3.62,
+                      "end": 3.82
+                    },
+                    {
+                      "word": " Sonne",
+                      "start": 3.82,
+                      "end": 4.0
+                    },
+                    {
+                      "word": " nicht",
+                      "start": 4.0,
+                      "end": 4.18
+                    },
+                    {
+                      "word": " überall",
+                      "start": 4.18,
+                      "end": 4.56
+                    }
+                  ]
+                },
+                {
+                  "start": 4.56,
+                  "end": 8.3,
+                  "text": " gleichzeitig ihren höchsten Stand erreicht, unterschieden sich die Ortszeiten.",
+                  "words": [
+                    {
+                      "word": " gleichzeitig",
+                      "start": 4.56,
+                      "end": 5.06
+                    },
+                    {
+                      "word": " ihren",
+                      "start": 5.06,
+                      "end": 5.3
+                    },
+                    {
+                      "word": " höchsten",
+                      "start": 5.3,
+                      "end": 5.78
+                    },
+                    {
+                      "word": " Stand",
+                      "start": 5.78,
+                      "end": 5.96
+                    },
+                    {
+                      "word": " erreicht,",
+                      "start": 5.96,
+                      "end": 6.42
+                    },
+                    {
+                      "word": " unterschieden",
+                      "start": 6.92,
+                      "end": 7.38
+                    },
+                    {
+                      "word": " sich",
+                      "start": 7.38,
+                      "end": 7.52
+                    },
+                    {
+                      "word": " die",
+                      "start": 7.52,
+                      "end": 7.72
+                    },
+                    {
+                      "word": " Ortszeiten.",
+                      "start": 7.72,
+                      "end": 8.3
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "d2ce7f68a21ef57ab9a783ce3cb13fd8f351255fe728143657d4fed6dd8fd374",
+          "start": 10.625,
+          "duration": 9.041667
+        },
+        {
+          "scene_id": "reisen",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "route",
+            "caption": "Schnellere Reisen verbinden Orte",
+            "final_export_checked": true,
+            "scene_export_sha256": "b15802313c6b425b2f15e70ce25e5d2643fc5350b0987d7d85562d387c019ee5"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Wer langsam von einer Stadt zur nächsten reiste, konnte sich darauf einstellen.  Mit der Eisenbahn wurden entfernte Orte viel schneller miteinander verbunden.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "cbca5f094ad34becd8f9d558cb98e052ab0a5846b65b19e591d8ac86b31228dc",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "aa0f4e75993d354214ae8479e8d98f4ade4638757f9b5ce1ccf9a02116f908f6",
+            "recognition": {
+              "text": " Wer langsam von einer Stadt zur nächsten reiste, konnte sich darauf einstellen.  Mit der Eisenbahn wurden entfernte Orte viel schneller miteinander verbunden.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.1,
+                  "text": " Wer langsam von einer Stadt zur nächsten reiste, konnte sich darauf einstellen.",
+                  "words": [
+                    {
+                      "word": " Wer",
+                      "start": 0.0,
+                      "end": 0.44
+                    },
+                    {
+                      "word": " langsam",
+                      "start": 0.44,
+                      "end": 0.88
+                    },
+                    {
+                      "word": " von",
+                      "start": 0.88,
+                      "end": 1.02
+                    },
+                    {
+                      "word": " einer",
+                      "start": 1.02,
+                      "end": 1.34
+                    },
+                    {
+                      "word": " Stadt",
+                      "start": 1.34,
+                      "end": 1.56
+                    },
+                    {
+                      "word": " zur",
+                      "start": 1.56,
+                      "end": 1.78
+                    },
+                    {
+                      "word": " nächsten",
+                      "start": 1.78,
+                      "end": 2.18
+                    },
+                    {
+                      "word": " reiste,",
+                      "start": 2.18,
+                      "end": 2.74
+                    },
+                    {
+                      "word": " konnte",
+                      "start": 2.98,
+                      "end": 3.02
+                    },
+                    {
+                      "word": " sich",
+                      "start": 3.02,
+                      "end": 3.3
+                    },
+                    {
+                      "word": " darauf",
+                      "start": 3.3,
+                      "end": 3.52
+                    },
+                    {
+                      "word": " einstellen.",
+                      "start": 3.52,
+                      "end": 4.1
+                    }
+                  ]
+                },
+                {
+                  "start": 4.56,
+                  "end": 8.38,
+                  "text": " Mit der Eisenbahn wurden entfernte Orte viel schneller miteinander verbunden.",
+                  "words": [
+                    {
+                      "word": " Mit",
+                      "start": 4.56,
+                      "end": 4.72
+                    },
+                    {
+                      "word": " der",
+                      "start": 4.72,
+                      "end": 4.9
+                    },
+                    {
+                      "word": " Eisenbahn",
+                      "start": 4.9,
+                      "end": 5.36
+                    },
+                    {
+                      "word": " wurden",
+                      "start": 5.36,
+                      "end": 5.64
+                    },
+                    {
+                      "word": " entfernte",
+                      "start": 5.64,
+                      "end": 6.26
+                    },
+                    {
+                      "word": " Orte",
+                      "start": 6.26,
+                      "end": 6.68
+                    },
+                    {
+                      "word": " viel",
+                      "start": 6.68,
+                      "end": 7.02
+                    },
+                    {
+                      "word": " schneller",
+                      "start": 7.02,
+                      "end": 7.32
+                    },
+                    {
+                      "word": " miteinander",
+                      "start": 7.32,
+                      "end": 7.84
+                    },
+                    {
+                      "word": " verbunden.",
+                      "start": 7.84,
+                      "end": 8.38
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "6df89cbb7f3d7f8b0c7349f6969b71f0ac34e82379c60e506cd688509fa4057c",
+          "start": 19.666667,
+          "duration": 9.208333
+        },
+        {
+          "scene_id": "fahrplan",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "railway",
+            "caption": "Ein Fahrplan braucht eine gemeinsame Zeit",
+            "replaced_failed_stock_export": {
+              "source": "pexels",
+              "asset_id": 14536989,
+              "scene_export_sha256": "eee3fd922ddde3d45b7bebf2e33c6950a6eed0e95ea08664ae23e6321c9543ee",
+              "failure_code": "STORY_STOCK_SUBJECT_MISMATCH"
+            },
+            "final_export_checked": true,
+            "scene_export_sha256": "9a4082f70ee166837b8513ad17803f859072d23f29508381b0861d07a2b1c383"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Jetzt mussten Abfahrten, Ankünfte und Anschlüsse zusammenpassen.  Doch eine Uhrzeit auf dem Fahrplan war ohne die passende Bezugszeit nicht überall eindeutig.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "691d8030ef64907e05dfe2c8f26029adb5f08e5b73674ebc17b396fbfd9cbe5d",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "1049bdccf663bedd014b617c5b57abf8b7726eebd4215d0be57fa50a75e51c3c",
+            "recognition": {
+              "text": " Jetzt mussten Abfahrten, Ankünfte und Anschlüsse zusammenpassen.  Doch eine Uhrzeit auf dem Fahrplan war ohne die passende Bezugszeit nicht überall eindeutig.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.72,
+                  "text": " Jetzt mussten Abfahrten, Ankünfte und Anschlüsse zusammenpassen.",
+                  "words": [
+                    {
+                      "word": " Jetzt",
+                      "start": 0.0,
+                      "end": 0.56
+                    },
+                    {
+                      "word": " mussten",
+                      "start": 0.56,
+                      "end": 0.96
+                    },
+                    {
+                      "word": " Abfahrten,",
+                      "start": 0.96,
+                      "end": 1.66
+                    },
+                    {
+                      "word": " Ankünfte",
+                      "start": 1.76,
+                      "end": 2.34
+                    },
+                    {
+                      "word": " und",
+                      "start": 2.34,
+                      "end": 2.52
+                    },
+                    {
+                      "word": " Anschlüsse",
+                      "start": 2.52,
+                      "end": 3.14
+                    },
+                    {
+                      "word": " zusammenpassen.",
+                      "start": 3.14,
+                      "end": 3.72
+                    }
+                  ]
+                },
+                {
+                  "start": 4.4,
+                  "end": 8.86,
+                  "text": " Doch eine Uhrzeit auf dem Fahrplan war ohne die passende Bezugszeit nicht überall eindeutig.",
+                  "words": [
+                    {
+                      "word": " Doch",
+                      "start": 4.4,
+                      "end": 4.52
+                    },
+                    {
+                      "word": " eine",
+                      "start": 4.52,
+                      "end": 4.76
+                    },
+                    {
+                      "word": " Uhrzeit",
+                      "start": 4.76,
+                      "end": 5.18
+                    },
+                    {
+                      "word": " auf",
+                      "start": 5.18,
+                      "end": 5.34
+                    },
+                    {
+                      "word": " dem",
+                      "start": 5.34,
+                      "end": 5.56
+                    },
+                    {
+                      "word": " Fahrplan",
+                      "start": 5.56,
+                      "end": 5.96
+                    },
+                    {
+                      "word": " war",
+                      "start": 5.96,
+                      "end": 6.22
+                    },
+                    {
+                      "word": " ohne",
+                      "start": 6.22,
+                      "end": 6.48
+                    },
+                    {
+                      "word": " die",
+                      "start": 6.48,
+                      "end": 6.7
+                    },
+                    {
+                      "word": " passende",
+                      "start": 6.7,
+                      "end": 6.96
+                    },
+                    {
+                      "word": " Bezugszeit",
+                      "start": 6.96,
+                      "end": 7.6
+                    },
+                    {
+                      "word": " nicht",
+                      "start": 7.6,
+                      "end": 7.9
+                    },
+                    {
+                      "word": " überall",
+                      "start": 7.9,
+                      "end": 8.22
+                    },
+                    {
+                      "word": " eindeutig.",
+                      "start": 8.22,
+                      "end": 8.86
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "7d013218b1f426dceaec7d83400ab3ee80f7b49165e3ec7ea212df21d2ca30e0",
+          "start": 28.875,
+          "duration": 9.541667
+        },
+        {
+          "scene_id": "bahnzeit",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "route",
+            "caption": "Eine gemeinsame Zeit für die Strecke",
+            "final_export_checked": true,
+            "scene_export_sha256": "25406032a6a81f2418d1b808dc0cf13ad89382525ea105d13e2a3f0520dd7513"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Bahngesellschaften nutzten deshalb gemeinsame Zeiten entlang ihrer Strecken.  Häufig orientierten sie sich an der Ortszeit einer Hauptstadt.  Das erleichterte den Betrieb.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "b034b4ad6cd1580ce8feaa417e14f18d7bed8a193bc9b1adebdb7e4157a61986",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--dropbox-dash--faster-whisper-large-v3-turbo/snapshots/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+            "recognition_report_sha256": "3bf108291cf5a5787b02e9e683cf722bcef3006892bb18796986515d42edd7bc",
+            "recognition": {
+              "text": " Die Bahngesellschaften nutzten deshalb gemeinsame Zeiten entlang ihrer Strecken.  Häufig orientierten sie sich an der Ortszeit einer Hauptstadt.  Das erleichterte den Betrieb.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.32,
+                  "text": " Die Bahngesellschaften nutzten deshalb gemeinsame Zeiten entlang ihrer Strecken.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.36
+                    },
+                    {
+                      "word": " Bahngesellschaften",
+                      "start": 0.36,
+                      "end": 1.38
+                    },
+                    {
+                      "word": " nutzten",
+                      "start": 1.38,
+                      "end": 1.74
+                    },
+                    {
+                      "word": " deshalb",
+                      "start": 1.74,
+                      "end": 2.06
+                    },
+                    {
+                      "word": " gemeinsame",
+                      "start": 2.06,
+                      "end": 2.76
+                    },
+                    {
+                      "word": " Zeiten",
+                      "start": 2.76,
+                      "end": 3.18
+                    },
+                    {
+                      "word": " entlang",
+                      "start": 3.18,
+                      "end": 3.62
+                    },
+                    {
+                      "word": " ihrer",
+                      "start": 3.62,
+                      "end": 3.88
+                    },
+                    {
+                      "word": " Strecken.",
+                      "start": 3.88,
+                      "end": 4.32
+                    }
+                  ]
+                },
+                {
+                  "start": 4.88,
+                  "end": 8.74,
+                  "text": " Häufig orientierten sie sich an der Ortszeit einer Hauptstadt.",
+                  "words": [
+                    {
+                      "word": " Häufig",
+                      "start": 4.88,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " orientierten",
+                      "start": 5.72,
+                      "end": 6.56
+                    },
+                    {
+                      "word": " sie",
+                      "start": 6.56,
+                      "end": 6.72
+                    },
+                    {
+                      "word": " sich",
+                      "start": 6.72,
+                      "end": 6.96
+                    },
+                    {
+                      "word": " an",
+                      "start": 6.96,
+                      "end": 7.2
+                    },
+                    {
+                      "word": " der",
+                      "start": 7.2,
+                      "end": 7.32
+                    },
+                    {
+                      "word": " Ortszeit",
+                      "start": 7.32,
+                      "end": 7.98
+                    },
+                    {
+                      "word": " einer",
+                      "start": 7.98,
+                      "end": 8.24
+                    },
+                    {
+                      "word": " Hauptstadt.",
+                      "start": 8.24,
+                      "end": 8.74
+                    }
+                  ]
+                },
+                {
+                  "start": 9.06,
+                  "end": 11.02,
+                  "text": " Das erleichterte den Betrieb.",
+                  "words": [
+                    {
+                      "word": " Das",
+                      "start": 9.06,
+                      "end": 9.74
+                    },
+                    {
+                      "word": " erleichterte",
+                      "start": 9.74,
+                      "end": 10.38
+                    },
+                    {
+                      "word": " den",
+                      "start": 10.38,
+                      "end": 10.6
+                    },
+                    {
+                      "word": " Betrieb.",
+                      "start": 10.6,
+                      "end": 11.02
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "d7d5a07e27da3b53d0e4751d7c238ab11ac59c30ae659f9598acafa9909b10ef",
+          "start": 38.416667000000004,
+          "duration": 11.833333
+        },
+        {
+          "scene_id": "grenzen",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "clocks",
+            "caption": "Verschiedene Bahnzeiten treffen aufeinander",
+            "final_export_checked": true,
+            "scene_export_sha256": "380ad3328116c8f1deab7f5f0c1ca6ea880be86df3a5af32d63f4ecc892a6088"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " An Grenzen trafen trotzdem unterschiedliche Systeme aufeinander.  Am Bodensee galten etwa die Zeiten von Stuttgart, München und weiteren Hauptstädten.  Die Unterschiede betrugen wenige Minuten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "2cc3d985564546b1adfa9f76b853a0c5cec3c0a71f9ce31b5257ae6b0022bc39",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "3a8eec7d563e074136e1a2b025e28d92780ee7178f40901b529633e37d09b85e",
+            "recognition": {
+              "text": " An Grenzen trafen trotzdem unterschiedliche Systeme aufeinander.  Am Bodensee galten etwa die Zeiten von Stuttgart, München und weiteren Hauptstädten.  Die Unterschiede betrugen wenige Minuten.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.6,
+                  "text": " An Grenzen trafen trotzdem unterschiedliche Systeme aufeinander.",
+                  "words": [
+                    {
+                      "word": " An",
+                      "start": 0.0,
+                      "end": 0.66
+                    },
+                    {
+                      "word": " Grenzen",
+                      "start": 0.66,
+                      "end": 1.04
+                    },
+                    {
+                      "word": " trafen",
+                      "start": 1.04,
+                      "end": 1.4
+                    },
+                    {
+                      "word": " trotzdem",
+                      "start": 1.4,
+                      "end": 1.92
+                    },
+                    {
+                      "word": " unterschiedliche",
+                      "start": 1.92,
+                      "end": 2.5
+                    },
+                    {
+                      "word": " Systeme",
+                      "start": 2.5,
+                      "end": 3.02
+                    },
+                    {
+                      "word": " aufeinander.",
+                      "start": 3.02,
+                      "end": 3.6
+                    }
+                  ]
+                },
+                {
+                  "start": 4.08,
+                  "end": 8.28,
+                  "text": " Am Bodensee galten etwa die Zeiten von Stuttgart, München und weiteren Hauptstädten.",
+                  "words": [
+                    {
+                      "word": " Am",
+                      "start": 4.08,
+                      "end": 4.2
+                    },
+                    {
+                      "word": " Bodensee",
+                      "start": 4.2,
+                      "end": 4.86
+                    },
+                    {
+                      "word": " galten",
+                      "start": 4.86,
+                      "end": 5.1
+                    },
+                    {
+                      "word": " etwa",
+                      "start": 5.1,
+                      "end": 5.32
+                    },
+                    {
+                      "word": " die",
+                      "start": 5.32,
+                      "end": 5.56
+                    },
+                    {
+                      "word": " Zeiten",
+                      "start": 5.56,
+                      "end": 5.84
+                    },
+                    {
+                      "word": " von",
+                      "start": 5.84,
+                      "end": 6.14
+                    },
+                    {
+                      "word": " Stuttgart,",
+                      "start": 6.14,
+                      "end": 6.6
+                    },
+                    {
+                      "word": " München",
+                      "start": 6.72,
+                      "end": 7.02
+                    },
+                    {
+                      "word": " und",
+                      "start": 7.02,
+                      "end": 7.24
+                    },
+                    {
+                      "word": " weiteren",
+                      "start": 7.24,
+                      "end": 7.6
+                    },
+                    {
+                      "word": " Hauptstädten.",
+                      "start": 7.6,
+                      "end": 8.28
+                    }
+                  ]
+                },
+                {
+                  "start": 8.42,
+                  "end": 10.22,
+                  "text": " Die Unterschiede betrugen wenige Minuten.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 8.42,
+                      "end": 8.6
+                    },
+                    {
+                      "word": " Unterschiede",
+                      "start": 8.6,
+                      "end": 9.12
+                    },
+                    {
+                      "word": " betrugen",
+                      "start": 9.12,
+                      "end": 9.46
+                    },
+                    {
+                      "word": " wenige",
+                      "start": 9.46,
+                      "end": 9.86
+                    },
+                    {
+                      "word": " Minuten.",
+                      "start": 9.86,
+                      "end": 10.22
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "9e24d13e77075be580f074c48738a9235b0968d9d8105fbb85566b459df9cef5",
+          "start": 50.25,
+          "duration": 11.083333
+        },
+        {
+          "scene_id": "gesetz",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "document",
+            "caption": "1. April 1893",
+            "final_export_checked": true,
+            "scene_export_sha256": "e80457541c008f1ed75c2f4d54ed06f4af99d0f84fd11e8c1be64912c6d6b4b4"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9913793103448276,
+            "transcript": " Die Lösung für Deutschland wurde gesetzlich festgelegt.  Am 1. April 1893 krat die einheitliche Zeitbestimmung in Kraft.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "b18641bc383f4cedff4090afffcc2addd53d20184812a768b81afd51cd0cc96c",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "85f5046c3e5d5c8fed94f6865f9eedfa2a233890a5ac596aeff904cc340b61cc",
+            "recognition": {
+              "text": " Die Lösung für Deutschland wurde gesetzlich festgelegt.  Am 1. April 1893 krat die einheitliche Zeitbestimmung in Kraft.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.28,
+                  "text": " Die Lösung für Deutschland wurde gesetzlich festgelegt.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.42
+                    },
+                    {
+                      "word": " Lösung",
+                      "start": 0.42,
+                      "end": 0.78
+                    },
+                    {
+                      "word": " für",
+                      "start": 0.78,
+                      "end": 0.96
+                    },
+                    {
+                      "word": " Deutschland",
+                      "start": 0.96,
+                      "end": 1.48
+                    },
+                    {
+                      "word": " wurde",
+                      "start": 1.48,
+                      "end": 1.74
+                    },
+                    {
+                      "word": " gesetzlich",
+                      "start": 1.74,
+                      "end": 2.38
+                    },
+                    {
+                      "word": " festgelegt.",
+                      "start": 2.38,
+                      "end": 3.28
+                    }
+                  ]
+                },
+                {
+                  "start": 3.58,
+                  "end": 9.06,
+                  "text": " Am 1. April 1893 krat die einheitliche Zeitbestimmung in Kraft.",
+                  "words": [
+                    {
+                      "word": " Am",
+                      "start": 3.58,
+                      "end": 3.72
+                    },
+                    {
+                      "word": " 1.",
+                      "start": 3.72,
+                      "end": 3.96
+                    },
+                    {
+                      "word": " April",
+                      "start": 4.1,
+                      "end": 4.54
+                    },
+                    {
+                      "word": " 1893",
+                      "start": 4.54,
+                      "end": 6.24
+                    },
+                    {
+                      "word": " krat",
+                      "start": 6.24,
+                      "end": 6.84
+                    },
+                    {
+                      "word": " die",
+                      "start": 6.84,
+                      "end": 7.08
+                    },
+                    {
+                      "word": " einheitliche",
+                      "start": 7.08,
+                      "end": 7.76
+                    },
+                    {
+                      "word": " Zeitbestimmung",
+                      "start": 7.76,
+                      "end": 8.5
+                    },
+                    {
+                      "word": " in",
+                      "start": 8.5,
+                      "end": 8.8
+                    },
+                    {
+                      "word": " Kraft.",
+                      "start": 8.8,
+                      "end": 9.06
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "5acc58df8878e8ce88a7de88e57f3ea7e8a519e1d7099ca8154aac358ef506f8",
+          "start": 61.333332999999996,
+          "duration": 9.791667
+        },
+        {
+          "scene_id": "meridian",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "timeline",
+            "caption": "Ein gemeinsamer Bezug für Deutschland",
+            "final_export_checked": true,
+            "scene_export_sha256": "14768cb3f277e0afb711bd35ea6a224e347689b09147f870323b0a9fddf4c508"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Als Bezug bestimmte das Gesetz die mittlere Sonnenzeit am 15. Längengrad östlich von Greenwich.  Damit gab es eine gemeinsame gesetzliche Uhrzeit im ganzen Land.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "fcd921d3743c16c754a98e90b048cdb855780b61c148d99a2c70ba7ac808953d",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "fe93be24c28a2d65265ae4dfd3cd09dd1f8378f21a35276096df7f00eb008f52",
+            "recognition": {
+              "text": " Als Bezug bestimmte das Gesetz die mittlere Sonnenzeit am 15. Längengrad östlich von Greenwich.  Damit gab es eine gemeinsame gesetzliche Uhrzeit im ganzen Land.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 5.64,
+                  "text": " Als Bezug bestimmte das Gesetz die mittlere Sonnenzeit am 15. Längengrad östlich von Greenwich.",
+                  "words": [
+                    {
+                      "word": " Als",
+                      "start": 0.0,
+                      "end": 0.54
+                    },
+                    {
+                      "word": " Bezug",
+                      "start": 0.54,
+                      "end": 0.92
+                    },
+                    {
+                      "word": " bestimmte",
+                      "start": 0.92,
+                      "end": 1.36
+                    },
+                    {
+                      "word": " das",
+                      "start": 1.36,
+                      "end": 1.54
+                    },
+                    {
+                      "word": " Gesetz",
+                      "start": 1.54,
+                      "end": 1.96
+                    },
+                    {
+                      "word": " die",
+                      "start": 1.96,
+                      "end": 2.26
+                    },
+                    {
+                      "word": " mittlere",
+                      "start": 2.26,
+                      "end": 2.58
+                    },
+                    {
+                      "word": " Sonnenzeit",
+                      "start": 2.58,
+                      "end": 3.16
+                    },
+                    {
+                      "word": " am",
+                      "start": 3.16,
+                      "end": 3.36
+                    },
+                    {
+                      "word": " 15.",
+                      "start": 3.36,
+                      "end": 3.78
+                    },
+                    {
+                      "word": " Längengrad",
+                      "start": 3.96,
+                      "end": 4.44
+                    },
+                    {
+                      "word": " östlich",
+                      "start": 4.44,
+                      "end": 4.86
+                    },
+                    {
+                      "word": " von",
+                      "start": 4.86,
+                      "end": 5.14
+                    },
+                    {
+                      "word": " Greenwich.",
+                      "start": 5.14,
+                      "end": 5.64
+                    }
+                  ]
+                },
+                {
+                  "start": 6.48,
+                  "end": 9.76,
+                  "text": " Damit gab es eine gemeinsame gesetzliche Uhrzeit im ganzen Land.",
+                  "words": [
+                    {
+                      "word": " Damit",
+                      "start": 6.48,
+                      "end": 6.72
+                    },
+                    {
+                      "word": " gab",
+                      "start": 6.72,
+                      "end": 6.96
+                    },
+                    {
+                      "word": " es",
+                      "start": 6.96,
+                      "end": 7.14
+                    },
+                    {
+                      "word": " eine",
+                      "start": 7.14,
+                      "end": 7.36
+                    },
+                    {
+                      "word": " gemeinsame",
+                      "start": 7.36,
+                      "end": 7.94
+                    },
+                    {
+                      "word": " gesetzliche",
+                      "start": 7.94,
+                      "end": 8.52
+                    },
+                    {
+                      "word": " Uhrzeit",
+                      "start": 8.52,
+                      "end": 8.98
+                    },
+                    {
+                      "word": " im",
+                      "start": 8.98,
+                      "end": 9.26
+                    },
+                    {
+                      "word": " ganzen",
+                      "start": 9.26,
+                      "end": 9.48
+                    },
+                    {
+                      "word": " Land.",
+                      "start": 9.48,
+                      "end": 9.76
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "2c45ff193be48db4df5daa5302ca208f6168e9272d8b6f4e1e73a19d8e77e0fc",
+          "start": 71.125,
+          "duration": 10.541667
+        },
+        {
+          "scene_id": "erklaerung",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "clocks",
+            "caption": "Das Netz braucht Abstimmung",
+            "final_export_checked": true,
+            "scene_export_sha256": "9a2441510a794094db24ee5f48768d2ddc71acd2476cee060fa20cf30547d545"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Eisenbahn hat also die Zeit nicht erfunden.  Ihr überregionales Netz machte aber besonders deutlich, warum viele unterschiedliche Ortszeiten  für gemeinsame Abläufe zum Problem werden.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "b4dc2013d86997318c2e688c7e326ef413ab3ea4eb99e085d4b998caa8a5609d",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "e882c590f8bde0d08aee1b19cf933e70e9fe96782d6e523104dfd6466b62833e",
+            "recognition": {
+              "text": " Die Eisenbahn hat also die Zeit nicht erfunden.  Ihr überregionales Netz machte aber besonders deutlich, warum viele unterschiedliche Ortszeiten  für gemeinsame Abläufe zum Problem werden.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.32,
+                  "text": " Die Eisenbahn hat also die Zeit nicht erfunden.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.78
+                    },
+                    {
+                      "word": " Eisenbahn",
+                      "start": 0.78,
+                      "end": 1.4
+                    },
+                    {
+                      "word": " hat",
+                      "start": 1.4,
+                      "end": 1.58
+                    },
+                    {
+                      "word": " also",
+                      "start": 1.58,
+                      "end": 1.82
+                    },
+                    {
+                      "word": " die",
+                      "start": 1.82,
+                      "end": 2.04
+                    },
+                    {
+                      "word": " Zeit",
+                      "start": 2.04,
+                      "end": 2.24
+                    },
+                    {
+                      "word": " nicht",
+                      "start": 2.24,
+                      "end": 2.54
+                    },
+                    {
+                      "word": " erfunden.",
+                      "start": 2.54,
+                      "end": 3.32
+                    }
+                  ]
+                },
+                {
+                  "start": 3.6,
+                  "end": 9.0,
+                  "text": " Ihr überregionales Netz machte aber besonders deutlich, warum viele unterschiedliche Ortszeiten",
+                  "words": [
+                    {
+                      "word": " Ihr",
+                      "start": 3.6,
+                      "end": 3.78
+                    },
+                    {
+                      "word": " überregionales",
+                      "start": 3.78,
+                      "end": 4.64
+                    },
+                    {
+                      "word": " Netz",
+                      "start": 4.64,
+                      "end": 4.92
+                    },
+                    {
+                      "word": " machte",
+                      "start": 4.92,
+                      "end": 5.42
+                    },
+                    {
+                      "word": " aber",
+                      "start": 5.42,
+                      "end": 5.62
+                    },
+                    {
+                      "word": " besonders",
+                      "start": 5.62,
+                      "end": 6.0
+                    },
+                    {
+                      "word": " deutlich,",
+                      "start": 6.0,
+                      "end": 6.56
+                    },
+                    {
+                      "word": " warum",
+                      "start": 6.88,
+                      "end": 7.18
+                    },
+                    {
+                      "word": " viele",
+                      "start": 7.18,
+                      "end": 7.56
+                    },
+                    {
+                      "word": " unterschiedliche",
+                      "start": 7.56,
+                      "end": 8.32
+                    },
+                    {
+                      "word": " Ortszeiten",
+                      "start": 8.32,
+                      "end": 9.0
+                    }
+                  ]
+                },
+                {
+                  "start": 9.0,
+                  "end": 11.28,
+                  "text": " für gemeinsame Abläufe zum Problem werden.",
+                  "words": [
+                    {
+                      "word": " für",
+                      "start": 9.0,
+                      "end": 9.32
+                    },
+                    {
+                      "word": " gemeinsame",
+                      "start": 9.32,
+                      "end": 9.88
+                    },
+                    {
+                      "word": " Abläufe",
+                      "start": 9.88,
+                      "end": 10.42
+                    },
+                    {
+                      "word": " zum",
+                      "start": 10.42,
+                      "end": 10.72
+                    },
+                    {
+                      "word": " Problem",
+                      "start": 10.72,
+                      "end": 11.0
+                    },
+                    {
+                      "word": " werden.",
+                      "start": 11.0,
+                      "end": 11.28
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "325089c3410a1c6a76ca30eabcf8c3ba7ba11653f80674191627a8b32c5e1219",
+          "start": 81.666667,
+          "duration": 12.041667
+        },
+        {
+          "scene_id": "heute",
+          "visual": {
+            "source": "pexels",
+            "asset_id": 35743550,
+            "source_url": "https://www.pexels.com/video/monochrome-empty-train-platform-scene-35743550/",
+            "creator": "Reyhan  🖤",
+            "illustration": true,
+            "sha256": "62dd56e2552f53dada660046037afaf07feadb6ecbac6275278f017925504c01",
+            "passed": true,
+            "subject_audit": {
+              "passed": true,
+              "model": "openai/clip-vit-base-patch32",
+              "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+              "tested_subject": "A real railway station with tracks or a passenger train.",
+              "margins": [
+                6.037145614624023,
+                4.539407730102539,
+                5.1629791259765625
+              ]
+            },
+            "export_subject_audit": {
+              "passed": true,
+              "model": "openai/clip-vit-base-patch32",
+              "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+              "tested_subject": "A real railway station with tracks or a passenger train.",
+              "margins": [
+                6.566141128540039,
+                4.365392684936523,
+                5.23750114440918
+              ]
+            },
+            "final_export_checked": true,
+            "scene_export_sha256": "29772557ba33b9829880bac127ec17ac44e2aca5a06a6c107461b5dc47dcb9b2"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Diesen Gedanken kennst du bis heute.  Bei einem Anschluss zählt, dass alle dieselbe Uhrzeit meinen.  Hinter einer alltäglichen Selbstverständlichkeit steckt die Geschichte vernetzter Orte.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "1018a39ac76aa743c56d5ceba6f605dc89eb21e63b2231aeb4177253e856a7ac",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "1405af2e12a97affbf671e76aabd35ffeb742e6b92bd72f15ecf367b7f284a1e",
+            "recognition": {
+              "text": " Diesen Gedanken kennst du bis heute.  Bei einem Anschluss zählt, dass alle dieselbe Uhrzeit meinen.  Hinter einer alltäglichen Selbstverständlichkeit steckt die Geschichte vernetzter Orte.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 2.22,
+                  "text": " Diesen Gedanken kennst du bis heute.",
+                  "words": [
+                    {
+                      "word": " Diesen",
+                      "start": 0.0,
+                      "end": 0.78
+                    },
+                    {
+                      "word": " Gedanken",
+                      "start": 0.78,
+                      "end": 1.1
+                    },
+                    {
+                      "word": " kennst",
+                      "start": 1.1,
+                      "end": 1.48
+                    },
+                    {
+                      "word": " du",
+                      "start": 1.48,
+                      "end": 1.54
+                    },
+                    {
+                      "word": " bis",
+                      "start": 1.54,
+                      "end": 1.72
+                    },
+                    {
+                      "word": " heute.",
+                      "start": 1.72,
+                      "end": 2.22
+                    }
+                  ]
+                },
+                {
+                  "start": 2.6,
+                  "end": 5.72,
+                  "text": " Bei einem Anschluss zählt, dass alle dieselbe Uhrzeit meinen.",
+                  "words": [
+                    {
+                      "word": " Bei",
+                      "start": 2.6,
+                      "end": 2.68
+                    },
+                    {
+                      "word": " einem",
+                      "start": 2.68,
+                      "end": 2.96
+                    },
+                    {
+                      "word": " Anschluss",
+                      "start": 2.96,
+                      "end": 3.42
+                    },
+                    {
+                      "word": " zählt,",
+                      "start": 3.42,
+                      "end": 3.78
+                    },
+                    {
+                      "word": " dass",
+                      "start": 4.08,
+                      "end": 4.22
+                    },
+                    {
+                      "word": " alle",
+                      "start": 4.22,
+                      "end": 4.42
+                    },
+                    {
+                      "word": " dieselbe",
+                      "start": 4.42,
+                      "end": 4.94
+                    },
+                    {
+                      "word": " Uhrzeit",
+                      "start": 4.94,
+                      "end": 5.44
+                    },
+                    {
+                      "word": " meinen.",
+                      "start": 5.44,
+                      "end": 5.72
+                    }
+                  ]
+                },
+                {
+                  "start": 6.1,
+                  "end": 10.04,
+                  "text": " Hinter einer alltäglichen Selbstverständlichkeit steckt die Geschichte vernetzter Orte.",
+                  "words": [
+                    {
+                      "word": " Hinter",
+                      "start": 6.1,
+                      "end": 6.3
+                    },
+                    {
+                      "word": " einer",
+                      "start": 6.3,
+                      "end": 6.48
+                    },
+                    {
+                      "word": " alltäglichen",
+                      "start": 6.48,
+                      "end": 7.28
+                    },
+                    {
+                      "word": " Selbstverständlichkeit",
+                      "start": 7.28,
+                      "end": 8.28
+                    },
+                    {
+                      "word": " steckt",
+                      "start": 8.28,
+                      "end": 8.6
+                    },
+                    {
+                      "word": " die",
+                      "start": 8.6,
+                      "end": 8.78
+                    },
+                    {
+                      "word": " Geschichte",
+                      "start": 8.78,
+                      "end": 9.14
+                    },
+                    {
+                      "word": " vernetzter",
+                      "start": 9.14,
+                      "end": 9.64
+                    },
+                    {
+                      "word": " Orte.",
+                      "start": 9.64,
+                      "end": 10.04
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "6a07463c66cd42960ed89ca82d806df68c989a333769e089b05815eaea0ab93e",
+          "start": 93.70833400000001,
+          "duration": 10.708333
+        },
+        {
+          "scene_id": "schluss",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "clocks",
+            "caption": "Welche Geschichte interessiert dich?",
+            "final_export_checked": true,
+            "scene_export_sha256": "0ee6fbcbb53a1e2ff1f2e689999781f2e161c293349a6f3d3c9b2f798ea6bd1b"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.991869918699187,
+            "transcript": " Welche Alltagsregel sollten wir als nächstes erklären?  Folge den Kanal für Geschichten, die unsere Welt verständlicher machen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "0f1096ce442ea923ebba9fbcf6d1ee9e8cb384a50fc6e50e824a75a5c58a7adf",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "9aa98fd5878428771df4c8efca3263e4c74e59c2cd4207419027114ba8169467",
+            "recognition": {
+              "text": " Welche Alltagsregel sollten wir als nächstes erklären?  Folge den Kanal für Geschichten, die unsere Welt verständlicher machen.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.02,
+                  "text": " Welche Alltagsregel sollten wir als nächstes erklären?",
+                  "words": [
+                    {
+                      "word": " Welche",
+                      "start": 0.0,
+                      "end": 0.56
+                    },
+                    {
+                      "word": " Alltagsregel",
+                      "start": 0.56,
+                      "end": 1.46
+                    },
+                    {
+                      "word": " sollten",
+                      "start": 1.46,
+                      "end": 1.76
+                    },
+                    {
+                      "word": " wir",
+                      "start": 1.76,
+                      "end": 1.98
+                    },
+                    {
+                      "word": " als",
+                      "start": 1.98,
+                      "end": 2.16
+                    },
+                    {
+                      "word": " nächstes",
+                      "start": 2.16,
+                      "end": 2.58
+                    },
+                    {
+                      "word": " erklären?",
+                      "start": 2.58,
+                      "end": 3.02
+                    }
+                  ]
+                },
+                {
+                  "start": 3.88,
+                  "end": 6.78,
+                  "text": " Folge den Kanal für Geschichten, die unsere Welt verständlicher machen.",
+                  "words": [
+                    {
+                      "word": " Folge",
+                      "start": 3.88,
+                      "end": 4.06
+                    },
+                    {
+                      "word": " den",
+                      "start": 4.06,
+                      "end": 4.26
+                    },
+                    {
+                      "word": " Kanal",
+                      "start": 4.26,
+                      "end": 4.62
+                    },
+                    {
+                      "word": " für",
+                      "start": 4.62,
+                      "end": 4.84
+                    },
+                    {
+                      "word": " Geschichten,",
+                      "start": 4.84,
+                      "end": 5.3
+                    },
+                    {
+                      "word": " die",
+                      "start": 5.34,
+                      "end": 5.54
+                    },
+                    {
+                      "word": " unsere",
+                      "start": 5.54,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " Welt",
+                      "start": 5.72,
+                      "end": 5.96
+                    },
+                    {
+                      "word": " verständlicher",
+                      "start": 5.96,
+                      "end": 6.52
+                    },
+                    {
+                      "word": " machen.",
+                      "start": 6.52,
+                      "end": 6.78
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "6daee42ab50664a02160f3926bf7fc421b39666f39ed66361fa23480b0089a60",
+          "start": 104.416667,
+          "duration": 7.541667
+        }
+      ]
+    },
+    "tiktok": {
+      "sha256": "58c9c766187aefec2c998d2ec0ddac7de9b4b569aada6ad2aa72940cdb595a6a",
+      "postmux_checked": true,
+      "audio_sha256": "0be4a109235402eeabfd884621a5c1959633ce493141222729e2aa46c9e50bf4",
+      "scenes": [
+        {
+          "scene_id": "frage",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "clocks",
+            "caption": "Zwei richtige Uhren. Zwei Zeiten.",
+            "final_export_checked": true,
+            "scene_export_sha256": "0b983dbba81e7b4d605a93483a4c7a1a4017ad9e9c0f4dcbd1b3f960307185d4"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9886363636363636,
+            "transcript": " Stell dir vor, du kommst pünktlich zum Bahnhof, deine Uhr stimmt, die Uhr am Weiß stimmt  auch.  Trotzdem zeigen beide unterschiedliche Zeiten.  Wie soll da ein Fahrplan funktionieren?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "3643b255e70d001da16f7cc7bcc232822592a7118c8a0845638bdc94e4dbc884",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "314e339680accb0ca82b7c5cb1fc5fe950b552df53ddfa9b90d500f94ed73dda",
+            "recognition": {
+              "text": " Stell dir vor, du kommst pünktlich zum Bahnhof, deine Uhr stimmt, die Uhr am Weiß stimmt  auch.  Trotzdem zeigen beide unterschiedliche Zeiten.  Wie soll da ein Fahrplan funktionieren?",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.7,
+                  "text": " Stell dir vor, du kommst pünktlich zum Bahnhof, deine Uhr stimmt, die Uhr am Weiß stimmt",
+                  "words": [
+                    {
+                      "word": " Stell",
+                      "start": 0.0,
+                      "end": 0.54
+                    },
+                    {
+                      "word": " dir",
+                      "start": 0.54,
+                      "end": 0.68
+                    },
+                    {
+                      "word": " vor,",
+                      "start": 0.68,
+                      "end": 0.92
+                    },
+                    {
+                      "word": " du",
+                      "start": 1.0,
+                      "end": 1.06
+                    },
+                    {
+                      "word": " kommst",
+                      "start": 1.06,
+                      "end": 1.34
+                    },
+                    {
+                      "word": " pünktlich",
+                      "start": 1.34,
+                      "end": 1.7
+                    },
+                    {
+                      "word": " zum",
+                      "start": 1.7,
+                      "end": 1.86
+                    },
+                    {
+                      "word": " Bahnhof,",
+                      "start": 1.86,
+                      "end": 2.32
+                    },
+                    {
+                      "word": " deine",
+                      "start": 2.56,
+                      "end": 2.7
+                    },
+                    {
+                      "word": " Uhr",
+                      "start": 2.7,
+                      "end": 2.9
+                    },
+                    {
+                      "word": " stimmt,",
+                      "start": 2.9,
+                      "end": 3.24
+                    },
+                    {
+                      "word": " die",
+                      "start": 3.58,
+                      "end": 3.72
+                    },
+                    {
+                      "word": " Uhr",
+                      "start": 3.72,
+                      "end": 3.9
+                    },
+                    {
+                      "word": " am",
+                      "start": 3.9,
+                      "end": 4.14
+                    },
+                    {
+                      "word": " Weiß",
+                      "start": 4.14,
+                      "end": 4.38
+                    },
+                    {
+                      "word": " stimmt",
+                      "start": 4.38,
+                      "end": 4.7
+                    }
+                  ]
+                },
+                {
+                  "start": 4.7,
+                  "end": 5.1,
+                  "text": " auch.",
+                  "words": [
+                    {
+                      "word": " auch.",
+                      "start": 4.7,
+                      "end": 5.1
+                    }
+                  ]
+                },
+                {
+                  "start": 5.36,
+                  "end": 7.52,
+                  "text": " Trotzdem zeigen beide unterschiedliche Zeiten.",
+                  "words": [
+                    {
+                      "word": " Trotzdem",
+                      "start": 5.36,
+                      "end": 5.76
+                    },
+                    {
+                      "word": " zeigen",
+                      "start": 5.76,
+                      "end": 6.14
+                    },
+                    {
+                      "word": " beide",
+                      "start": 6.14,
+                      "end": 6.5
+                    },
+                    {
+                      "word": " unterschiedliche",
+                      "start": 6.5,
+                      "end": 7.16
+                    },
+                    {
+                      "word": " Zeiten.",
+                      "start": 7.16,
+                      "end": 7.52
+                    }
+                  ]
+                },
+                {
+                  "start": 8.1,
+                  "end": 9.86,
+                  "text": " Wie soll da ein Fahrplan funktionieren?",
+                  "words": [
+                    {
+                      "word": " Wie",
+                      "start": 8.1,
+                      "end": 8.3
+                    },
+                    {
+                      "word": " soll",
+                      "start": 8.3,
+                      "end": 8.46
+                    },
+                    {
+                      "word": " da",
+                      "start": 8.46,
+                      "end": 8.62
+                    },
+                    {
+                      "word": " ein",
+                      "start": 8.62,
+                      "end": 8.84
+                    },
+                    {
+                      "word": " Fahrplan",
+                      "start": 8.84,
+                      "end": 9.22
+                    },
+                    {
+                      "word": " funktionieren?",
+                      "start": 9.22,
+                      "end": 9.86
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "78b1ac232f1567a0fb93b1698d2bb65d8db479c18a20717a0203a1b04bf1b6c7",
+          "start": 0,
+          "duration": 10.625
+        },
+        {
+          "scene_id": "sonne",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "sun",
+            "caption": "Ortszeit folgt dem Sonnenstand",
+            "final_export_checked": true,
+            "scene_export_sha256": "01813cbaf491c9ff401041991f2a8e5f2b9c549aab1e6faea755e546b04475cc"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Lange orientierte sich die Zeit eines Ortes am Sonnenstand, weil die Sonne nicht überall  gleichzeitig ihren höchsten Stand erreicht, unterschieden sich die Ortszeiten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "24dc50a9b7d1e140eb4c3547bbe6b7fc016a5ef9d6c17a2c72040e06099e3ced",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "cfe965c0e38ffb990dea50a225fdbd0dd0931c1e8570f836533a0b1b80176c0a",
+            "recognition": {
+              "text": " Lange orientierte sich die Zeit eines Ortes am Sonnenstand, weil die Sonne nicht überall  gleichzeitig ihren höchsten Stand erreicht, unterschieden sich die Ortszeiten.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.56,
+                  "text": " Lange orientierte sich die Zeit eines Ortes am Sonnenstand, weil die Sonne nicht überall",
+                  "words": [
+                    {
+                      "word": " Lange",
+                      "start": 0.0,
+                      "end": 0.62
+                    },
+                    {
+                      "word": " orientierte",
+                      "start": 0.62,
+                      "end": 1.2
+                    },
+                    {
+                      "word": " sich",
+                      "start": 1.2,
+                      "end": 1.4
+                    },
+                    {
+                      "word": " die",
+                      "start": 1.4,
+                      "end": 1.6
+                    },
+                    {
+                      "word": " Zeit",
+                      "start": 1.6,
+                      "end": 1.82
+                    },
+                    {
+                      "word": " eines",
+                      "start": 1.82,
+                      "end": 2.06
+                    },
+                    {
+                      "word": " Ortes",
+                      "start": 2.06,
+                      "end": 2.48
+                    },
+                    {
+                      "word": " am",
+                      "start": 2.48,
+                      "end": 2.7
+                    },
+                    {
+                      "word": " Sonnenstand,",
+                      "start": 2.7,
+                      "end": 3.2
+                    },
+                    {
+                      "word": " weil",
+                      "start": 3.5,
+                      "end": 3.62
+                    },
+                    {
+                      "word": " die",
+                      "start": 3.62,
+                      "end": 3.82
+                    },
+                    {
+                      "word": " Sonne",
+                      "start": 3.82,
+                      "end": 4.0
+                    },
+                    {
+                      "word": " nicht",
+                      "start": 4.0,
+                      "end": 4.18
+                    },
+                    {
+                      "word": " überall",
+                      "start": 4.18,
+                      "end": 4.56
+                    }
+                  ]
+                },
+                {
+                  "start": 4.56,
+                  "end": 8.3,
+                  "text": " gleichzeitig ihren höchsten Stand erreicht, unterschieden sich die Ortszeiten.",
+                  "words": [
+                    {
+                      "word": " gleichzeitig",
+                      "start": 4.56,
+                      "end": 5.06
+                    },
+                    {
+                      "word": " ihren",
+                      "start": 5.06,
+                      "end": 5.3
+                    },
+                    {
+                      "word": " höchsten",
+                      "start": 5.3,
+                      "end": 5.78
+                    },
+                    {
+                      "word": " Stand",
+                      "start": 5.78,
+                      "end": 5.96
+                    },
+                    {
+                      "word": " erreicht,",
+                      "start": 5.96,
+                      "end": 6.42
+                    },
+                    {
+                      "word": " unterschieden",
+                      "start": 6.92,
+                      "end": 7.38
+                    },
+                    {
+                      "word": " sich",
+                      "start": 7.38,
+                      "end": 7.52
+                    },
+                    {
+                      "word": " die",
+                      "start": 7.52,
+                      "end": 7.72
+                    },
+                    {
+                      "word": " Ortszeiten.",
+                      "start": 7.72,
+                      "end": 8.3
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "d2ce7f68a21ef57ab9a783ce3cb13fd8f351255fe728143657d4fed6dd8fd374",
+          "start": 10.625,
+          "duration": 9.041667
+        },
+        {
+          "scene_id": "reisen",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "route",
+            "caption": "Schnellere Reisen verbinden Orte",
+            "final_export_checked": true,
+            "scene_export_sha256": "b15802313c6b425b2f15e70ce25e5d2643fc5350b0987d7d85562d387c019ee5"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Wer langsam von einer Stadt zur nächsten reiste, konnte sich darauf einstellen.  Mit der Eisenbahn wurden entfernte Orte viel schneller miteinander verbunden.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "cbca5f094ad34becd8f9d558cb98e052ab0a5846b65b19e591d8ac86b31228dc",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "aa0f4e75993d354214ae8479e8d98f4ade4638757f9b5ce1ccf9a02116f908f6",
+            "recognition": {
+              "text": " Wer langsam von einer Stadt zur nächsten reiste, konnte sich darauf einstellen.  Mit der Eisenbahn wurden entfernte Orte viel schneller miteinander verbunden.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.1,
+                  "text": " Wer langsam von einer Stadt zur nächsten reiste, konnte sich darauf einstellen.",
+                  "words": [
+                    {
+                      "word": " Wer",
+                      "start": 0.0,
+                      "end": 0.44
+                    },
+                    {
+                      "word": " langsam",
+                      "start": 0.44,
+                      "end": 0.88
+                    },
+                    {
+                      "word": " von",
+                      "start": 0.88,
+                      "end": 1.02
+                    },
+                    {
+                      "word": " einer",
+                      "start": 1.02,
+                      "end": 1.34
+                    },
+                    {
+                      "word": " Stadt",
+                      "start": 1.34,
+                      "end": 1.56
+                    },
+                    {
+                      "word": " zur",
+                      "start": 1.56,
+                      "end": 1.78
+                    },
+                    {
+                      "word": " nächsten",
+                      "start": 1.78,
+                      "end": 2.18
+                    },
+                    {
+                      "word": " reiste,",
+                      "start": 2.18,
+                      "end": 2.74
+                    },
+                    {
+                      "word": " konnte",
+                      "start": 2.98,
+                      "end": 3.02
+                    },
+                    {
+                      "word": " sich",
+                      "start": 3.02,
+                      "end": 3.3
+                    },
+                    {
+                      "word": " darauf",
+                      "start": 3.3,
+                      "end": 3.52
+                    },
+                    {
+                      "word": " einstellen.",
+                      "start": 3.52,
+                      "end": 4.1
+                    }
+                  ]
+                },
+                {
+                  "start": 4.56,
+                  "end": 8.38,
+                  "text": " Mit der Eisenbahn wurden entfernte Orte viel schneller miteinander verbunden.",
+                  "words": [
+                    {
+                      "word": " Mit",
+                      "start": 4.56,
+                      "end": 4.72
+                    },
+                    {
+                      "word": " der",
+                      "start": 4.72,
+                      "end": 4.9
+                    },
+                    {
+                      "word": " Eisenbahn",
+                      "start": 4.9,
+                      "end": 5.36
+                    },
+                    {
+                      "word": " wurden",
+                      "start": 5.36,
+                      "end": 5.64
+                    },
+                    {
+                      "word": " entfernte",
+                      "start": 5.64,
+                      "end": 6.26
+                    },
+                    {
+                      "word": " Orte",
+                      "start": 6.26,
+                      "end": 6.68
+                    },
+                    {
+                      "word": " viel",
+                      "start": 6.68,
+                      "end": 7.02
+                    },
+                    {
+                      "word": " schneller",
+                      "start": 7.02,
+                      "end": 7.32
+                    },
+                    {
+                      "word": " miteinander",
+                      "start": 7.32,
+                      "end": 7.84
+                    },
+                    {
+                      "word": " verbunden.",
+                      "start": 7.84,
+                      "end": 8.38
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "6df89cbb7f3d7f8b0c7349f6969b71f0ac34e82379c60e506cd688509fa4057c",
+          "start": 19.666667,
+          "duration": 9.208333
+        },
+        {
+          "scene_id": "fahrplan",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "railway",
+            "caption": "Ein Fahrplan braucht eine gemeinsame Zeit",
+            "replaced_failed_stock_export": {
+              "source": "pexels",
+              "asset_id": 14536989,
+              "scene_export_sha256": "eee3fd922ddde3d45b7bebf2e33c6950a6eed0e95ea08664ae23e6321c9543ee",
+              "failure_code": "STORY_STOCK_SUBJECT_MISMATCH"
+            },
+            "final_export_checked": true,
+            "scene_export_sha256": "9a4082f70ee166837b8513ad17803f859072d23f29508381b0861d07a2b1c383"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Jetzt mussten Abfahrten, Ankünfte und Anschlüsse zusammenpassen.  Doch eine Uhrzeit auf dem Fahrplan war ohne die passende Bezugszeit nicht überall eindeutig.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "691d8030ef64907e05dfe2c8f26029adb5f08e5b73674ebc17b396fbfd9cbe5d",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "1049bdccf663bedd014b617c5b57abf8b7726eebd4215d0be57fa50a75e51c3c",
+            "recognition": {
+              "text": " Jetzt mussten Abfahrten, Ankünfte und Anschlüsse zusammenpassen.  Doch eine Uhrzeit auf dem Fahrplan war ohne die passende Bezugszeit nicht überall eindeutig.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.72,
+                  "text": " Jetzt mussten Abfahrten, Ankünfte und Anschlüsse zusammenpassen.",
+                  "words": [
+                    {
+                      "word": " Jetzt",
+                      "start": 0.0,
+                      "end": 0.56
+                    },
+                    {
+                      "word": " mussten",
+                      "start": 0.56,
+                      "end": 0.96
+                    },
+                    {
+                      "word": " Abfahrten,",
+                      "start": 0.96,
+                      "end": 1.66
+                    },
+                    {
+                      "word": " Ankünfte",
+                      "start": 1.76,
+                      "end": 2.34
+                    },
+                    {
+                      "word": " und",
+                      "start": 2.34,
+                      "end": 2.52
+                    },
+                    {
+                      "word": " Anschlüsse",
+                      "start": 2.52,
+                      "end": 3.14
+                    },
+                    {
+                      "word": " zusammenpassen.",
+                      "start": 3.14,
+                      "end": 3.72
+                    }
+                  ]
+                },
+                {
+                  "start": 4.4,
+                  "end": 8.86,
+                  "text": " Doch eine Uhrzeit auf dem Fahrplan war ohne die passende Bezugszeit nicht überall eindeutig.",
+                  "words": [
+                    {
+                      "word": " Doch",
+                      "start": 4.4,
+                      "end": 4.52
+                    },
+                    {
+                      "word": " eine",
+                      "start": 4.52,
+                      "end": 4.76
+                    },
+                    {
+                      "word": " Uhrzeit",
+                      "start": 4.76,
+                      "end": 5.18
+                    },
+                    {
+                      "word": " auf",
+                      "start": 5.18,
+                      "end": 5.34
+                    },
+                    {
+                      "word": " dem",
+                      "start": 5.34,
+                      "end": 5.56
+                    },
+                    {
+                      "word": " Fahrplan",
+                      "start": 5.56,
+                      "end": 5.96
+                    },
+                    {
+                      "word": " war",
+                      "start": 5.96,
+                      "end": 6.22
+                    },
+                    {
+                      "word": " ohne",
+                      "start": 6.22,
+                      "end": 6.48
+                    },
+                    {
+                      "word": " die",
+                      "start": 6.48,
+                      "end": 6.7
+                    },
+                    {
+                      "word": " passende",
+                      "start": 6.7,
+                      "end": 6.96
+                    },
+                    {
+                      "word": " Bezugszeit",
+                      "start": 6.96,
+                      "end": 7.6
+                    },
+                    {
+                      "word": " nicht",
+                      "start": 7.6,
+                      "end": 7.9
+                    },
+                    {
+                      "word": " überall",
+                      "start": 7.9,
+                      "end": 8.22
+                    },
+                    {
+                      "word": " eindeutig.",
+                      "start": 8.22,
+                      "end": 8.86
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "7d013218b1f426dceaec7d83400ab3ee80f7b49165e3ec7ea212df21d2ca30e0",
+          "start": 28.875,
+          "duration": 9.541667
+        },
+        {
+          "scene_id": "bahnzeit",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "route",
+            "caption": "Eine gemeinsame Zeit für die Strecke",
+            "final_export_checked": true,
+            "scene_export_sha256": "25406032a6a81f2418d1b808dc0cf13ad89382525ea105d13e2a3f0520dd7513"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Bahngesellschaften nutzten deshalb gemeinsame Zeiten entlang ihrer Strecken.  Häufig orientierten sie sich an der Ortszeit einer Hauptstadt.  Das erleichterte den Betrieb.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "b034b4ad6cd1580ce8feaa417e14f18d7bed8a193bc9b1adebdb7e4157a61986",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--dropbox-dash--faster-whisper-large-v3-turbo/snapshots/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+            "recognition_report_sha256": "3bf108291cf5a5787b02e9e683cf722bcef3006892bb18796986515d42edd7bc",
+            "recognition": {
+              "text": " Die Bahngesellschaften nutzten deshalb gemeinsame Zeiten entlang ihrer Strecken.  Häufig orientierten sie sich an der Ortszeit einer Hauptstadt.  Das erleichterte den Betrieb.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.32,
+                  "text": " Die Bahngesellschaften nutzten deshalb gemeinsame Zeiten entlang ihrer Strecken.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.36
+                    },
+                    {
+                      "word": " Bahngesellschaften",
+                      "start": 0.36,
+                      "end": 1.38
+                    },
+                    {
+                      "word": " nutzten",
+                      "start": 1.38,
+                      "end": 1.74
+                    },
+                    {
+                      "word": " deshalb",
+                      "start": 1.74,
+                      "end": 2.06
+                    },
+                    {
+                      "word": " gemeinsame",
+                      "start": 2.06,
+                      "end": 2.76
+                    },
+                    {
+                      "word": " Zeiten",
+                      "start": 2.76,
+                      "end": 3.18
+                    },
+                    {
+                      "word": " entlang",
+                      "start": 3.18,
+                      "end": 3.62
+                    },
+                    {
+                      "word": " ihrer",
+                      "start": 3.62,
+                      "end": 3.88
+                    },
+                    {
+                      "word": " Strecken.",
+                      "start": 3.88,
+                      "end": 4.32
+                    }
+                  ]
+                },
+                {
+                  "start": 4.88,
+                  "end": 8.74,
+                  "text": " Häufig orientierten sie sich an der Ortszeit einer Hauptstadt.",
+                  "words": [
+                    {
+                      "word": " Häufig",
+                      "start": 4.88,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " orientierten",
+                      "start": 5.72,
+                      "end": 6.56
+                    },
+                    {
+                      "word": " sie",
+                      "start": 6.56,
+                      "end": 6.72
+                    },
+                    {
+                      "word": " sich",
+                      "start": 6.72,
+                      "end": 6.96
+                    },
+                    {
+                      "word": " an",
+                      "start": 6.96,
+                      "end": 7.2
+                    },
+                    {
+                      "word": " der",
+                      "start": 7.2,
+                      "end": 7.32
+                    },
+                    {
+                      "word": " Ortszeit",
+                      "start": 7.32,
+                      "end": 7.98
+                    },
+                    {
+                      "word": " einer",
+                      "start": 7.98,
+                      "end": 8.24
+                    },
+                    {
+                      "word": " Hauptstadt.",
+                      "start": 8.24,
+                      "end": 8.74
+                    }
+                  ]
+                },
+                {
+                  "start": 9.06,
+                  "end": 11.02,
+                  "text": " Das erleichterte den Betrieb.",
+                  "words": [
+                    {
+                      "word": " Das",
+                      "start": 9.06,
+                      "end": 9.74
+                    },
+                    {
+                      "word": " erleichterte",
+                      "start": 9.74,
+                      "end": 10.38
+                    },
+                    {
+                      "word": " den",
+                      "start": 10.38,
+                      "end": 10.6
+                    },
+                    {
+                      "word": " Betrieb.",
+                      "start": 10.6,
+                      "end": 11.02
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "d7d5a07e27da3b53d0e4751d7c238ab11ac59c30ae659f9598acafa9909b10ef",
+          "start": 38.416667000000004,
+          "duration": 11.833333
+        },
+        {
+          "scene_id": "grenzen",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "clocks",
+            "caption": "Verschiedene Bahnzeiten treffen aufeinander",
+            "final_export_checked": true,
+            "scene_export_sha256": "380ad3328116c8f1deab7f5f0c1ca6ea880be86df3a5af32d63f4ecc892a6088"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " An Grenzen trafen trotzdem unterschiedliche Systeme aufeinander.  Am Bodensee galten etwa die Zeiten von Stuttgart, München und weiteren Hauptstädten.  Die Unterschiede betrugen wenige Minuten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "2cc3d985564546b1adfa9f76b853a0c5cec3c0a71f9ce31b5257ae6b0022bc39",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "3a8eec7d563e074136e1a2b025e28d92780ee7178f40901b529633e37d09b85e",
+            "recognition": {
+              "text": " An Grenzen trafen trotzdem unterschiedliche Systeme aufeinander.  Am Bodensee galten etwa die Zeiten von Stuttgart, München und weiteren Hauptstädten.  Die Unterschiede betrugen wenige Minuten.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.6,
+                  "text": " An Grenzen trafen trotzdem unterschiedliche Systeme aufeinander.",
+                  "words": [
+                    {
+                      "word": " An",
+                      "start": 0.0,
+                      "end": 0.66
+                    },
+                    {
+                      "word": " Grenzen",
+                      "start": 0.66,
+                      "end": 1.04
+                    },
+                    {
+                      "word": " trafen",
+                      "start": 1.04,
+                      "end": 1.4
+                    },
+                    {
+                      "word": " trotzdem",
+                      "start": 1.4,
+                      "end": 1.92
+                    },
+                    {
+                      "word": " unterschiedliche",
+                      "start": 1.92,
+                      "end": 2.5
+                    },
+                    {
+                      "word": " Systeme",
+                      "start": 2.5,
+                      "end": 3.02
+                    },
+                    {
+                      "word": " aufeinander.",
+                      "start": 3.02,
+                      "end": 3.6
+                    }
+                  ]
+                },
+                {
+                  "start": 4.08,
+                  "end": 8.28,
+                  "text": " Am Bodensee galten etwa die Zeiten von Stuttgart, München und weiteren Hauptstädten.",
+                  "words": [
+                    {
+                      "word": " Am",
+                      "start": 4.08,
+                      "end": 4.2
+                    },
+                    {
+                      "word": " Bodensee",
+                      "start": 4.2,
+                      "end": 4.86
+                    },
+                    {
+                      "word": " galten",
+                      "start": 4.86,
+                      "end": 5.1
+                    },
+                    {
+                      "word": " etwa",
+                      "start": 5.1,
+                      "end": 5.32
+                    },
+                    {
+                      "word": " die",
+                      "start": 5.32,
+                      "end": 5.56
+                    },
+                    {
+                      "word": " Zeiten",
+                      "start": 5.56,
+                      "end": 5.84
+                    },
+                    {
+                      "word": " von",
+                      "start": 5.84,
+                      "end": 6.14
+                    },
+                    {
+                      "word": " Stuttgart,",
+                      "start": 6.14,
+                      "end": 6.6
+                    },
+                    {
+                      "word": " München",
+                      "start": 6.72,
+                      "end": 7.02
+                    },
+                    {
+                      "word": " und",
+                      "start": 7.02,
+                      "end": 7.24
+                    },
+                    {
+                      "word": " weiteren",
+                      "start": 7.24,
+                      "end": 7.6
+                    },
+                    {
+                      "word": " Hauptstädten.",
+                      "start": 7.6,
+                      "end": 8.28
+                    }
+                  ]
+                },
+                {
+                  "start": 8.42,
+                  "end": 10.22,
+                  "text": " Die Unterschiede betrugen wenige Minuten.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 8.42,
+                      "end": 8.6
+                    },
+                    {
+                      "word": " Unterschiede",
+                      "start": 8.6,
+                      "end": 9.12
+                    },
+                    {
+                      "word": " betrugen",
+                      "start": 9.12,
+                      "end": 9.46
+                    },
+                    {
+                      "word": " wenige",
+                      "start": 9.46,
+                      "end": 9.86
+                    },
+                    {
+                      "word": " Minuten.",
+                      "start": 9.86,
+                      "end": 10.22
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "9e24d13e77075be580f074c48738a9235b0968d9d8105fbb85566b459df9cef5",
+          "start": 50.25,
+          "duration": 11.083333
+        },
+        {
+          "scene_id": "gesetz",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "document",
+            "caption": "1. April 1893",
+            "final_export_checked": true,
+            "scene_export_sha256": "e80457541c008f1ed75c2f4d54ed06f4af99d0f84fd11e8c1be64912c6d6b4b4"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9913793103448276,
+            "transcript": " Die Lösung für Deutschland wurde gesetzlich festgelegt.  Am 1. April 1893 krat die einheitliche Zeitbestimmung in Kraft.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "b18641bc383f4cedff4090afffcc2addd53d20184812a768b81afd51cd0cc96c",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "85f5046c3e5d5c8fed94f6865f9eedfa2a233890a5ac596aeff904cc340b61cc",
+            "recognition": {
+              "text": " Die Lösung für Deutschland wurde gesetzlich festgelegt.  Am 1. April 1893 krat die einheitliche Zeitbestimmung in Kraft.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.28,
+                  "text": " Die Lösung für Deutschland wurde gesetzlich festgelegt.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.42
+                    },
+                    {
+                      "word": " Lösung",
+                      "start": 0.42,
+                      "end": 0.78
+                    },
+                    {
+                      "word": " für",
+                      "start": 0.78,
+                      "end": 0.96
+                    },
+                    {
+                      "word": " Deutschland",
+                      "start": 0.96,
+                      "end": 1.48
+                    },
+                    {
+                      "word": " wurde",
+                      "start": 1.48,
+                      "end": 1.74
+                    },
+                    {
+                      "word": " gesetzlich",
+                      "start": 1.74,
+                      "end": 2.38
+                    },
+                    {
+                      "word": " festgelegt.",
+                      "start": 2.38,
+                      "end": 3.28
+                    }
+                  ]
+                },
+                {
+                  "start": 3.58,
+                  "end": 9.06,
+                  "text": " Am 1. April 1893 krat die einheitliche Zeitbestimmung in Kraft.",
+                  "words": [
+                    {
+                      "word": " Am",
+                      "start": 3.58,
+                      "end": 3.72
+                    },
+                    {
+                      "word": " 1.",
+                      "start": 3.72,
+                      "end": 3.96
+                    },
+                    {
+                      "word": " April",
+                      "start": 4.1,
+                      "end": 4.54
+                    },
+                    {
+                      "word": " 1893",
+                      "start": 4.54,
+                      "end": 6.24
+                    },
+                    {
+                      "word": " krat",
+                      "start": 6.24,
+                      "end": 6.84
+                    },
+                    {
+                      "word": " die",
+                      "start": 6.84,
+                      "end": 7.08
+                    },
+                    {
+                      "word": " einheitliche",
+                      "start": 7.08,
+                      "end": 7.76
+                    },
+                    {
+                      "word": " Zeitbestimmung",
+                      "start": 7.76,
+                      "end": 8.5
+                    },
+                    {
+                      "word": " in",
+                      "start": 8.5,
+                      "end": 8.8
+                    },
+                    {
+                      "word": " Kraft.",
+                      "start": 8.8,
+                      "end": 9.06
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "5acc58df8878e8ce88a7de88e57f3ea7e8a519e1d7099ca8154aac358ef506f8",
+          "start": 61.333332999999996,
+          "duration": 9.791667
+        },
+        {
+          "scene_id": "meridian",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "timeline",
+            "caption": "Ein gemeinsamer Bezug für Deutschland",
+            "final_export_checked": true,
+            "scene_export_sha256": "14768cb3f277e0afb711bd35ea6a224e347689b09147f870323b0a9fddf4c508"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Als Bezug bestimmte das Gesetz die mittlere Sonnenzeit am 15. Längengrad östlich von Greenwich.  Damit gab es eine gemeinsame gesetzliche Uhrzeit im ganzen Land.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "fcd921d3743c16c754a98e90b048cdb855780b61c148d99a2c70ba7ac808953d",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "fe93be24c28a2d65265ae4dfd3cd09dd1f8378f21a35276096df7f00eb008f52",
+            "recognition": {
+              "text": " Als Bezug bestimmte das Gesetz die mittlere Sonnenzeit am 15. Längengrad östlich von Greenwich.  Damit gab es eine gemeinsame gesetzliche Uhrzeit im ganzen Land.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 5.64,
+                  "text": " Als Bezug bestimmte das Gesetz die mittlere Sonnenzeit am 15. Längengrad östlich von Greenwich.",
+                  "words": [
+                    {
+                      "word": " Als",
+                      "start": 0.0,
+                      "end": 0.54
+                    },
+                    {
+                      "word": " Bezug",
+                      "start": 0.54,
+                      "end": 0.92
+                    },
+                    {
+                      "word": " bestimmte",
+                      "start": 0.92,
+                      "end": 1.36
+                    },
+                    {
+                      "word": " das",
+                      "start": 1.36,
+                      "end": 1.54
+                    },
+                    {
+                      "word": " Gesetz",
+                      "start": 1.54,
+                      "end": 1.96
+                    },
+                    {
+                      "word": " die",
+                      "start": 1.96,
+                      "end": 2.26
+                    },
+                    {
+                      "word": " mittlere",
+                      "start": 2.26,
+                      "end": 2.58
+                    },
+                    {
+                      "word": " Sonnenzeit",
+                      "start": 2.58,
+                      "end": 3.16
+                    },
+                    {
+                      "word": " am",
+                      "start": 3.16,
+                      "end": 3.36
+                    },
+                    {
+                      "word": " 15.",
+                      "start": 3.36,
+                      "end": 3.78
+                    },
+                    {
+                      "word": " Längengrad",
+                      "start": 3.96,
+                      "end": 4.44
+                    },
+                    {
+                      "word": " östlich",
+                      "start": 4.44,
+                      "end": 4.86
+                    },
+                    {
+                      "word": " von",
+                      "start": 4.86,
+                      "end": 5.14
+                    },
+                    {
+                      "word": " Greenwich.",
+                      "start": 5.14,
+                      "end": 5.64
+                    }
+                  ]
+                },
+                {
+                  "start": 6.48,
+                  "end": 9.76,
+                  "text": " Damit gab es eine gemeinsame gesetzliche Uhrzeit im ganzen Land.",
+                  "words": [
+                    {
+                      "word": " Damit",
+                      "start": 6.48,
+                      "end": 6.72
+                    },
+                    {
+                      "word": " gab",
+                      "start": 6.72,
+                      "end": 6.96
+                    },
+                    {
+                      "word": " es",
+                      "start": 6.96,
+                      "end": 7.14
+                    },
+                    {
+                      "word": " eine",
+                      "start": 7.14,
+                      "end": 7.36
+                    },
+                    {
+                      "word": " gemeinsame",
+                      "start": 7.36,
+                      "end": 7.94
+                    },
+                    {
+                      "word": " gesetzliche",
+                      "start": 7.94,
+                      "end": 8.52
+                    },
+                    {
+                      "word": " Uhrzeit",
+                      "start": 8.52,
+                      "end": 8.98
+                    },
+                    {
+                      "word": " im",
+                      "start": 8.98,
+                      "end": 9.26
+                    },
+                    {
+                      "word": " ganzen",
+                      "start": 9.26,
+                      "end": 9.48
+                    },
+                    {
+                      "word": " Land.",
+                      "start": 9.48,
+                      "end": 9.76
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "2c45ff193be48db4df5daa5302ca208f6168e9272d8b6f4e1e73a19d8e77e0fc",
+          "start": 71.125,
+          "duration": 10.541667
+        },
+        {
+          "scene_id": "erklaerung",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "clocks",
+            "caption": "Das Netz braucht Abstimmung",
+            "final_export_checked": true,
+            "scene_export_sha256": "9a2441510a794094db24ee5f48768d2ddc71acd2476cee060fa20cf30547d545"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Eisenbahn hat also die Zeit nicht erfunden.  Ihr überregionales Netz machte aber besonders deutlich, warum viele unterschiedliche Ortszeiten  für gemeinsame Abläufe zum Problem werden.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "b4dc2013d86997318c2e688c7e326ef413ab3ea4eb99e085d4b998caa8a5609d",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "e882c590f8bde0d08aee1b19cf933e70e9fe96782d6e523104dfd6466b62833e",
+            "recognition": {
+              "text": " Die Eisenbahn hat also die Zeit nicht erfunden.  Ihr überregionales Netz machte aber besonders deutlich, warum viele unterschiedliche Ortszeiten  für gemeinsame Abläufe zum Problem werden.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.32,
+                  "text": " Die Eisenbahn hat also die Zeit nicht erfunden.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.78
+                    },
+                    {
+                      "word": " Eisenbahn",
+                      "start": 0.78,
+                      "end": 1.4
+                    },
+                    {
+                      "word": " hat",
+                      "start": 1.4,
+                      "end": 1.58
+                    },
+                    {
+                      "word": " also",
+                      "start": 1.58,
+                      "end": 1.82
+                    },
+                    {
+                      "word": " die",
+                      "start": 1.82,
+                      "end": 2.04
+                    },
+                    {
+                      "word": " Zeit",
+                      "start": 2.04,
+                      "end": 2.24
+                    },
+                    {
+                      "word": " nicht",
+                      "start": 2.24,
+                      "end": 2.54
+                    },
+                    {
+                      "word": " erfunden.",
+                      "start": 2.54,
+                      "end": 3.32
+                    }
+                  ]
+                },
+                {
+                  "start": 3.6,
+                  "end": 9.0,
+                  "text": " Ihr überregionales Netz machte aber besonders deutlich, warum viele unterschiedliche Ortszeiten",
+                  "words": [
+                    {
+                      "word": " Ihr",
+                      "start": 3.6,
+                      "end": 3.78
+                    },
+                    {
+                      "word": " überregionales",
+                      "start": 3.78,
+                      "end": 4.64
+                    },
+                    {
+                      "word": " Netz",
+                      "start": 4.64,
+                      "end": 4.92
+                    },
+                    {
+                      "word": " machte",
+                      "start": 4.92,
+                      "end": 5.42
+                    },
+                    {
+                      "word": " aber",
+                      "start": 5.42,
+                      "end": 5.62
+                    },
+                    {
+                      "word": " besonders",
+                      "start": 5.62,
+                      "end": 6.0
+                    },
+                    {
+                      "word": " deutlich,",
+                      "start": 6.0,
+                      "end": 6.56
+                    },
+                    {
+                      "word": " warum",
+                      "start": 6.88,
+                      "end": 7.18
+                    },
+                    {
+                      "word": " viele",
+                      "start": 7.18,
+                      "end": 7.56
+                    },
+                    {
+                      "word": " unterschiedliche",
+                      "start": 7.56,
+                      "end": 8.32
+                    },
+                    {
+                      "word": " Ortszeiten",
+                      "start": 8.32,
+                      "end": 9.0
+                    }
+                  ]
+                },
+                {
+                  "start": 9.0,
+                  "end": 11.28,
+                  "text": " für gemeinsame Abläufe zum Problem werden.",
+                  "words": [
+                    {
+                      "word": " für",
+                      "start": 9.0,
+                      "end": 9.32
+                    },
+                    {
+                      "word": " gemeinsame",
+                      "start": 9.32,
+                      "end": 9.88
+                    },
+                    {
+                      "word": " Abläufe",
+                      "start": 9.88,
+                      "end": 10.42
+                    },
+                    {
+                      "word": " zum",
+                      "start": 10.42,
+                      "end": 10.72
+                    },
+                    {
+                      "word": " Problem",
+                      "start": 10.72,
+                      "end": 11.0
+                    },
+                    {
+                      "word": " werden.",
+                      "start": 11.0,
+                      "end": 11.28
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "325089c3410a1c6a76ca30eabcf8c3ba7ba11653f80674191627a8b32c5e1219",
+          "start": 81.666667,
+          "duration": 12.041667
+        },
+        {
+          "scene_id": "heute",
+          "visual": {
+            "source": "pexels",
+            "asset_id": 35743550,
+            "source_url": "https://www.pexels.com/video/monochrome-empty-train-platform-scene-35743550/",
+            "creator": "Reyhan  🖤",
+            "illustration": true,
+            "sha256": "62dd56e2552f53dada660046037afaf07feadb6ecbac6275278f017925504c01",
+            "passed": true,
+            "subject_audit": {
+              "passed": true,
+              "model": "openai/clip-vit-base-patch32",
+              "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+              "tested_subject": "A real railway station with tracks or a passenger train.",
+              "margins": [
+                6.037145614624023,
+                4.539407730102539,
+                5.1629791259765625
+              ]
+            },
+            "export_subject_audit": {
+              "passed": true,
+              "model": "openai/clip-vit-base-patch32",
+              "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+              "tested_subject": "A real railway station with tracks or a passenger train.",
+              "margins": [
+                6.566141128540039,
+                4.365392684936523,
+                5.23750114440918
+              ]
+            },
+            "final_export_checked": true,
+            "scene_export_sha256": "29772557ba33b9829880bac127ec17ac44e2aca5a06a6c107461b5dc47dcb9b2"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Diesen Gedanken kennst du bis heute.  Bei einem Anschluss zählt, dass alle dieselbe Uhrzeit meinen.  Hinter einer alltäglichen Selbstverständlichkeit steckt die Geschichte vernetzter Orte.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "1018a39ac76aa743c56d5ceba6f605dc89eb21e63b2231aeb4177253e856a7ac",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "1405af2e12a97affbf671e76aabd35ffeb742e6b92bd72f15ecf367b7f284a1e",
+            "recognition": {
+              "text": " Diesen Gedanken kennst du bis heute.  Bei einem Anschluss zählt, dass alle dieselbe Uhrzeit meinen.  Hinter einer alltäglichen Selbstverständlichkeit steckt die Geschichte vernetzter Orte.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 2.22,
+                  "text": " Diesen Gedanken kennst du bis heute.",
+                  "words": [
+                    {
+                      "word": " Diesen",
+                      "start": 0.0,
+                      "end": 0.78
+                    },
+                    {
+                      "word": " Gedanken",
+                      "start": 0.78,
+                      "end": 1.1
+                    },
+                    {
+                      "word": " kennst",
+                      "start": 1.1,
+                      "end": 1.48
+                    },
+                    {
+                      "word": " du",
+                      "start": 1.48,
+                      "end": 1.54
+                    },
+                    {
+                      "word": " bis",
+                      "start": 1.54,
+                      "end": 1.72
+                    },
+                    {
+                      "word": " heute.",
+                      "start": 1.72,
+                      "end": 2.22
+                    }
+                  ]
+                },
+                {
+                  "start": 2.6,
+                  "end": 5.72,
+                  "text": " Bei einem Anschluss zählt, dass alle dieselbe Uhrzeit meinen.",
+                  "words": [
+                    {
+                      "word": " Bei",
+                      "start": 2.6,
+                      "end": 2.68
+                    },
+                    {
+                      "word": " einem",
+                      "start": 2.68,
+                      "end": 2.96
+                    },
+                    {
+                      "word": " Anschluss",
+                      "start": 2.96,
+                      "end": 3.42
+                    },
+                    {
+                      "word": " zählt,",
+                      "start": 3.42,
+                      "end": 3.78
+                    },
+                    {
+                      "word": " dass",
+                      "start": 4.08,
+                      "end": 4.22
+                    },
+                    {
+                      "word": " alle",
+                      "start": 4.22,
+                      "end": 4.42
+                    },
+                    {
+                      "word": " dieselbe",
+                      "start": 4.42,
+                      "end": 4.94
+                    },
+                    {
+                      "word": " Uhrzeit",
+                      "start": 4.94,
+                      "end": 5.44
+                    },
+                    {
+                      "word": " meinen.",
+                      "start": 5.44,
+                      "end": 5.72
+                    }
+                  ]
+                },
+                {
+                  "start": 6.1,
+                  "end": 10.04,
+                  "text": " Hinter einer alltäglichen Selbstverständlichkeit steckt die Geschichte vernetzter Orte.",
+                  "words": [
+                    {
+                      "word": " Hinter",
+                      "start": 6.1,
+                      "end": 6.3
+                    },
+                    {
+                      "word": " einer",
+                      "start": 6.3,
+                      "end": 6.48
+                    },
+                    {
+                      "word": " alltäglichen",
+                      "start": 6.48,
+                      "end": 7.28
+                    },
+                    {
+                      "word": " Selbstverständlichkeit",
+                      "start": 7.28,
+                      "end": 8.28
+                    },
+                    {
+                      "word": " steckt",
+                      "start": 8.28,
+                      "end": 8.6
+                    },
+                    {
+                      "word": " die",
+                      "start": 8.6,
+                      "end": 8.78
+                    },
+                    {
+                      "word": " Geschichte",
+                      "start": 8.78,
+                      "end": 9.14
+                    },
+                    {
+                      "word": " vernetzter",
+                      "start": 9.14,
+                      "end": 9.64
+                    },
+                    {
+                      "word": " Orte.",
+                      "start": 9.64,
+                      "end": 10.04
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "6a07463c66cd42960ed89ca82d806df68c989a333769e089b05815eaea0ab93e",
+          "start": 93.70833400000001,
+          "duration": 10.708333
+        },
+        {
+          "scene_id": "schluss",
+          "visual": {
+            "source": "own_explanatory_animation",
+            "passed": true,
+            "visual": "clocks",
+            "caption": "Welche Geschichte interessiert dich?",
+            "final_export_checked": true,
+            "scene_export_sha256": "0ee6fbcbb53a1e2ff1f2e689999781f2e161c293349a6f3d3c9b2f798ea6bd1b"
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.991869918699187,
+            "transcript": " Welche Alltagsregel sollten wir als nächstes erklären?  Folge den Kanal für Geschichten, die unsere Welt verständlicher machen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "0f1096ce442ea923ebba9fbcf6d1ee9e8cb384a50fc6e50e824a75a5c58a7adf",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "9aa98fd5878428771df4c8efca3263e4c74e59c2cd4207419027114ba8169467",
+            "recognition": {
+              "text": " Welche Alltagsregel sollten wir als nächstes erklären?  Folge den Kanal für Geschichten, die unsere Welt verständlicher machen.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.02,
+                  "text": " Welche Alltagsregel sollten wir als nächstes erklären?",
+                  "words": [
+                    {
+                      "word": " Welche",
+                      "start": 0.0,
+                      "end": 0.56
+                    },
+                    {
+                      "word": " Alltagsregel",
+                      "start": 0.56,
+                      "end": 1.46
+                    },
+                    {
+                      "word": " sollten",
+                      "start": 1.46,
+                      "end": 1.76
+                    },
+                    {
+                      "word": " wir",
+                      "start": 1.76,
+                      "end": 1.98
+                    },
+                    {
+                      "word": " als",
+                      "start": 1.98,
+                      "end": 2.16
+                    },
+                    {
+                      "word": " nächstes",
+                      "start": 2.16,
+                      "end": 2.58
+                    },
+                    {
+                      "word": " erklären?",
+                      "start": 2.58,
+                      "end": 3.02
+                    }
+                  ]
+                },
+                {
+                  "start": 3.88,
+                  "end": 6.78,
+                  "text": " Folge den Kanal für Geschichten, die unsere Welt verständlicher machen.",
+                  "words": [
+                    {
+                      "word": " Folge",
+                      "start": 3.88,
+                      "end": 4.06
+                    },
+                    {
+                      "word": " den",
+                      "start": 4.06,
+                      "end": 4.26
+                    },
+                    {
+                      "word": " Kanal",
+                      "start": 4.26,
+                      "end": 4.62
+                    },
+                    {
+                      "word": " für",
+                      "start": 4.62,
+                      "end": 4.84
+                    },
+                    {
+                      "word": " Geschichten,",
+                      "start": 4.84,
+                      "end": 5.3
+                    },
+                    {
+                      "word": " die",
+                      "start": 5.34,
+                      "end": 5.54
+                    },
+                    {
+                      "word": " unsere",
+                      "start": 5.54,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " Welt",
+                      "start": 5.72,
+                      "end": 5.96
+                    },
+                    {
+                      "word": " verständlicher",
+                      "start": 5.96,
+                      "end": 6.52
+                    },
+                    {
+                      "word": " machen.",
+                      "start": 6.52,
+                      "end": 6.78
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "6daee42ab50664a02160f3926bf7fc421b39666f39ed66361fa23480b0089a60",
+          "start": 104.416667,
+          "duration": 7.541667
+        }
+      ]
+    }
+  }
+}
