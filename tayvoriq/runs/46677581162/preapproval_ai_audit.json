@@ -1,0 +1,463 @@
+{
+  "passed": true,
+  "human_review_allowed": true,
+  "quality_gates_weakened": false,
+  "visual_review": {
+    "passed": true,
+    "scenes": [
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+        "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+        "independent_audit": {
+          "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+          "scene_id": "luftpanzer",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            62.3,
+            66,
+            69.7
+          ],
+          "frame_sha256": [
+            "ec2ec0958f2b31063e10a055604352428a3dbcf8f619c3cfc49eed85b833c1bc",
+            "7b34bd4e313103ac775ad1930b41b498d4a494c95d8f4020aff6e2f11d53e0c5",
+            "eb9b5151835f0b03650232ba5c71eb00685c4e67f5a3eb8b1f3d0d34684107da"
+          ],
+          "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+        },
+        "used_segments": [
+          [
+            62,
+            8
+          ],
+          [
+            34,
+            1.666666666666666
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "dc1a1a1a5fefa7b37c1bbd128dc2ecda682ee0acd16222e6e66a30c6760ed2b7",
+        "export_frame_sha256": [
+          "efb7439027c8382a13ca1b7d68f984b0c1bc96b4c4afd5ef892452ad6baf56b7",
+          "1d8476cd2ec5c0a809ccf7003afe9a4baf2e21cdc297e8798396048ee07fe708",
+          "a2c1d4d95ac4e6bfc199dfe876553e57768bb184b03e7db2fdb3d2d59f3dbd28"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+        "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+        "independent_audit": {
+          "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+          "scene_id": "auftrag",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            24.3,
+            29.0,
+            33.7
+          ],
+          "frame_sha256": [
+            "0cc807996ceff1a4cde68d364c8fd438f949a5c7bc6d712fcdb3fd552ba421fe",
+            "a11aeb25ca4ceb17d6a4ded8cff0527e38a0a577f3f94087afbdf9651e0e09ce",
+            "af8e309cf3223b92aae587b36f7ca60a3948f74685bb4e71d1afbf83fc6cdce4"
+          ],
+          "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+        },
+        "used_segments": [
+          [
+            24,
+            10
+          ],
+          [
+            39,
+            0.08333333333333393
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "3d6a355743b41a0ad819cf65da954b04426c4e0b2d38a29e74df5e329af16c3e",
+        "export_frame_sha256": [
+          "eed42bee631c2d9117cb370316dff67c5a6c9a15bebfb5f7532d7a4857841d72",
+          "fa437aad80c81e15216581741044c2400677caac236be6883832f13cf2989962",
+          "1034da01f1878e7494d9daf72c540cd595433a53ba759843fdee1692551a044a"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+        "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+        "independent_audit": {
+          "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+          "scene_id": "glaubwuerdig",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            28.3,
+            29.5,
+            30.7
+          ],
+          "frame_sha256": [
+            "37c31f959671588ff09d735f4ee25e918392a96487ecfc3c8584ddc4cc26e2e2",
+            "6dd2a89342960aa3c515acd25e2b9bfe186252ca836005f0a4234eb63bc74914",
+            "d60bc52f80e2ece995483eaa08856295111d41a1481c815d2b528ce9d1d66c47"
+          ],
+          "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+        },
+        "used_segments": [
+          [
+            28,
+            3
+          ],
+          [
+            33,
+            6
+          ],
+          [
+            48,
+            1.25
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "dbadcbe98e7753b5be7db68a37ab8305d7390e1361b0a5441382b72e8637bab4",
+        "export_frame_sha256": [
+          "5176f89c8950568d185b16a29b2bcbd3b090df590c951d592696e4efeb2ce1d0",
+          "acf423c9a43f6e7d87d1fa39a9240b10475475323fd35e18d1ba5ca4fb248f0c",
+          "8f4bef250e37520d0650e4cdc8b507d8059af77f6ffaa9e5bdce569f999172f8"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+        "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+        "independent_audit": {
+          "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+          "scene_id": "team",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            24.3,
+            26.0,
+            27.7
+          ],
+          "frame_sha256": [
+            "0cc807996ceff1a4cde68d364c8fd438f949a5c7bc6d712fcdb3fd552ba421fe",
+            "c656578bd5ca5f3cb9bc2904b8cff0a38242f2425d5ccc82e1733039219496d6",
+            "782b26b8e21d986d957fab1b31da8e20ef0819fe82a5e4323d06a328f4f03ba5"
+          ],
+          "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+        },
+        "used_segments": [
+          [
+            24,
+            4
+          ],
+          [
+            35,
+            3
+          ],
+          [
+            39,
+            3.208333333333334
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "f98c0200904af4bf5df993a0dba6edd294c73115c4f15f1e3335b0a63853ae0d",
+        "export_frame_sha256": [
+          "ad77f93a2e1d02067792bcbd2932475a52135d6be180f27b907a01bda77541d7",
+          "76892f4936277bd456c35182d8850af627c2116f33f872b8747456e01d0672ce",
+          "e8af56a05a278e22e43462b937f8da2747b76e8ff4438d46b318ea117bc5eb5c"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+        "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+        "independent_audit": {
+          "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+          "scene_id": "geraeusche",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            51.3,
+            53.0,
+            54.7
+          ],
+          "frame_sha256": [
+            "600bc8dd5715c189d020224f49acfa5979f764079f009c51086cd9bb76ba09d5",
+            "5c66a87aacefb2e0829c3306b14a3aecb89bf3328b39e7df253cff3bc32cdeee",
+            "b55bea1736c2d4aec5b21cafe5d71d63dbbdedddd6bceed24d38ddba031cd56c"
+          ],
+          "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+        },
+        "used_segments": [
+          [
+            51,
+            4
+          ],
+          [
+            43,
+            7.541666666666666
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "76c481e16aadc96f1111bea402e4a580895728e7129f3f3e8e0dad79cbffad68",
+        "export_frame_sha256": [
+          "fe6210dd084727e1559004b775430fb816df7a84ebfae783c6c0666ffbbaee10",
+          "c12561ac95ff48d9ec628ff6e93dc11e5847d665d6b200573a64d142548afcd3",
+          "24a2899dc0808c1e35f0a5f3fc19d68236d9ce46f8a0cb0e47445d0934fc866b"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+        "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+        "independent_audit": {
+          "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+          "scene_id": "funk",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            51.3,
+            53.0,
+            54.7
+          ],
+          "frame_sha256": [
+            "600bc8dd5715c189d020224f49acfa5979f764079f009c51086cd9bb76ba09d5",
+            "5c66a87aacefb2e0829c3306b14a3aecb89bf3328b39e7df253cff3bc32cdeee",
+            "b55bea1736c2d4aec5b21cafe5d71d63dbbdedddd6bceed24d38ddba031cd56c"
+          ],
+          "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+        },
+        "used_segments": [
+          [
+            51,
+            4
+          ],
+          [
+            31,
+            2
+          ],
+          [
+            39,
+            4.0
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "814fda17c147152de7213b04b99a75f380b662269645ce8bd337517cc3fc8a56",
+        "export_frame_sha256": [
+          "65a94e5659fb9bd20a4e82d190260c19820c62c94a28da61428b4a5f132a1031",
+          "527d119d10f63b478a9c3e75a71127e6d6a0319041c19af0fdb7626ed2041953",
+          "acf6e766c72e4d81c044c3683e12e4557236c43fbf7cedd557e69fbca299a631"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+        "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+        "independent_audit": {
+          "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+          "scene_id": "rhein",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            60.3,
+            64.5,
+            68.7
+          ],
+          "frame_sha256": [
+            "f46b614a0e56f39cc11bc9d60cb40167aedc2fb0909dfe5fdde6a3cbf30b59cf",
+            "5c8e0ca23aa481f68aa2743f422a30e9845cb0991806178564c18bf9da4a550c",
+            "ea46dd845ede1c903c9f77cdd0cfafaf71d529306d53f6d66fb1835fe760bbbe"
+          ],
+          "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+        },
+        "used_segments": [
+          [
+            60,
+            9
+          ],
+          [
+            28,
+            3
+          ],
+          [
+            74,
+            1.083333333333334
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "de931120d8407b66d52c36c4ca2cc374d1da516a10df9a6ced69a7ce3a5dc378",
+        "export_frame_sha256": [
+          "f644ddccf190a63a0e795639b3101b5644615d4cd37fadccc2a29fa371d43f64",
+          "35938ee8c44c6a45a8492387460daa8066686a73fd25758bb8034baddf1887c8",
+          "0a2fa6109f639f7bc6ee595e40427812e9edca9497b2ed49bcf0933be8b98dd9"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+        "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+        "independent_audit": {
+          "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+          "scene_id": "aufloesung",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            65.3,
+            69.5,
+            73.7
+          ],
+          "frame_sha256": [
+            "5a3964bd3402e709d8a7181cea85b2242c797c6997662e35ec545cb8521622ac",
+            "ac1d7d07f0c6cdc5ba52929f54499047d906ade98640a05e4ffed99dcde4c89a",
+            "ea6a644dc6945d02f5398d49c359dbbf75f6e2a8fd97653d4a8ad3bb02ce29ad"
+          ],
+          "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+        },
+        "used_segments": [
+          [
+            65,
+            9
+          ],
+          [
+            34,
+            2.0
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "f759fb7c276f6b3d8879084e23aaa55c867a2873f71af0ae439cdd5a74d16494",
+        "export_frame_sha256": [
+          "aae5b684136b2c6833540ef722aa3c0b45aa4aa7d8ef510a794936da3a9f67e9",
+          "40f29e80439fb5d5f20fafdf1492dd41c989dabd8f7396469d001ca2fe404b8e",
+          "f96223ea00690bb0e4b42347d944516f8979dbf810a829b4eb70c70a8176c6d0"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+        "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+        "independent_audit": {
+          "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+          "scene_id": "ausblick",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            24.3,
+            26.0,
+            27.7
+          ],
+          "frame_sha256": [
+            "0cc807996ceff1a4cde68d364c8fd438f949a5c7bc6d712fcdb3fd552ba421fe",
+            "c656578bd5ca5f3cb9bc2904b8cff0a38242f2425d5ccc82e1733039219496d6",
+            "782b26b8e21d986d957fab1b31da8e20ef0819fe82a5e4323d06a328f4f03ba5"
+          ],
+          "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+        },
+        "used_segments": [
+          [
+            24,
+            4
+          ],
+          [
+            60,
+            5
+          ],
+          [
+            69,
+            2.041666666666666
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "0b323a344a5471daf5a3bbe5c83696b82070521771187a23eea2b3473e3e0e52",
+        "export_frame_sha256": [
+          "aea8d65d0bd6aafb2b29ad4be48de609e66f54179a2672749af501985300b47d",
+          "943f7e527fa594f6cc165aa01b619a2faf7e7a6a8bb0067581ce30dc4a656306",
+          "d55efa79c81aef7f3976d5681e9dfd95a2dad96f77c72d9d2ad59c0a22e7f5c0"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      }
+    ]
+  },
+  "audio_reports": {
+    "youtube_shorts": {
+      "passed": true,
+      "postmux_checked": true
+    },
+    "tiktok": {
+      "passed": true,
+      "postmux_checked": true
+    }
+  }
+}
