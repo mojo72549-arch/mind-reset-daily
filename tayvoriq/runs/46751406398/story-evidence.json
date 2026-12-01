@@ -1,0 +1,4038 @@
+{
+  "audio_assembly": {
+    "method": "single_pcm_stream_before_one_aac_encode",
+    "sample_rate": 24000,
+    "sha256": "363667e6ae490fe6b2bfdd16bb1d42f76bdb15a7370b68ffc57a0069fbae3929",
+    "scenes": [
+      {
+        "scene_id": "luftpanzer",
+        "source_audio_sha256": "6fcadb6efa51e14824f2258e64025f3f27f358f3849595d645bd570f1d686291",
+        "source_frames": 214080,
+        "head_frames": 4800,
+        "tail_frames": 2120,
+        "total_frames": 221000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "auftrag",
+        "source_audio_sha256": "1138332442a6def0660805eb5f483db9e8f0ef1fa2d2f9cf9d95c642681d3e6d",
+        "source_frames": 241920,
+        "head_frames": 4800,
+        "tail_frames": 2280,
+        "total_frames": 249000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "glaubwuerdig",
+        "source_audio_sha256": "76516ec41cb3ef66bafce364eca7678193949a4b01fa4de612537b189b623424",
+        "source_frames": 237120,
+        "head_frames": 4800,
+        "tail_frames": 2080,
+        "total_frames": 244000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "team",
+        "source_audio_sha256": "ee6ce550be32b351ab78c56c2212ace80390914b21e62f5004bd682b632f705c",
+        "source_frames": 259200,
+        "head_frames": 4800,
+        "tail_frames": 2000,
+        "total_frames": 266000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "geraeusche",
+        "source_audio_sha256": "4618c31e756a71c76891d9ca73a6aca13d25dfa25e0d4e6c6da3fb76d8ab0978",
+        "source_frames": 237120,
+        "head_frames": 4800,
+        "tail_frames": 2080,
+        "total_frames": 244000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "funk",
+        "source_audio_sha256": "882f550d5e4993cfe5ed3649b42cf092f62997deb6161f8756015abed3e9d723",
+        "source_frames": 224640,
+        "head_frames": 4800,
+        "tail_frames": 2560,
+        "total_frames": 232000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "rhein",
+        "source_audio_sha256": "b6b73e3d7e3fc825ac2d91ccd79ae94728e104557f4151d4188d786d50f00222",
+        "source_frames": 288000,
+        "head_frames": 4800,
+        "tail_frames": 2200,
+        "total_frames": 295000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "aufloesung",
+        "source_audio_sha256": "a5856a406d874d9691d772867dbbd51f01fa84e83c26cf828697098a0cb1d52e",
+        "source_frames": 246720,
+        "head_frames": 4800,
+        "tail_frames": 2480,
+        "total_frames": 254000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "ausblick",
+        "source_audio_sha256": "ab40c4b163fdda22c7372ce1303e326f8db6cb4942a9f4242ee069dff0e40230",
+        "source_frames": 226560,
+        "head_frames": 4800,
+        "tail_frames": 2640,
+        "total_frames": 234000,
+        "all_source_samples_preserved": true
+      }
+    ]
+  },
+  "plan_sha256": "72e9b499c3b6fc561b2f00bd6e1f02ad8db74f3d637e0e3d0613fe124ca3816d",
+  "source_context_sha256": "4e6fc45d5bf3aedf96e341d8a3edac1cb8dca4fcd5f38df41c3c4fae87e9c73a",
+  "masters": {
+    "youtube_shorts": {
+      "sha256": "751568756e3b6d570c7c207d1b8922906f7d5a4df03e3d8924d061368c2b054c",
+      "postmux_checked": true,
+      "audio_sha256": "e4d3df6fafc7460765173c975f8c7273798f3295a8aa6b241b941f218b7a249b",
+      "scenes": [
+        {
+          "scene_id": "luftpanzer",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "luftpanzer",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                62.3,
+                66,
+                69.7
+              ],
+              "frame_sha256": [
+                "ec2ec0958f2b31063e10a055604352428a3dbcf8f619c3cfc49eed85b833c1bc",
+                "7b34bd4e313103ac775ad1930b41b498d4a494c95d8f4020aff6e2f11d53e0c5",
+                "eb9b5151835f0b03650232ba5c71eb00685c4e67f5a3eb8b1f3d0d34684107da"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                62,
+                8
+              ],
+              [
+                34,
+                1.208333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "8facda425754938c6ef5250c2eda45da87f3c54d13baf80c3acb7ac69376430b",
+            "export_frame_sha256": [
+              "b307f1b2232954c052fcee5f92aba7e8f997d38911422bc5c3ff03f55cf71a24",
+              "b322527467b783eb6cc3b8a524be3df3797539d3f08d23e0f683e6f033c7db95",
+              "8544a4743d4b17d2a30da76d6ddfd9067d0853247349682b9cea3347af26284b"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9881656804733728,
+            "transcript": " Diese Panzer können nicht schießen, sie bestehen aus Stoff und Luft.  Trotzdem sollen deutsche Aufklärer der WIN eine kampfbereite Armee erkennen.  Wie kann das funktionieren?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "b2a7fac3e9e986d8c88bb9ed3d68792cd0056a52828b04212c7cb98a7075c3e7",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "9562e67df30d3c4b5e2ad7762e5f4ee650a24d31c2400c516df52715ee8bad6c",
+            "recognition": {
+              "text": " Diese Panzer können nicht schießen, sie bestehen aus Stoff und Luft.  Trotzdem sollen deutsche Aufklärer der WIN eine kampfbereite Armee erkennen.  Wie kann das funktionieren?",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.54,
+                  "text": " Diese Panzer können nicht schießen, sie bestehen aus Stoff und Luft.",
+                  "words": [
+                    {
+                      "word": " Diese",
+                      "start": 0.0,
+                      "end": 0.54
+                    },
+                    {
+                      "word": " Panzer",
+                      "start": 0.54,
+                      "end": 1.0
+                    },
+                    {
+                      "word": " können",
+                      "start": 1.0,
+                      "end": 1.2
+                    },
+                    {
+                      "word": " nicht",
+                      "start": 1.2,
+                      "end": 1.44
+                    },
+                    {
+                      "word": " schießen,",
+                      "start": 1.44,
+                      "end": 1.88
+                    },
+                    {
+                      "word": " sie",
+                      "start": 2.16,
+                      "end": 2.24
+                    },
+                    {
+                      "word": " bestehen",
+                      "start": 2.24,
+                      "end": 2.6
+                    },
+                    {
+                      "word": " aus",
+                      "start": 2.6,
+                      "end": 2.76
+                    },
+                    {
+                      "word": " Stoff",
+                      "start": 2.76,
+                      "end": 3.02
+                    },
+                    {
+                      "word": " und",
+                      "start": 3.02,
+                      "end": 3.26
+                    },
+                    {
+                      "word": " Luft.",
+                      "start": 3.26,
+                      "end": 3.54
+                    }
+                  ]
+                },
+                {
+                  "start": 3.92,
+                  "end": 7.24,
+                  "text": " Trotzdem sollen deutsche Aufklärer der WIN eine kampfbereite Armee erkennen.",
+                  "words": [
+                    {
+                      "word": " Trotzdem",
+                      "start": 3.92,
+                      "end": 4.3
+                    },
+                    {
+                      "word": " sollen",
+                      "start": 4.3,
+                      "end": 4.5
+                    },
+                    {
+                      "word": " deutsche",
+                      "start": 4.5,
+                      "end": 4.88
+                    },
+                    {
+                      "word": " Aufklärer",
+                      "start": 4.88,
+                      "end": 5.5
+                    },
+                    {
+                      "word": " der",
+                      "start": 5.5,
+                      "end": 5.56
+                    },
+                    {
+                      "word": " WIN",
+                      "start": 5.56,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " eine",
+                      "start": 5.72,
+                      "end": 5.94
+                    },
+                    {
+                      "word": " kampfbereite",
+                      "start": 5.94,
+                      "end": 6.58
+                    },
+                    {
+                      "word": " Armee",
+                      "start": 6.58,
+                      "end": 6.88
+                    },
+                    {
+                      "word": " erkennen.",
+                      "start": 6.88,
+                      "end": 7.24
+                    }
+                  ]
+                },
+                {
+                  "start": 7.56,
+                  "end": 8.64,
+                  "text": " Wie kann das funktionieren?",
+                  "words": [
+                    {
+                      "word": " Wie",
+                      "start": 7.56,
+                      "end": 7.72
+                    },
+                    {
+                      "word": " kann",
+                      "start": 7.72,
+                      "end": 7.84
+                    },
+                    {
+                      "word": " das",
+                      "start": 7.84,
+                      "end": 8.0
+                    },
+                    {
+                      "word": " funktionieren?",
+                      "start": 8.0,
+                      "end": 8.64
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "4bc963e08d039a5d776b780461431c153391d68b00e3ea3eaf28cbfecb5a876e",
+          "start": 0,
+          "duration": 9.208333
+        },
+        {
+          "scene_id": "auftrag",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "auftrag",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                24.3,
+                29.0,
+                33.7
+              ],
+              "frame_sha256": [
+                "0cc807996ceff1a4cde68d364c8fd438f949a5c7bc6d712fcdb3fd552ba421fe",
+                "a11aeb25ca4ceb17d6a4ded8cff0527e38a0a577f3f94087afbdf9651e0e09ce",
+                "af8e309cf3223b92aae587b36f7ca60a3948f74685bb4e71d1afbf83fc6cdce4"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                24,
+                10
+              ],
+              [
+                39,
+                0.375
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "6c1e995459e9e50f6af7f51e6cf10880b4cbac5d39c91aa57c5e75897e8697af",
+            "export_frame_sha256": [
+              "9670095fd2591a1f69cbb059bd88d1b881215d385589c81253d232b816d1e907",
+              "a44277af1a56075c22f6d16587cf4662cacc190851a34a86dc3eceb499362aa0",
+              "f959208d2699ffb8c0e379a97ec815068090d8ba5279fa636dc000c44b903c91"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Im Zweiten Weltkrieg bekommt eine amerikanische Spezialeinheit einen ungewöhnlichen Auftrag.  Sie soll größere Truppenverbände vortäuschen und die deutsche Führung über deren Standort täuschen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "7340a54caede17dbd818c9b5575fb31d78a99cb0b24907ccd95db19d8cb3542c",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "f1671643e9987c8c9031a03fbf1421cf04bce6b576a228ec281d9f1b3ef7284e",
+            "recognition": {
+              "text": " Im Zweiten Weltkrieg bekommt eine amerikanische Spezialeinheit einen ungewöhnlichen Auftrag.  Sie soll größere Truppenverbände vortäuschen und die deutsche Führung über deren Standort täuschen.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 5.04,
+                  "text": " Im Zweiten Weltkrieg bekommt eine amerikanische Spezialeinheit einen ungewöhnlichen Auftrag.",
+                  "words": [
+                    {
+                      "word": " Im",
+                      "start": 0.0,
+                      "end": 0.48
+                    },
+                    {
+                      "word": " Zweiten",
+                      "start": 0.48,
+                      "end": 0.9
+                    },
+                    {
+                      "word": " Weltkrieg",
+                      "start": 0.9,
+                      "end": 1.44
+                    },
+                    {
+                      "word": " bekommt",
+                      "start": 1.44,
+                      "end": 1.72
+                    },
+                    {
+                      "word": " eine",
+                      "start": 1.72,
+                      "end": 1.94
+                    },
+                    {
+                      "word": " amerikanische",
+                      "start": 1.94,
+                      "end": 2.66
+                    },
+                    {
+                      "word": " Spezialeinheit",
+                      "start": 2.66,
+                      "end": 3.56
+                    },
+                    {
+                      "word": " einen",
+                      "start": 3.56,
+                      "end": 3.84
+                    },
+                    {
+                      "word": " ungewöhnlichen",
+                      "start": 3.84,
+                      "end": 4.44
+                    },
+                    {
+                      "word": " Auftrag.",
+                      "start": 4.44,
+                      "end": 5.04
+                    }
+                  ]
+                },
+                {
+                  "start": 5.2,
+                  "end": 9.72,
+                  "text": " Sie soll größere Truppenverbände vortäuschen und die deutsche Führung über deren Standort täuschen.",
+                  "words": [
+                    {
+                      "word": " Sie",
+                      "start": 5.2,
+                      "end": 5.3
+                    },
+                    {
+                      "word": " soll",
+                      "start": 5.3,
+                      "end": 5.5
+                    },
+                    {
+                      "word": " größere",
+                      "start": 5.5,
+                      "end": 5.98
+                    },
+                    {
+                      "word": " Truppenverbände",
+                      "start": 5.98,
+                      "end": 6.68
+                    },
+                    {
+                      "word": " vortäuschen",
+                      "start": 6.68,
+                      "end": 7.28
+                    },
+                    {
+                      "word": " und",
+                      "start": 7.28,
+                      "end": 7.52
+                    },
+                    {
+                      "word": " die",
+                      "start": 7.52,
+                      "end": 7.66
+                    },
+                    {
+                      "word": " deutsche",
+                      "start": 7.66,
+                      "end": 7.94
+                    },
+                    {
+                      "word": " Führung",
+                      "start": 7.94,
+                      "end": 8.34
+                    },
+                    {
+                      "word": " über",
+                      "start": 8.34,
+                      "end": 8.56
+                    },
+                    {
+                      "word": " deren",
+                      "start": 8.56,
+                      "end": 8.88
+                    },
+                    {
+                      "word": " Standort",
+                      "start": 8.88,
+                      "end": 9.34
+                    },
+                    {
+                      "word": " täuschen.",
+                      "start": 9.34,
+                      "end": 9.72
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "7a3140571c95e783f17956f281bee2e9bf0fe086502e12092e7ca55fe60a2def",
+          "start": 9.208333,
+          "duration": 10.375
+        },
+        {
+          "scene_id": "glaubwuerdig",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "glaubwuerdig",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                28.3,
+                29.5,
+                30.7
+              ],
+              "frame_sha256": [
+                "37c31f959671588ff09d735f4ee25e918392a96487ecfc3c8584ddc4cc26e2e2",
+                "6dd2a89342960aa3c515acd25e2b9bfe186252ca836005f0a4234eb63bc74914",
+                "d60bc52f80e2ece995483eaa08856295111d41a1481c815d2b528ce9d1d66c47"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                28,
+                3
+              ],
+              [
+                33,
+                6
+              ],
+              [
+                48,
+                1.166666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "dc8ee305d8d3650816e8c3009d01c8f4f3f4e8414604be918d8e0afb7316bbe1",
+            "export_frame_sha256": [
+              "dc701f6325042e4cba6140a6526663557c5dc99e13f4c3a7f7a4efe8f9d6861b",
+              "83637718766793411604794a0539a101187914f70651ce8db264ea59c216271d",
+              "6177511a4b635c7a05d22618ec76571f96d4b7935271f30d486225814c9a7d5b"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9852507374631269,
+            "transcript": " Eine einzelne Attrappe reicht dafür nicht.  Aus der Ferne muss das ganze Bildstimmen, Fahrzeuge, Lagerplätze und Spuren-Säulen  zusammen eine glaubwürdige Geschichte erzählen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "1acc5258fd23cde86ae5348af4cd82064ec8cb03a40058c5198071d5ec562996",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "1c1b9111c78698dd9012fb82314f880ec31b4a88bdfa7b855e0c4d9db93f99b6",
+            "recognition": {
+              "text": " Eine einzelne Attrappe reicht dafür nicht.  Aus der Ferne muss das ganze Bildstimmen, Fahrzeuge, Lagerplätze und Spuren-Säulen  zusammen eine glaubwürdige Geschichte erzählen.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 2.32,
+                  "text": " Eine einzelne Attrappe reicht dafür nicht.",
+                  "words": [
+                    {
+                      "word": " Eine",
+                      "start": 0.0,
+                      "end": 0.48
+                    },
+                    {
+                      "word": " einzelne",
+                      "start": 0.48,
+                      "end": 1.06
+                    },
+                    {
+                      "word": " Attrappe",
+                      "start": 1.06,
+                      "end": 1.4
+                    },
+                    {
+                      "word": " reicht",
+                      "start": 1.4,
+                      "end": 1.68
+                    },
+                    {
+                      "word": " dafür",
+                      "start": 1.68,
+                      "end": 1.92
+                    },
+                    {
+                      "word": " nicht.",
+                      "start": 1.92,
+                      "end": 2.32
+                    }
+                  ]
+                },
+                {
+                  "start": 2.68,
+                  "end": 7.32,
+                  "text": " Aus der Ferne muss das ganze Bildstimmen, Fahrzeuge, Lagerplätze und Spuren-Säulen",
+                  "words": [
+                    {
+                      "word": " Aus",
+                      "start": 2.68,
+                      "end": 2.84
+                    },
+                    {
+                      "word": " der",
+                      "start": 2.84,
+                      "end": 3.04
+                    },
+                    {
+                      "word": " Ferne",
+                      "start": 3.04,
+                      "end": 3.3
+                    },
+                    {
+                      "word": " muss",
+                      "start": 3.3,
+                      "end": 3.46
+                    },
+                    {
+                      "word": " das",
+                      "start": 3.46,
+                      "end": 3.66
+                    },
+                    {
+                      "word": " ganze",
+                      "start": 3.66,
+                      "end": 4.02
+                    },
+                    {
+                      "word": " Bildstimmen,",
+                      "start": 4.02,
+                      "end": 4.62
+                    },
+                    {
+                      "word": " Fahrzeuge,",
+                      "start": 4.96,
+                      "end": 5.58
+                    },
+                    {
+                      "word": " Lagerplätze",
+                      "start": 5.84,
+                      "end": 6.32
+                    },
+                    {
+                      "word": " und",
+                      "start": 6.32,
+                      "end": 6.56
+                    },
+                    {
+                      "word": " Spuren",
+                      "start": 6.56,
+                      "end": 6.98
+                    },
+                    {
+                      "word": "-Säulen",
+                      "start": 6.98,
+                      "end": 7.32
+                    }
+                  ]
+                },
+                {
+                  "start": 7.32,
+                  "end": 9.52,
+                  "text": " zusammen eine glaubwürdige Geschichte erzählen.",
+                  "words": [
+                    {
+                      "word": " zusammen",
+                      "start": 7.32,
+                      "end": 7.7
+                    },
+                    {
+                      "word": " eine",
+                      "start": 7.7,
+                      "end": 7.94
+                    },
+                    {
+                      "word": " glaubwürdige",
+                      "start": 7.94,
+                      "end": 8.68
+                    },
+                    {
+                      "word": " Geschichte",
+                      "start": 8.68,
+                      "end": 9.04
+                    },
+                    {
+                      "word": " erzählen.",
+                      "start": 9.04,
+                      "end": 9.52
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "c385591ab2127ca0d2fe00dd1c3f01a2b138294a70726ac84cfd24e68a53a236",
+          "start": 19.583333,
+          "duration": 10.166667
+        },
+        {
+          "scene_id": "team",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "team",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                24.3,
+                26.0,
+                27.7
+              ],
+              "frame_sha256": [
+                "0cc807996ceff1a4cde68d364c8fd438f949a5c7bc6d712fcdb3fd552ba421fe",
+                "c656578bd5ca5f3cb9bc2904b8cff0a38242f2425d5ccc82e1733039219496d6",
+                "782b26b8e21d986d957fab1b31da8e20ef0819fe82a5e4323d06a328f4f03ba5"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                24,
+                4
+              ],
+              [
+                35,
+                3
+              ],
+              [
+                39,
+                4.083333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "5ae80da4eb62d8a953d31feb196e811b445ace28e91ddcc5a3f2e7a13e8f9236",
+            "export_frame_sha256": [
+              "c1b088bc40a622789e325d36ea498cf27aa51c3828f023306a77dfe3716fa7b0",
+              "31ed46d835f81b573d169a778396822e918bcab207fcc72a2c5b52643e72d996",
+              "5cd993eaa94fc0a88d70c1c9e4ad413736b9cd92b62a90c069b59c5fae0c4547"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9940828402366864,
+            "transcript": " Dafür arbeiten Künstler, Ingenieure, Funker und andere Soldaten zusammen.  Sie bauen Panzerratrappen und gestalten Tarnungen.  Die Einheit wird später als Geisterarmee bekannt.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "9e8d567782115225875868cc9ec80aea50c599c8e3978e2d185ccdb558993fdf",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "3376a089bf7271663216257b465dd70756c782ab09311a63deddbd7bb226e23c",
+            "recognition": {
+              "text": " Dafür arbeiten Künstler, Ingenieure, Funker und andere Soldaten zusammen.  Sie bauen Panzerratrappen und gestalten Tarnungen.  Die Einheit wird später als Geisterarmee bekannt.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.78,
+                  "text": " Dafür arbeiten Künstler, Ingenieure, Funker und andere Soldaten zusammen.",
+                  "words": [
+                    {
+                      "word": " Dafür",
+                      "start": 0.0,
+                      "end": 0.54
+                    },
+                    {
+                      "word": " arbeiten",
+                      "start": 0.54,
+                      "end": 0.98
+                    },
+                    {
+                      "word": " Künstler,",
+                      "start": 0.98,
+                      "end": 1.68
+                    },
+                    {
+                      "word": " Ingenieure,",
+                      "start": 2.08,
+                      "end": 2.7
+                    },
+                    {
+                      "word": " Funker",
+                      "start": 2.94,
+                      "end": 3.34
+                    },
+                    {
+                      "word": " und",
+                      "start": 3.34,
+                      "end": 3.58
+                    },
+                    {
+                      "word": " andere",
+                      "start": 3.58,
+                      "end": 3.86
+                    },
+                    {
+                      "word": " Soldaten",
+                      "start": 3.86,
+                      "end": 4.32
+                    },
+                    {
+                      "word": " zusammen.",
+                      "start": 4.32,
+                      "end": 4.78
+                    }
+                  ]
+                },
+                {
+                  "start": 5.4,
+                  "end": 7.7,
+                  "text": " Sie bauen Panzerratrappen und gestalten Tarnungen.",
+                  "words": [
+                    {
+                      "word": " Sie",
+                      "start": 5.4,
+                      "end": 5.4
+                    },
+                    {
+                      "word": " bauen",
+                      "start": 5.4,
+                      "end": 5.6
+                    },
+                    {
+                      "word": " Panzerratrappen",
+                      "start": 5.6,
+                      "end": 6.44
+                    },
+                    {
+                      "word": " und",
+                      "start": 6.44,
+                      "end": 6.72
+                    },
+                    {
+                      "word": " gestalten",
+                      "start": 6.72,
+                      "end": 7.16
+                    },
+                    {
+                      "word": " Tarnungen.",
+                      "start": 7.16,
+                      "end": 7.7
+                    }
+                  ]
+                },
+                {
+                  "start": 8.16,
+                  "end": 10.4,
+                  "text": " Die Einheit wird später als Geisterarmee bekannt.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 8.16,
+                      "end": 8.28
+                    },
+                    {
+                      "word": " Einheit",
+                      "start": 8.28,
+                      "end": 8.62
+                    },
+                    {
+                      "word": " wird",
+                      "start": 8.62,
+                      "end": 8.82
+                    },
+                    {
+                      "word": " später",
+                      "start": 8.82,
+                      "end": 9.2
+                    },
+                    {
+                      "word": " als",
+                      "start": 9.2,
+                      "end": 9.42
+                    },
+                    {
+                      "word": " Geisterarmee",
+                      "start": 9.42,
+                      "end": 10.14
+                    },
+                    {
+                      "word": " bekannt.",
+                      "start": 10.14,
+                      "end": 10.4
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "593125c5e2c3267172c1c17be7f5235e080128bbbda91843b77f636c14e6f66d",
+          "start": 29.75,
+          "duration": 11.083333
+        },
+        {
+          "scene_id": "geraeusche",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "geraeusche",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                51.3,
+                53.0,
+                54.7
+              ],
+              "frame_sha256": [
+                "600bc8dd5715c189d020224f49acfa5979f764079f009c51086cd9bb76ba09d5",
+                "5c66a87aacefb2e0829c3306b14a3aecb89bf3328b39e7df253cff3bc32cdeee",
+                "b55bea1736c2d4aec5b21cafe5d71d63dbbdedddd6bceed24d38ddba031cd56c"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                51,
+                4
+              ],
+              [
+                43,
+                6.166666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "7d255dc7514f046c8e17bb2b535aa3f714d5ed2a5df080385fd05890021b1d2e",
+            "export_frame_sha256": [
+              "37f7b86a26b0490ae3c2430019be23b7271d05f3107d8f57d69c5abb0d330d77",
+              "eb1fa80d7ed25b5654bb253911d29b3652c75b214c2c227f6c08308542b27617",
+              "0d8ee74c74f043d70981555f55d0a1ab4167958d08e739f532568728825f22b3"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Doch was passiert, wenn der Gegner lauscht?  Lautsprecher spielen aufgezeichnete Motoren und Truppenbewegungen ab.  Was nachts nach einer großen Einheit klingt, kommt tatsächlich vom Band.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "58975b082c422a6eca3c571238975058dd1dee9679397bffcee59f04a1a52de3",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "6ff3aa4dbc2ef1d19885d32553278287e8abd9e56e43b59934d683c681fb2ba4",
+            "recognition": {
+              "text": " Doch was passiert, wenn der Gegner lauscht?  Lautsprecher spielen aufgezeichnete Motoren und Truppenbewegungen ab.  Was nachts nach einer großen Einheit klingt, kommt tatsächlich vom Band.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 2.26,
+                  "text": " Doch was passiert, wenn der Gegner lauscht?",
+                  "words": [
+                    {
+                      "word": " Doch",
+                      "start": 0.0,
+                      "end": 0.38
+                    },
+                    {
+                      "word": " was",
+                      "start": 0.38,
+                      "end": 0.6
+                    },
+                    {
+                      "word": " passiert,",
+                      "start": 0.6,
+                      "end": 1.06
+                    },
+                    {
+                      "word": " wenn",
+                      "start": 1.16,
+                      "end": 1.24
+                    },
+                    {
+                      "word": " der",
+                      "start": 1.24,
+                      "end": 1.4
+                    },
+                    {
+                      "word": " Gegner",
+                      "start": 1.4,
+                      "end": 1.66
+                    },
+                    {
+                      "word": " lauscht?",
+                      "start": 1.66,
+                      "end": 2.26
+                    }
+                  ]
+                },
+                {
+                  "start": 2.5,
+                  "end": 5.9,
+                  "text": " Lautsprecher spielen aufgezeichnete Motoren und Truppenbewegungen ab.",
+                  "words": [
+                    {
+                      "word": " Lautsprecher",
+                      "start": 2.5,
+                      "end": 3.12
+                    },
+                    {
+                      "word": " spielen",
+                      "start": 3.12,
+                      "end": 3.46
+                    },
+                    {
+                      "word": " aufgezeichnete",
+                      "start": 3.46,
+                      "end": 4.22
+                    },
+                    {
+                      "word": " Motoren",
+                      "start": 4.22,
+                      "end": 4.74
+                    },
+                    {
+                      "word": " und",
+                      "start": 4.74,
+                      "end": 4.9
+                    },
+                    {
+                      "word": " Truppenbewegungen",
+                      "start": 4.9,
+                      "end": 5.6
+                    },
+                    {
+                      "word": " ab.",
+                      "start": 5.6,
+                      "end": 5.9
+                    }
+                  ]
+                },
+                {
+                  "start": 6.3,
+                  "end": 9.5,
+                  "text": " Was nachts nach einer großen Einheit klingt, kommt tatsächlich vom Band.",
+                  "words": [
+                    {
+                      "word": " Was",
+                      "start": 6.3,
+                      "end": 6.46
+                    },
+                    {
+                      "word": " nachts",
+                      "start": 6.46,
+                      "end": 6.78
+                    },
+                    {
+                      "word": " nach",
+                      "start": 6.78,
+                      "end": 6.9
+                    },
+                    {
+                      "word": " einer",
+                      "start": 6.9,
+                      "end": 7.1
+                    },
+                    {
+                      "word": " großen",
+                      "start": 7.1,
+                      "end": 7.46
+                    },
+                    {
+                      "word": " Einheit",
+                      "start": 7.46,
+                      "end": 7.84
+                    },
+                    {
+                      "word": " klingt,",
+                      "start": 7.84,
+                      "end": 8.28
+                    },
+                    {
+                      "word": " kommt",
+                      "start": 8.52,
+                      "end": 8.56
+                    },
+                    {
+                      "word": " tatsächlich",
+                      "start": 8.56,
+                      "end": 9.06
+                    },
+                    {
+                      "word": " vom",
+                      "start": 9.06,
+                      "end": 9.22
+                    },
+                    {
+                      "word": " Band.",
+                      "start": 9.22,
+                      "end": 9.5
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "f219f2ec856905c6a8d289a0088b68a8750821cf7f19c2cfe29e799e0e85dfb2",
+          "start": 40.833332999999996,
+          "duration": 10.166667
+        },
+        {
+          "scene_id": "funk",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "funk",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                51.3,
+                53.0,
+                54.7
+              ],
+              "frame_sha256": [
+                "600bc8dd5715c189d020224f49acfa5979f764079f009c51086cd9bb76ba09d5",
+                "5c66a87aacefb2e0829c3306b14a3aecb89bf3328b39e7df253cff3bc32cdeee",
+                "b55bea1736c2d4aec5b21cafe5d71d63dbbdedddd6bceed24d38ddba031cd56c"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                51,
+                4
+              ],
+              [
+                31,
+                2
+              ],
+              [
+                39,
+                3.666666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "16a02df7486f1c5ca9b33a5f8e5e1e9dac3d24fedbe8d382328bd5cb23de08bd",
+            "export_frame_sha256": [
+              "3afd5d39078015042b35e55b22324aeae44f070b7e56dbff78a919f9a91388c0",
+              "afd39b868085406f03a6620620cc1b20d1adef4908c4e2c7d8893b497b97c411",
+              "7a2d677327c2f3ee804e7f7afb4bd6472010fb5a9c863e44991ee434e064a563"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9878787878787879,
+            "transcript": " Auch der Funk gehört zur Inszenierung.  Gefälschter Funkverkehr soll den Eindruck echter Verbände verstärken.  Bilder, Gehäuse und Nachrichten stützen dieselbe Täuschung.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "0988d164386ad8c6a7f8251eeffb5a7361926a500def0329a16f57ce081f2d33",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "483c1a474fdafd5f46c3b6c96c9296759585c5d873028e8d6a86cbecb5c2e901",
+            "recognition": {
+              "text": " Auch der Funk gehört zur Inszenierung.  Gefälschter Funkverkehr soll den Eindruck echter Verbände verstärken.  Bilder, Gehäuse und Nachrichten stützen dieselbe Täuschung.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 2.22,
+                  "text": " Auch der Funk gehört zur Inszenierung.",
+                  "words": [
+                    {
+                      "word": " Auch",
+                      "start": 0.0,
+                      "end": 0.48
+                    },
+                    {
+                      "word": " der",
+                      "start": 0.48,
+                      "end": 0.72
+                    },
+                    {
+                      "word": " Funk",
+                      "start": 0.72,
+                      "end": 0.94
+                    },
+                    {
+                      "word": " gehört",
+                      "start": 0.94,
+                      "end": 1.3
+                    },
+                    {
+                      "word": " zur",
+                      "start": 1.3,
+                      "end": 1.46
+                    },
+                    {
+                      "word": " Inszenierung.",
+                      "start": 1.46,
+                      "end": 2.22
+                    }
+                  ]
+                },
+                {
+                  "start": 2.84,
+                  "end": 5.9,
+                  "text": " Gefälschter Funkverkehr soll den Eindruck echter Verbände verstärken.",
+                  "words": [
+                    {
+                      "word": " Gefälschter",
+                      "start": 2.84,
+                      "end": 3.2
+                    },
+                    {
+                      "word": " Funkverkehr",
+                      "start": 3.2,
+                      "end": 3.76
+                    },
+                    {
+                      "word": " soll",
+                      "start": 3.76,
+                      "end": 3.94
+                    },
+                    {
+                      "word": " den",
+                      "start": 3.94,
+                      "end": 4.1
+                    },
+                    {
+                      "word": " Eindruck",
+                      "start": 4.1,
+                      "end": 4.46
+                    },
+                    {
+                      "word": " echter",
+                      "start": 4.46,
+                      "end": 4.78
+                    },
+                    {
+                      "word": " Verbände",
+                      "start": 4.78,
+                      "end": 5.18
+                    },
+                    {
+                      "word": " verstärken.",
+                      "start": 5.18,
+                      "end": 5.9
+                    }
+                  ]
+                },
+                {
+                  "start": 6.14,
+                  "end": 9.1,
+                  "text": " Bilder, Gehäuse und Nachrichten stützen dieselbe Täuschung.",
+                  "words": [
+                    {
+                      "word": " Bilder,",
+                      "start": 6.14,
+                      "end": 6.46
+                    },
+                    {
+                      "word": " Gehäuse",
+                      "start": 6.74,
+                      "end": 7.16
+                    },
+                    {
+                      "word": " und",
+                      "start": 7.16,
+                      "end": 7.44
+                    },
+                    {
+                      "word": " Nachrichten",
+                      "start": 7.44,
+                      "end": 7.94
+                    },
+                    {
+                      "word": " stützen",
+                      "start": 7.94,
+                      "end": 8.26
+                    },
+                    {
+                      "word": " dieselbe",
+                      "start": 8.26,
+                      "end": 8.68
+                    },
+                    {
+                      "word": " Täuschung.",
+                      "start": 8.68,
+                      "end": 9.1
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "cf3c7acf4248452109f0fe24fe2bc31df9a0ea5e10b2e75e4b19336acd3776dd",
+          "start": 51.0,
+          "duration": 9.666667
+        },
+        {
+          "scene_id": "rhein",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "rhein",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                60.3,
+                64.5,
+                68.7
+              ],
+              "frame_sha256": [
+                "f46b614a0e56f39cc11bc9d60cb40167aedc2fb0909dfe5fdde6a3cbf30b59cf",
+                "5c8e0ca23aa481f68aa2743f422a30e9845cb0991806178564c18bf9da4a550c",
+                "ea46dd845ede1c903c9f77cdd0cfafaf71d529306d53f6d66fb1835fe760bbbe"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                60,
+                9
+              ],
+              [
+                28,
+                3
+              ],
+              [
+                74,
+                0.2916666666666661
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "b39a3736d42fa3aeb4616642f46fa552118c62cd2c06999aa5f1a880bdbccef1",
+            "export_frame_sha256": [
+              "c70556efc51a07142ef9831cfcace705d0427f6748a72656e0ef0829fa26021c",
+              "811ca50e6e48cda7efdd574a1ed02075131fb11f4a3fd860dad6053c75df8852",
+              "4e0c0f2ecddf3ea6fb40c07574b69a2ccee4183d201ccc009b5edc092f76a4bd"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Im März 1945 täuschen rund 1100 Männer zwei Divisionen vor.  Sie sollen von Ort und Zeitpunkt des amerikanischen Rheinübergangs ablenken.  Die echten Truppen setzen an anderer Stelle über.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "13384a57b98d0f79408baf21beb971677c1937cb706b4ead1b4d660cbe19e809",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "90d9c8792fec5871ea7e89eb9ddc74ce6ee844997a470b41f6c19ec8938c18b8",
+            "recognition": {
+              "text": " Im März 1945 täuschen rund 1100 Männer zwei Divisionen vor.  Sie sollen von Ort und Zeitpunkt des amerikanischen Rheinübergangs ablenken.  Die echten Truppen setzen an anderer Stelle über.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 5.22,
+                  "text": " Im März 1945 täuschen rund 1100 Männer zwei Divisionen vor.",
+                  "words": [
+                    {
+                      "word": " Im",
+                      "start": 0.0,
+                      "end": 0.46
+                    },
+                    {
+                      "word": " März",
+                      "start": 0.46,
+                      "end": 1.34
+                    },
+                    {
+                      "word": " 1945",
+                      "start": 1.34,
+                      "end": 2.36
+                    },
+                    {
+                      "word": " täuschen",
+                      "start": 2.36,
+                      "end": 2.84
+                    },
+                    {
+                      "word": " rund",
+                      "start": 2.84,
+                      "end": 3.22
+                    },
+                    {
+                      "word": " 1100",
+                      "start": 3.22,
+                      "end": 3.72
+                    },
+                    {
+                      "word": " Männer",
+                      "start": 3.72,
+                      "end": 4.04
+                    },
+                    {
+                      "word": " zwei",
+                      "start": 4.04,
+                      "end": 4.38
+                    },
+                    {
+                      "word": " Divisionen",
+                      "start": 4.38,
+                      "end": 4.98
+                    },
+                    {
+                      "word": " vor.",
+                      "start": 4.98,
+                      "end": 5.22
+                    }
+                  ]
+                },
+                {
+                  "start": 5.78,
+                  "end": 9.32,
+                  "text": " Sie sollen von Ort und Zeitpunkt des amerikanischen Rheinübergangs ablenken.",
+                  "words": [
+                    {
+                      "word": " Sie",
+                      "start": 5.78,
+                      "end": 5.88
+                    },
+                    {
+                      "word": " sollen",
+                      "start": 5.88,
+                      "end": 6.12
+                    },
+                    {
+                      "word": " von",
+                      "start": 6.12,
+                      "end": 6.36
+                    },
+                    {
+                      "word": " Ort",
+                      "start": 6.36,
+                      "end": 6.62
+                    },
+                    {
+                      "word": " und",
+                      "start": 6.62,
+                      "end": 6.82
+                    },
+                    {
+                      "word": " Zeitpunkt",
+                      "start": 6.82,
+                      "end": 7.22
+                    },
+                    {
+                      "word": " des",
+                      "start": 7.22,
+                      "end": 7.36
+                    },
+                    {
+                      "word": " amerikanischen",
+                      "start": 7.36,
+                      "end": 8.04
+                    },
+                    {
+                      "word": " Rheinübergangs",
+                      "start": 8.04,
+                      "end": 8.72
+                    },
+                    {
+                      "word": " ablenken.",
+                      "start": 8.72,
+                      "end": 9.32
+                    }
+                  ]
+                },
+                {
+                  "start": 9.74,
+                  "end": 11.8,
+                  "text": " Die echten Truppen setzen an anderer Stelle über.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 9.74,
+                      "end": 9.84
+                    },
+                    {
+                      "word": " echten",
+                      "start": 9.84,
+                      "end": 10.18
+                    },
+                    {
+                      "word": " Truppen",
+                      "start": 10.18,
+                      "end": 10.48
+                    },
+                    {
+                      "word": " setzen",
+                      "start": 10.48,
+                      "end": 10.72
+                    },
+                    {
+                      "word": " an",
+                      "start": 10.72,
+                      "end": 11.02
+                    },
+                    {
+                      "word": " anderer",
+                      "start": 11.02,
+                      "end": 11.26
+                    },
+                    {
+                      "word": " Stelle",
+                      "start": 11.26,
+                      "end": 11.54
+                    },
+                    {
+                      "word": " über.",
+                      "start": 11.54,
+                      "end": 11.8
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "c76e2872148b250ffcf422137e800c46f65bd5028c8eaf0b47fced51f26796fc",
+          "start": 60.666667000000004,
+          "duration": 12.291667
+        },
+        {
+          "scene_id": "aufloesung",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "aufloesung",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                65.3,
+                69.5,
+                73.7
+              ],
+              "frame_sha256": [
+                "5a3964bd3402e709d8a7181cea85b2242c797c6997662e35ec545cb8521622ac",
+                "ac1d7d07f0c6cdc5ba52929f54499047d906ade98640a05e4ffed99dcde4c89a",
+                "ea6a644dc6945d02f5398d49c359dbbf75f6e2a8fd97653d4a8ad3bb02ce29ad"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                65,
+                9
+              ],
+              [
+                34,
+                1.583333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "36c717207c9f84c729eba8d68f78813ddc5b3c2717c390860b25d675442673ce",
+            "export_frame_sha256": [
+              "40a68f471ad921a7c7ae953b150bd55e4e23babd6aecfc8fb77fdf0d1208afcd",
+              "a4eedaeffb7892d0326174ea6efea53d9724c42c60108e0a8747c0592b158ba8",
+              "1eb804a08249accc1c865c3f68c0db59c3c2b51fddf3124e133fa6091634ce25"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9974160206718347,
+            "transcript": " Die Panzer mussten also nicht kämpfen, ihre Wirkung entstand dadurch, dass der Gegner  falsche Schüsse zog.  Ein Bild allein beweist eben noch keine Armee, erst der Zusammenhang erklärt die Täuschung.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "a03182649272e8a7243aae70f0c39d1a63b417ab86f9edde7cc6eed9e8861655",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "4dbe67bd7e45f596f59e598d7c6d5f47e244dca1da00223b8bbe2b117120ea0f",
+            "recognition": {
+              "text": " Die Panzer mussten also nicht kämpfen, ihre Wirkung entstand dadurch, dass der Gegner  falsche Schüsse zog.  Ein Bild allein beweist eben noch keine Armee, erst der Zusammenhang erklärt die Täuschung.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.3,
+                  "text": " Die Panzer mussten also nicht kämpfen, ihre Wirkung entstand dadurch, dass der Gegner",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.42
+                    },
+                    {
+                      "word": " Panzer",
+                      "start": 0.42,
+                      "end": 0.78
+                    },
+                    {
+                      "word": " mussten",
+                      "start": 0.78,
+                      "end": 1.04
+                    },
+                    {
+                      "word": " also",
+                      "start": 1.04,
+                      "end": 1.26
+                    },
+                    {
+                      "word": " nicht",
+                      "start": 1.26,
+                      "end": 1.42
+                    },
+                    {
+                      "word": " kämpfen,",
+                      "start": 1.42,
+                      "end": 1.98
+                    },
+                    {
+                      "word": " ihre",
+                      "start": 2.22,
+                      "end": 2.34
+                    },
+                    {
+                      "word": " Wirkung",
+                      "start": 2.34,
+                      "end": 2.7
+                    },
+                    {
+                      "word": " entstand",
+                      "start": 2.7,
+                      "end": 3.04
+                    },
+                    {
+                      "word": " dadurch,",
+                      "start": 3.04,
+                      "end": 3.5
+                    },
+                    {
+                      "word": " dass",
+                      "start": 3.8,
+                      "end": 3.9
+                    },
+                    {
+                      "word": " der",
+                      "start": 3.9,
+                      "end": 4.04
+                    },
+                    {
+                      "word": " Gegner",
+                      "start": 4.04,
+                      "end": 4.3
+                    }
+                  ]
+                },
+                {
+                  "start": 4.3,
+                  "end": 5.3,
+                  "text": " falsche Schüsse zog.",
+                  "words": [
+                    {
+                      "word": " falsche",
+                      "start": 4.3,
+                      "end": 4.62
+                    },
+                    {
+                      "word": " Schüsse",
+                      "start": 4.62,
+                      "end": 4.96
+                    },
+                    {
+                      "word": " zog.",
+                      "start": 4.96,
+                      "end": 5.3
+                    }
+                  ]
+                },
+                {
+                  "start": 5.62,
+                  "end": 10.0,
+                  "text": " Ein Bild allein beweist eben noch keine Armee, erst der Zusammenhang erklärt die Täuschung.",
+                  "words": [
+                    {
+                      "word": " Ein",
+                      "start": 5.62,
+                      "end": 5.74
+                    },
+                    {
+                      "word": " Bild",
+                      "start": 5.74,
+                      "end": 6.04
+                    },
+                    {
+                      "word": " allein",
+                      "start": 6.04,
+                      "end": 6.44
+                    },
+                    {
+                      "word": " beweist",
+                      "start": 6.44,
+                      "end": 6.92
+                    },
+                    {
+                      "word": " eben",
+                      "start": 6.92,
+                      "end": 7.04
+                    },
+                    {
+                      "word": " noch",
+                      "start": 7.04,
+                      "end": 7.36
+                    },
+                    {
+                      "word": " keine",
+                      "start": 7.36,
+                      "end": 7.56
+                    },
+                    {
+                      "word": " Armee,",
+                      "start": 7.56,
+                      "end": 8.04
+                    },
+                    {
+                      "word": " erst",
+                      "start": 8.38,
+                      "end": 8.46
+                    },
+                    {
+                      "word": " der",
+                      "start": 8.46,
+                      "end": 8.72
+                    },
+                    {
+                      "word": " Zusammenhang",
+                      "start": 8.72,
+                      "end": 9.14
+                    },
+                    {
+                      "word": " erklärt",
+                      "start": 9.14,
+                      "end": 9.44
+                    },
+                    {
+                      "word": " die",
+                      "start": 9.44,
+                      "end": 9.62
+                    },
+                    {
+                      "word": " Täuschung.",
+                      "start": 9.62,
+                      "end": 10.0
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "e0243e1787efd727e1309f43b3a65020f16efb7dd066b45bf9e619765240941b",
+          "start": 72.95833400000001,
+          "duration": 10.583333
+        },
+        {
+          "scene_id": "ausblick",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "ausblick",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                24.3,
+                26.0,
+                27.7
+              ],
+              "frame_sha256": [
+                "0cc807996ceff1a4cde68d364c8fd438f949a5c7bc6d712fcdb3fd552ba421fe",
+                "c656578bd5ca5f3cb9bc2904b8cff0a38242f2425d5ccc82e1733039219496d6",
+                "782b26b8e21d986d957fab1b31da8e20ef0819fe82a5e4323d06a328f4f03ba5"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                24,
+                4
+              ],
+              [
+                60,
+                5
+              ],
+              [
+                69,
+                0.75
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "6aaf8c3331d3638e40e87bdf93d1ffa0aded5dd2e139c647ac85ca43a98dc4d5",
+            "export_frame_sha256": [
+              "ae4858774825ad64d6023c858c2fd5a0dda2dcd59b2a2752618e7261fe910efa",
+              "e58b7f6035a78639a2524e6475d0bc7103cd2316f0b15d793201bb14e82181af",
+              "4c030ff9082903f71284183bce5d931e1095cee1bead471b4ac8c96a7bcb1348"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Das war Folge 1 von Unglaublich, aber passiert.  Als nächstes ein Doppelagent und 27 Spione, die es nie gab.  Wie konnte ein erfundenes Netz Vertrauen gewinnen?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "2437e1890794ebff5490f5a7b6d416fbdfa349a5b65c6633b30be8d716048a57",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "202d75b2af4f98f278518f1164cfa3a2bf694995bbd50a0c29efaeaff9f1ef7a",
+            "recognition": {
+              "text": " Das war Folge 1 von Unglaublich, aber passiert.  Als nächstes ein Doppelagent und 27 Spione, die es nie gab.  Wie konnte ein erfundenes Netz Vertrauen gewinnen?",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 2.64,
+                  "text": " Das war Folge 1 von Unglaublich, aber passiert.",
+                  "words": [
+                    {
+                      "word": " Das",
+                      "start": 0.0,
+                      "end": 0.4
+                    },
+                    {
+                      "word": " war",
+                      "start": 0.4,
+                      "end": 0.62
+                    },
+                    {
+                      "word": " Folge",
+                      "start": 0.62,
+                      "end": 0.86
+                    },
+                    {
+                      "word": " 1",
+                      "start": 0.86,
+                      "end": 1.1
+                    },
+                    {
+                      "word": " von",
+                      "start": 1.1,
+                      "end": 1.3
+                    },
+                    {
+                      "word": " Unglaublich,",
+                      "start": 1.3,
+                      "end": 1.88
+                    },
+                    {
+                      "word": " aber",
+                      "start": 2.14,
+                      "end": 2.24
+                    },
+                    {
+                      "word": " passiert.",
+                      "start": 2.24,
+                      "end": 2.64
+                    }
+                  ]
+                },
+                {
+                  "start": 3.14,
+                  "end": 6.42,
+                  "text": " Als nächstes ein Doppelagent und 27 Spione, die es nie gab.",
+                  "words": [
+                    {
+                      "word": " Als",
+                      "start": 3.14,
+                      "end": 3.42
+                    },
+                    {
+                      "word": " nächstes",
+                      "start": 3.42,
+                      "end": 3.82
+                    },
+                    {
+                      "word": " ein",
+                      "start": 3.82,
+                      "end": 4.06
+                    },
+                    {
+                      "word": " Doppelagent",
+                      "start": 4.06,
+                      "end": 4.54
+                    },
+                    {
+                      "word": " und",
+                      "start": 4.54,
+                      "end": 4.7
+                    },
+                    {
+                      "word": " 27",
+                      "start": 4.7,
+                      "end": 5.3
+                    },
+                    {
+                      "word": " Spione,",
+                      "start": 5.3,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " die",
+                      "start": 5.74,
+                      "end": 5.88
+                    },
+                    {
+                      "word": " es",
+                      "start": 5.88,
+                      "end": 6.02
+                    },
+                    {
+                      "word": " nie",
+                      "start": 6.02,
+                      "end": 6.2
+                    },
+                    {
+                      "word": " gab.",
+                      "start": 6.2,
+                      "end": 6.42
+                    }
+                  ]
+                },
+                {
+                  "start": 6.9,
+                  "end": 9.0,
+                  "text": " Wie konnte ein erfundenes Netz Vertrauen gewinnen?",
+                  "words": [
+                    {
+                      "word": " Wie",
+                      "start": 6.9,
+                      "end": 7.1
+                    },
+                    {
+                      "word": " konnte",
+                      "start": 7.1,
+                      "end": 7.28
+                    },
+                    {
+                      "word": " ein",
+                      "start": 7.28,
+                      "end": 7.48
+                    },
+                    {
+                      "word": " erfundenes",
+                      "start": 7.48,
+                      "end": 8.02
+                    },
+                    {
+                      "word": " Netz",
+                      "start": 8.02,
+                      "end": 8.18
+                    },
+                    {
+                      "word": " Vertrauen",
+                      "start": 8.18,
+                      "end": 8.62
+                    },
+                    {
+                      "word": " gewinnen?",
+                      "start": 8.62,
+                      "end": 9.0
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "cf073e1be3d514cf3d23324570aac57d46cd95df85c3e826fc8a8e501f7505eb",
+          "start": 83.541667,
+          "duration": 9.75
+        }
+      ]
+    },
+    "tiktok": {
+      "sha256": "751568756e3b6d570c7c207d1b8922906f7d5a4df03e3d8924d061368c2b054c",
+      "postmux_checked": true,
+      "audio_sha256": "e4d3df6fafc7460765173c975f8c7273798f3295a8aa6b241b941f218b7a249b",
+      "scenes": [
+        {
+          "scene_id": "luftpanzer",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "luftpanzer",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                62.3,
+                66,
+                69.7
+              ],
+              "frame_sha256": [
+                "ec2ec0958f2b31063e10a055604352428a3dbcf8f619c3cfc49eed85b833c1bc",
+                "7b34bd4e313103ac775ad1930b41b498d4a494c95d8f4020aff6e2f11d53e0c5",
+                "eb9b5151835f0b03650232ba5c71eb00685c4e67f5a3eb8b1f3d0d34684107da"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                62,
+                8
+              ],
+              [
+                34,
+                1.208333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "8facda425754938c6ef5250c2eda45da87f3c54d13baf80c3acb7ac69376430b",
+            "export_frame_sha256": [
+              "b307f1b2232954c052fcee5f92aba7e8f997d38911422bc5c3ff03f55cf71a24",
+              "b322527467b783eb6cc3b8a524be3df3797539d3f08d23e0f683e6f033c7db95",
+              "8544a4743d4b17d2a30da76d6ddfd9067d0853247349682b9cea3347af26284b"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9881656804733728,
+            "transcript": " Diese Panzer können nicht schießen, sie bestehen aus Stoff und Luft.  Trotzdem sollen deutsche Aufklärer der WIN eine kampfbereite Armee erkennen.  Wie kann das funktionieren?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "b2a7fac3e9e986d8c88bb9ed3d68792cd0056a52828b04212c7cb98a7075c3e7",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "9562e67df30d3c4b5e2ad7762e5f4ee650a24d31c2400c516df52715ee8bad6c",
+            "recognition": {
+              "text": " Diese Panzer können nicht schießen, sie bestehen aus Stoff und Luft.  Trotzdem sollen deutsche Aufklärer der WIN eine kampfbereite Armee erkennen.  Wie kann das funktionieren?",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.54,
+                  "text": " Diese Panzer können nicht schießen, sie bestehen aus Stoff und Luft.",
+                  "words": [
+                    {
+                      "word": " Diese",
+                      "start": 0.0,
+                      "end": 0.54
+                    },
+                    {
+                      "word": " Panzer",
+                      "start": 0.54,
+                      "end": 1.0
+                    },
+                    {
+                      "word": " können",
+                      "start": 1.0,
+                      "end": 1.2
+                    },
+                    {
+                      "word": " nicht",
+                      "start": 1.2,
+                      "end": 1.44
+                    },
+                    {
+                      "word": " schießen,",
+                      "start": 1.44,
+                      "end": 1.88
+                    },
+                    {
+                      "word": " sie",
+                      "start": 2.16,
+                      "end": 2.24
+                    },
+                    {
+                      "word": " bestehen",
+                      "start": 2.24,
+                      "end": 2.6
+                    },
+                    {
+                      "word": " aus",
+                      "start": 2.6,
+                      "end": 2.76
+                    },
+                    {
+                      "word": " Stoff",
+                      "start": 2.76,
+                      "end": 3.02
+                    },
+                    {
+                      "word": " und",
+                      "start": 3.02,
+                      "end": 3.26
+                    },
+                    {
+                      "word": " Luft.",
+                      "start": 3.26,
+                      "end": 3.54
+                    }
+                  ]
+                },
+                {
+                  "start": 3.92,
+                  "end": 7.24,
+                  "text": " Trotzdem sollen deutsche Aufklärer der WIN eine kampfbereite Armee erkennen.",
+                  "words": [
+                    {
+                      "word": " Trotzdem",
+                      "start": 3.92,
+                      "end": 4.3
+                    },
+                    {
+                      "word": " sollen",
+                      "start": 4.3,
+                      "end": 4.5
+                    },
+                    {
+                      "word": " deutsche",
+                      "start": 4.5,
+                      "end": 4.88
+                    },
+                    {
+                      "word": " Aufklärer",
+                      "start": 4.88,
+                      "end": 5.5
+                    },
+                    {
+                      "word": " der",
+                      "start": 5.5,
+                      "end": 5.56
+                    },
+                    {
+                      "word": " WIN",
+                      "start": 5.56,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " eine",
+                      "start": 5.72,
+                      "end": 5.94
+                    },
+                    {
+                      "word": " kampfbereite",
+                      "start": 5.94,
+                      "end": 6.58
+                    },
+                    {
+                      "word": " Armee",
+                      "start": 6.58,
+                      "end": 6.88
+                    },
+                    {
+                      "word": " erkennen.",
+                      "start": 6.88,
+                      "end": 7.24
+                    }
+                  ]
+                },
+                {
+                  "start": 7.56,
+                  "end": 8.64,
+                  "text": " Wie kann das funktionieren?",
+                  "words": [
+                    {
+                      "word": " Wie",
+                      "start": 7.56,
+                      "end": 7.72
+                    },
+                    {
+                      "word": " kann",
+                      "start": 7.72,
+                      "end": 7.84
+                    },
+                    {
+                      "word": " das",
+                      "start": 7.84,
+                      "end": 8.0
+                    },
+                    {
+                      "word": " funktionieren?",
+                      "start": 8.0,
+                      "end": 8.64
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "4bc963e08d039a5d776b780461431c153391d68b00e3ea3eaf28cbfecb5a876e",
+          "start": 0,
+          "duration": 9.208333
+        },
+        {
+          "scene_id": "auftrag",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "auftrag",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                24.3,
+                29.0,
+                33.7
+              ],
+              "frame_sha256": [
+                "0cc807996ceff1a4cde68d364c8fd438f949a5c7bc6d712fcdb3fd552ba421fe",
+                "a11aeb25ca4ceb17d6a4ded8cff0527e38a0a577f3f94087afbdf9651e0e09ce",
+                "af8e309cf3223b92aae587b36f7ca60a3948f74685bb4e71d1afbf83fc6cdce4"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                24,
+                10
+              ],
+              [
+                39,
+                0.375
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "6c1e995459e9e50f6af7f51e6cf10880b4cbac5d39c91aa57c5e75897e8697af",
+            "export_frame_sha256": [
+              "9670095fd2591a1f69cbb059bd88d1b881215d385589c81253d232b816d1e907",
+              "a44277af1a56075c22f6d16587cf4662cacc190851a34a86dc3eceb499362aa0",
+              "f959208d2699ffb8c0e379a97ec815068090d8ba5279fa636dc000c44b903c91"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Im Zweiten Weltkrieg bekommt eine amerikanische Spezialeinheit einen ungewöhnlichen Auftrag.  Sie soll größere Truppenverbände vortäuschen und die deutsche Führung über deren Standort täuschen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "7340a54caede17dbd818c9b5575fb31d78a99cb0b24907ccd95db19d8cb3542c",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "f1671643e9987c8c9031a03fbf1421cf04bce6b576a228ec281d9f1b3ef7284e",
+            "recognition": {
+              "text": " Im Zweiten Weltkrieg bekommt eine amerikanische Spezialeinheit einen ungewöhnlichen Auftrag.  Sie soll größere Truppenverbände vortäuschen und die deutsche Führung über deren Standort täuschen.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 5.04,
+                  "text": " Im Zweiten Weltkrieg bekommt eine amerikanische Spezialeinheit einen ungewöhnlichen Auftrag.",
+                  "words": [
+                    {
+                      "word": " Im",
+                      "start": 0.0,
+                      "end": 0.48
+                    },
+                    {
+                      "word": " Zweiten",
+                      "start": 0.48,
+                      "end": 0.9
+                    },
+                    {
+                      "word": " Weltkrieg",
+                      "start": 0.9,
+                      "end": 1.44
+                    },
+                    {
+                      "word": " bekommt",
+                      "start": 1.44,
+                      "end": 1.72
+                    },
+                    {
+                      "word": " eine",
+                      "start": 1.72,
+                      "end": 1.94
+                    },
+                    {
+                      "word": " amerikanische",
+                      "start": 1.94,
+                      "end": 2.66
+                    },
+                    {
+                      "word": " Spezialeinheit",
+                      "start": 2.66,
+                      "end": 3.56
+                    },
+                    {
+                      "word": " einen",
+                      "start": 3.56,
+                      "end": 3.84
+                    },
+                    {
+                      "word": " ungewöhnlichen",
+                      "start": 3.84,
+                      "end": 4.44
+                    },
+                    {
+                      "word": " Auftrag.",
+                      "start": 4.44,
+                      "end": 5.04
+                    }
+                  ]
+                },
+                {
+                  "start": 5.2,
+                  "end": 9.72,
+                  "text": " Sie soll größere Truppenverbände vortäuschen und die deutsche Führung über deren Standort täuschen.",
+                  "words": [
+                    {
+                      "word": " Sie",
+                      "start": 5.2,
+                      "end": 5.3
+                    },
+                    {
+                      "word": " soll",
+                      "start": 5.3,
+                      "end": 5.5
+                    },
+                    {
+                      "word": " größere",
+                      "start": 5.5,
+                      "end": 5.98
+                    },
+                    {
+                      "word": " Truppenverbände",
+                      "start": 5.98,
+                      "end": 6.68
+                    },
+                    {
+                      "word": " vortäuschen",
+                      "start": 6.68,
+                      "end": 7.28
+                    },
+                    {
+                      "word": " und",
+                      "start": 7.28,
+                      "end": 7.52
+                    },
+                    {
+                      "word": " die",
+                      "start": 7.52,
+                      "end": 7.66
+                    },
+                    {
+                      "word": " deutsche",
+                      "start": 7.66,
+                      "end": 7.94
+                    },
+                    {
+                      "word": " Führung",
+                      "start": 7.94,
+                      "end": 8.34
+                    },
+                    {
+                      "word": " über",
+                      "start": 8.34,
+                      "end": 8.56
+                    },
+                    {
+                      "word": " deren",
+                      "start": 8.56,
+                      "end": 8.88
+                    },
+                    {
+                      "word": " Standort",
+                      "start": 8.88,
+                      "end": 9.34
+                    },
+                    {
+                      "word": " täuschen.",
+                      "start": 9.34,
+                      "end": 9.72
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "7a3140571c95e783f17956f281bee2e9bf0fe086502e12092e7ca55fe60a2def",
+          "start": 9.208333,
+          "duration": 10.375
+        },
+        {
+          "scene_id": "glaubwuerdig",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "glaubwuerdig",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                28.3,
+                29.5,
+                30.7
+              ],
+              "frame_sha256": [
+                "37c31f959671588ff09d735f4ee25e918392a96487ecfc3c8584ddc4cc26e2e2",
+                "6dd2a89342960aa3c515acd25e2b9bfe186252ca836005f0a4234eb63bc74914",
+                "d60bc52f80e2ece995483eaa08856295111d41a1481c815d2b528ce9d1d66c47"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                28,
+                3
+              ],
+              [
+                33,
+                6
+              ],
+              [
+                48,
+                1.166666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "dc8ee305d8d3650816e8c3009d01c8f4f3f4e8414604be918d8e0afb7316bbe1",
+            "export_frame_sha256": [
+              "dc701f6325042e4cba6140a6526663557c5dc99e13f4c3a7f7a4efe8f9d6861b",
+              "83637718766793411604794a0539a101187914f70651ce8db264ea59c216271d",
+              "6177511a4b635c7a05d22618ec76571f96d4b7935271f30d486225814c9a7d5b"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9852507374631269,
+            "transcript": " Eine einzelne Attrappe reicht dafür nicht.  Aus der Ferne muss das ganze Bildstimmen, Fahrzeuge, Lagerplätze und Spuren-Säulen  zusammen eine glaubwürdige Geschichte erzählen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "1acc5258fd23cde86ae5348af4cd82064ec8cb03a40058c5198071d5ec562996",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "1c1b9111c78698dd9012fb82314f880ec31b4a88bdfa7b855e0c4d9db93f99b6",
+            "recognition": {
+              "text": " Eine einzelne Attrappe reicht dafür nicht.  Aus der Ferne muss das ganze Bildstimmen, Fahrzeuge, Lagerplätze und Spuren-Säulen  zusammen eine glaubwürdige Geschichte erzählen.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 2.32,
+                  "text": " Eine einzelne Attrappe reicht dafür nicht.",
+                  "words": [
+                    {
+                      "word": " Eine",
+                      "start": 0.0,
+                      "end": 0.48
+                    },
+                    {
+                      "word": " einzelne",
+                      "start": 0.48,
+                      "end": 1.06
+                    },
+                    {
+                      "word": " Attrappe",
+                      "start": 1.06,
+                      "end": 1.4
+                    },
+                    {
+                      "word": " reicht",
+                      "start": 1.4,
+                      "end": 1.68
+                    },
+                    {
+                      "word": " dafür",
+                      "start": 1.68,
+                      "end": 1.92
+                    },
+                    {
+                      "word": " nicht.",
+                      "start": 1.92,
+                      "end": 2.32
+                    }
+                  ]
+                },
+                {
+                  "start": 2.68,
+                  "end": 7.32,
+                  "text": " Aus der Ferne muss das ganze Bildstimmen, Fahrzeuge, Lagerplätze und Spuren-Säulen",
+                  "words": [
+                    {
+                      "word": " Aus",
+                      "start": 2.68,
+                      "end": 2.84
+                    },
+                    {
+                      "word": " der",
+                      "start": 2.84,
+                      "end": 3.04
+                    },
+                    {
+                      "word": " Ferne",
+                      "start": 3.04,
+                      "end": 3.3
+                    },
+                    {
+                      "word": " muss",
+                      "start": 3.3,
+                      "end": 3.46
+                    },
+                    {
+                      "word": " das",
+                      "start": 3.46,
+                      "end": 3.66
+                    },
+                    {
+                      "word": " ganze",
+                      "start": 3.66,
+                      "end": 4.02
+                    },
+                    {
+                      "word": " Bildstimmen,",
+                      "start": 4.02,
+                      "end": 4.62
+                    },
+                    {
+                      "word": " Fahrzeuge,",
+                      "start": 4.96,
+                      "end": 5.58
+                    },
+                    {
+                      "word": " Lagerplätze",
+                      "start": 5.84,
+                      "end": 6.32
+                    },
+                    {
+                      "word": " und",
+                      "start": 6.32,
+                      "end": 6.56
+                    },
+                    {
+                      "word": " Spuren",
+                      "start": 6.56,
+                      "end": 6.98
+                    },
+                    {
+                      "word": "-Säulen",
+                      "start": 6.98,
+                      "end": 7.32
+                    }
+                  ]
+                },
+                {
+                  "start": 7.32,
+                  "end": 9.52,
+                  "text": " zusammen eine glaubwürdige Geschichte erzählen.",
+                  "words": [
+                    {
+                      "word": " zusammen",
+                      "start": 7.32,
+                      "end": 7.7
+                    },
+                    {
+                      "word": " eine",
+                      "start": 7.7,
+                      "end": 7.94
+                    },
+                    {
+                      "word": " glaubwürdige",
+                      "start": 7.94,
+                      "end": 8.68
+                    },
+                    {
+                      "word": " Geschichte",
+                      "start": 8.68,
+                      "end": 9.04
+                    },
+                    {
+                      "word": " erzählen.",
+                      "start": 9.04,
+                      "end": 9.52
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "c385591ab2127ca0d2fe00dd1c3f01a2b138294a70726ac84cfd24e68a53a236",
+          "start": 19.583333,
+          "duration": 10.166667
+        },
+        {
+          "scene_id": "team",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "team",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                24.3,
+                26.0,
+                27.7
+              ],
+              "frame_sha256": [
+                "0cc807996ceff1a4cde68d364c8fd438f949a5c7bc6d712fcdb3fd552ba421fe",
+                "c656578bd5ca5f3cb9bc2904b8cff0a38242f2425d5ccc82e1733039219496d6",
+                "782b26b8e21d986d957fab1b31da8e20ef0819fe82a5e4323d06a328f4f03ba5"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                24,
+                4
+              ],
+              [
+                35,
+                3
+              ],
+              [
+                39,
+                4.083333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "5ae80da4eb62d8a953d31feb196e811b445ace28e91ddcc5a3f2e7a13e8f9236",
+            "export_frame_sha256": [
+              "c1b088bc40a622789e325d36ea498cf27aa51c3828f023306a77dfe3716fa7b0",
+              "31ed46d835f81b573d169a778396822e918bcab207fcc72a2c5b52643e72d996",
+              "5cd993eaa94fc0a88d70c1c9e4ad413736b9cd92b62a90c069b59c5fae0c4547"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9940828402366864,
+            "transcript": " Dafür arbeiten Künstler, Ingenieure, Funker und andere Soldaten zusammen.  Sie bauen Panzerratrappen und gestalten Tarnungen.  Die Einheit wird später als Geisterarmee bekannt.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "9e8d567782115225875868cc9ec80aea50c599c8e3978e2d185ccdb558993fdf",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "3376a089bf7271663216257b465dd70756c782ab09311a63deddbd7bb226e23c",
+            "recognition": {
+              "text": " Dafür arbeiten Künstler, Ingenieure, Funker und andere Soldaten zusammen.  Sie bauen Panzerratrappen und gestalten Tarnungen.  Die Einheit wird später als Geisterarmee bekannt.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.78,
+                  "text": " Dafür arbeiten Künstler, Ingenieure, Funker und andere Soldaten zusammen.",
+                  "words": [
+                    {
+                      "word": " Dafür",
+                      "start": 0.0,
+                      "end": 0.54
+                    },
+                    {
+                      "word": " arbeiten",
+                      "start": 0.54,
+                      "end": 0.98
+                    },
+                    {
+                      "word": " Künstler,",
+                      "start": 0.98,
+                      "end": 1.68
+                    },
+                    {
+                      "word": " Ingenieure,",
+                      "start": 2.08,
+                      "end": 2.7
+                    },
+                    {
+                      "word": " Funker",
+                      "start": 2.94,
+                      "end": 3.34
+                    },
+                    {
+                      "word": " und",
+                      "start": 3.34,
+                      "end": 3.58
+                    },
+                    {
+                      "word": " andere",
+                      "start": 3.58,
+                      "end": 3.86
+                    },
+                    {
+                      "word": " Soldaten",
+                      "start": 3.86,
+                      "end": 4.32
+                    },
+                    {
+                      "word": " zusammen.",
+                      "start": 4.32,
+                      "end": 4.78
+                    }
+                  ]
+                },
+                {
+                  "start": 5.4,
+                  "end": 7.7,
+                  "text": " Sie bauen Panzerratrappen und gestalten Tarnungen.",
+                  "words": [
+                    {
+                      "word": " Sie",
+                      "start": 5.4,
+                      "end": 5.4
+                    },
+                    {
+                      "word": " bauen",
+                      "start": 5.4,
+                      "end": 5.6
+                    },
+                    {
+                      "word": " Panzerratrappen",
+                      "start": 5.6,
+                      "end": 6.44
+                    },
+                    {
+                      "word": " und",
+                      "start": 6.44,
+                      "end": 6.72
+                    },
+                    {
+                      "word": " gestalten",
+                      "start": 6.72,
+                      "end": 7.16
+                    },
+                    {
+                      "word": " Tarnungen.",
+                      "start": 7.16,
+                      "end": 7.7
+                    }
+                  ]
+                },
+                {
+                  "start": 8.16,
+                  "end": 10.4,
+                  "text": " Die Einheit wird später als Geisterarmee bekannt.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 8.16,
+                      "end": 8.28
+                    },
+                    {
+                      "word": " Einheit",
+                      "start": 8.28,
+                      "end": 8.62
+                    },
+                    {
+                      "word": " wird",
+                      "start": 8.62,
+                      "end": 8.82
+                    },
+                    {
+                      "word": " später",
+                      "start": 8.82,
+                      "end": 9.2
+                    },
+                    {
+                      "word": " als",
+                      "start": 9.2,
+                      "end": 9.42
+                    },
+                    {
+                      "word": " Geisterarmee",
+                      "start": 9.42,
+                      "end": 10.14
+                    },
+                    {
+                      "word": " bekannt.",
+                      "start": 10.14,
+                      "end": 10.4
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "593125c5e2c3267172c1c17be7f5235e080128bbbda91843b77f636c14e6f66d",
+          "start": 29.75,
+          "duration": 11.083333
+        },
+        {
+          "scene_id": "geraeusche",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "geraeusche",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                51.3,
+                53.0,
+                54.7
+              ],
+              "frame_sha256": [
+                "600bc8dd5715c189d020224f49acfa5979f764079f009c51086cd9bb76ba09d5",
+                "5c66a87aacefb2e0829c3306b14a3aecb89bf3328b39e7df253cff3bc32cdeee",
+                "b55bea1736c2d4aec5b21cafe5d71d63dbbdedddd6bceed24d38ddba031cd56c"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                51,
+                4
+              ],
+              [
+                43,
+                6.166666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "7d255dc7514f046c8e17bb2b535aa3f714d5ed2a5df080385fd05890021b1d2e",
+            "export_frame_sha256": [
+              "37f7b86a26b0490ae3c2430019be23b7271d05f3107d8f57d69c5abb0d330d77",
+              "eb1fa80d7ed25b5654bb253911d29b3652c75b214c2c227f6c08308542b27617",
+              "0d8ee74c74f043d70981555f55d0a1ab4167958d08e739f532568728825f22b3"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Doch was passiert, wenn der Gegner lauscht?  Lautsprecher spielen aufgezeichnete Motoren und Truppenbewegungen ab.  Was nachts nach einer großen Einheit klingt, kommt tatsächlich vom Band.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "58975b082c422a6eca3c571238975058dd1dee9679397bffcee59f04a1a52de3",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "6ff3aa4dbc2ef1d19885d32553278287e8abd9e56e43b59934d683c681fb2ba4",
+            "recognition": {
+              "text": " Doch was passiert, wenn der Gegner lauscht?  Lautsprecher spielen aufgezeichnete Motoren und Truppenbewegungen ab.  Was nachts nach einer großen Einheit klingt, kommt tatsächlich vom Band.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 2.26,
+                  "text": " Doch was passiert, wenn der Gegner lauscht?",
+                  "words": [
+                    {
+                      "word": " Doch",
+                      "start": 0.0,
+                      "end": 0.38
+                    },
+                    {
+                      "word": " was",
+                      "start": 0.38,
+                      "end": 0.6
+                    },
+                    {
+                      "word": " passiert,",
+                      "start": 0.6,
+                      "end": 1.06
+                    },
+                    {
+                      "word": " wenn",
+                      "start": 1.16,
+                      "end": 1.24
+                    },
+                    {
+                      "word": " der",
+                      "start": 1.24,
+                      "end": 1.4
+                    },
+                    {
+                      "word": " Gegner",
+                      "start": 1.4,
+                      "end": 1.66
+                    },
+                    {
+                      "word": " lauscht?",
+                      "start": 1.66,
+                      "end": 2.26
+                    }
+                  ]
+                },
+                {
+                  "start": 2.5,
+                  "end": 5.9,
+                  "text": " Lautsprecher spielen aufgezeichnete Motoren und Truppenbewegungen ab.",
+                  "words": [
+                    {
+                      "word": " Lautsprecher",
+                      "start": 2.5,
+                      "end": 3.12
+                    },
+                    {
+                      "word": " spielen",
+                      "start": 3.12,
+                      "end": 3.46
+                    },
+                    {
+                      "word": " aufgezeichnete",
+                      "start": 3.46,
+                      "end": 4.22
+                    },
+                    {
+                      "word": " Motoren",
+                      "start": 4.22,
+                      "end": 4.74
+                    },
+                    {
+                      "word": " und",
+                      "start": 4.74,
+                      "end": 4.9
+                    },
+                    {
+                      "word": " Truppenbewegungen",
+                      "start": 4.9,
+                      "end": 5.6
+                    },
+                    {
+                      "word": " ab.",
+                      "start": 5.6,
+                      "end": 5.9
+                    }
+                  ]
+                },
+                {
+                  "start": 6.3,
+                  "end": 9.5,
+                  "text": " Was nachts nach einer großen Einheit klingt, kommt tatsächlich vom Band.",
+                  "words": [
+                    {
+                      "word": " Was",
+                      "start": 6.3,
+                      "end": 6.46
+                    },
+                    {
+                      "word": " nachts",
+                      "start": 6.46,
+                      "end": 6.78
+                    },
+                    {
+                      "word": " nach",
+                      "start": 6.78,
+                      "end": 6.9
+                    },
+                    {
+                      "word": " einer",
+                      "start": 6.9,
+                      "end": 7.1
+                    },
+                    {
+                      "word": " großen",
+                      "start": 7.1,
+                      "end": 7.46
+                    },
+                    {
+                      "word": " Einheit",
+                      "start": 7.46,
+                      "end": 7.84
+                    },
+                    {
+                      "word": " klingt,",
+                      "start": 7.84,
+                      "end": 8.28
+                    },
+                    {
+                      "word": " kommt",
+                      "start": 8.52,
+                      "end": 8.56
+                    },
+                    {
+                      "word": " tatsächlich",
+                      "start": 8.56,
+                      "end": 9.06
+                    },
+                    {
+                      "word": " vom",
+                      "start": 9.06,
+                      "end": 9.22
+                    },
+                    {
+                      "word": " Band.",
+                      "start": 9.22,
+                      "end": 9.5
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "f219f2ec856905c6a8d289a0088b68a8750821cf7f19c2cfe29e799e0e85dfb2",
+          "start": 40.833332999999996,
+          "duration": 10.166667
+        },
+        {
+          "scene_id": "funk",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "funk",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                51.3,
+                53.0,
+                54.7
+              ],
+              "frame_sha256": [
+                "600bc8dd5715c189d020224f49acfa5979f764079f009c51086cd9bb76ba09d5",
+                "5c66a87aacefb2e0829c3306b14a3aecb89bf3328b39e7df253cff3bc32cdeee",
+                "b55bea1736c2d4aec5b21cafe5d71d63dbbdedddd6bceed24d38ddba031cd56c"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                51,
+                4
+              ],
+              [
+                31,
+                2
+              ],
+              [
+                39,
+                3.666666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "16a02df7486f1c5ca9b33a5f8e5e1e9dac3d24fedbe8d382328bd5cb23de08bd",
+            "export_frame_sha256": [
+              "3afd5d39078015042b35e55b22324aeae44f070b7e56dbff78a919f9a91388c0",
+              "afd39b868085406f03a6620620cc1b20d1adef4908c4e2c7d8893b497b97c411",
+              "7a2d677327c2f3ee804e7f7afb4bd6472010fb5a9c863e44991ee434e064a563"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9878787878787879,
+            "transcript": " Auch der Funk gehört zur Inszenierung.  Gefälschter Funkverkehr soll den Eindruck echter Verbände verstärken.  Bilder, Gehäuse und Nachrichten stützen dieselbe Täuschung.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "0988d164386ad8c6a7f8251eeffb5a7361926a500def0329a16f57ce081f2d33",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "483c1a474fdafd5f46c3b6c96c9296759585c5d873028e8d6a86cbecb5c2e901",
+            "recognition": {
+              "text": " Auch der Funk gehört zur Inszenierung.  Gefälschter Funkverkehr soll den Eindruck echter Verbände verstärken.  Bilder, Gehäuse und Nachrichten stützen dieselbe Täuschung.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 2.22,
+                  "text": " Auch der Funk gehört zur Inszenierung.",
+                  "words": [
+                    {
+                      "word": " Auch",
+                      "start": 0.0,
+                      "end": 0.48
+                    },
+                    {
+                      "word": " der",
+                      "start": 0.48,
+                      "end": 0.72
+                    },
+                    {
+                      "word": " Funk",
+                      "start": 0.72,
+                      "end": 0.94
+                    },
+                    {
+                      "word": " gehört",
+                      "start": 0.94,
+                      "end": 1.3
+                    },
+                    {
+                      "word": " zur",
+                      "start": 1.3,
+                      "end": 1.46
+                    },
+                    {
+                      "word": " Inszenierung.",
+                      "start": 1.46,
+                      "end": 2.22
+                    }
+                  ]
+                },
+                {
+                  "start": 2.84,
+                  "end": 5.9,
+                  "text": " Gefälschter Funkverkehr soll den Eindruck echter Verbände verstärken.",
+                  "words": [
+                    {
+                      "word": " Gefälschter",
+                      "start": 2.84,
+                      "end": 3.2
+                    },
+                    {
+                      "word": " Funkverkehr",
+                      "start": 3.2,
+                      "end": 3.76
+                    },
+                    {
+                      "word": " soll",
+                      "start": 3.76,
+                      "end": 3.94
+                    },
+                    {
+                      "word": " den",
+                      "start": 3.94,
+                      "end": 4.1
+                    },
+                    {
+                      "word": " Eindruck",
+                      "start": 4.1,
+                      "end": 4.46
+                    },
+                    {
+                      "word": " echter",
+                      "start": 4.46,
+                      "end": 4.78
+                    },
+                    {
+                      "word": " Verbände",
+                      "start": 4.78,
+                      "end": 5.18
+                    },
+                    {
+                      "word": " verstärken.",
+                      "start": 5.18,
+                      "end": 5.9
+                    }
+                  ]
+                },
+                {
+                  "start": 6.14,
+                  "end": 9.1,
+                  "text": " Bilder, Gehäuse und Nachrichten stützen dieselbe Täuschung.",
+                  "words": [
+                    {
+                      "word": " Bilder,",
+                      "start": 6.14,
+                      "end": 6.46
+                    },
+                    {
+                      "word": " Gehäuse",
+                      "start": 6.74,
+                      "end": 7.16
+                    },
+                    {
+                      "word": " und",
+                      "start": 7.16,
+                      "end": 7.44
+                    },
+                    {
+                      "word": " Nachrichten",
+                      "start": 7.44,
+                      "end": 7.94
+                    },
+                    {
+                      "word": " stützen",
+                      "start": 7.94,
+                      "end": 8.26
+                    },
+                    {
+                      "word": " dieselbe",
+                      "start": 8.26,
+                      "end": 8.68
+                    },
+                    {
+                      "word": " Täuschung.",
+                      "start": 8.68,
+                      "end": 9.1
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "cf3c7acf4248452109f0fe24fe2bc31df9a0ea5e10b2e75e4b19336acd3776dd",
+          "start": 51.0,
+          "duration": 9.666667
+        },
+        {
+          "scene_id": "rhein",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "rhein",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                60.3,
+                64.5,
+                68.7
+              ],
+              "frame_sha256": [
+                "f46b614a0e56f39cc11bc9d60cb40167aedc2fb0909dfe5fdde6a3cbf30b59cf",
+                "5c8e0ca23aa481f68aa2743f422a30e9845cb0991806178564c18bf9da4a550c",
+                "ea46dd845ede1c903c9f77cdd0cfafaf71d529306d53f6d66fb1835fe760bbbe"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                60,
+                9
+              ],
+              [
+                28,
+                3
+              ],
+              [
+                74,
+                0.2916666666666661
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "b39a3736d42fa3aeb4616642f46fa552118c62cd2c06999aa5f1a880bdbccef1",
+            "export_frame_sha256": [
+              "c70556efc51a07142ef9831cfcace705d0427f6748a72656e0ef0829fa26021c",
+              "811ca50e6e48cda7efdd574a1ed02075131fb11f4a3fd860dad6053c75df8852",
+              "4e0c0f2ecddf3ea6fb40c07574b69a2ccee4183d201ccc009b5edc092f76a4bd"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Im März 1945 täuschen rund 1100 Männer zwei Divisionen vor.  Sie sollen von Ort und Zeitpunkt des amerikanischen Rheinübergangs ablenken.  Die echten Truppen setzen an anderer Stelle über.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "13384a57b98d0f79408baf21beb971677c1937cb706b4ead1b4d660cbe19e809",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "90d9c8792fec5871ea7e89eb9ddc74ce6ee844997a470b41f6c19ec8938c18b8",
+            "recognition": {
+              "text": " Im März 1945 täuschen rund 1100 Männer zwei Divisionen vor.  Sie sollen von Ort und Zeitpunkt des amerikanischen Rheinübergangs ablenken.  Die echten Truppen setzen an anderer Stelle über.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 5.22,
+                  "text": " Im März 1945 täuschen rund 1100 Männer zwei Divisionen vor.",
+                  "words": [
+                    {
+                      "word": " Im",
+                      "start": 0.0,
+                      "end": 0.46
+                    },
+                    {
+                      "word": " März",
+                      "start": 0.46,
+                      "end": 1.34
+                    },
+                    {
+                      "word": " 1945",
+                      "start": 1.34,
+                      "end": 2.36
+                    },
+                    {
+                      "word": " täuschen",
+                      "start": 2.36,
+                      "end": 2.84
+                    },
+                    {
+                      "word": " rund",
+                      "start": 2.84,
+                      "end": 3.22
+                    },
+                    {
+                      "word": " 1100",
+                      "start": 3.22,
+                      "end": 3.72
+                    },
+                    {
+                      "word": " Männer",
+                      "start": 3.72,
+                      "end": 4.04
+                    },
+                    {
+                      "word": " zwei",
+                      "start": 4.04,
+                      "end": 4.38
+                    },
+                    {
+                      "word": " Divisionen",
+                      "start": 4.38,
+                      "end": 4.98
+                    },
+                    {
+                      "word": " vor.",
+                      "start": 4.98,
+                      "end": 5.22
+                    }
+                  ]
+                },
+                {
+                  "start": 5.78,
+                  "end": 9.32,
+                  "text": " Sie sollen von Ort und Zeitpunkt des amerikanischen Rheinübergangs ablenken.",
+                  "words": [
+                    {
+                      "word": " Sie",
+                      "start": 5.78,
+                      "end": 5.88
+                    },
+                    {
+                      "word": " sollen",
+                      "start": 5.88,
+                      "end": 6.12
+                    },
+                    {
+                      "word": " von",
+                      "start": 6.12,
+                      "end": 6.36
+                    },
+                    {
+                      "word": " Ort",
+                      "start": 6.36,
+                      "end": 6.62
+                    },
+                    {
+                      "word": " und",
+                      "start": 6.62,
+                      "end": 6.82
+                    },
+                    {
+                      "word": " Zeitpunkt",
+                      "start": 6.82,
+                      "end": 7.22
+                    },
+                    {
+                      "word": " des",
+                      "start": 7.22,
+                      "end": 7.36
+                    },
+                    {
+                      "word": " amerikanischen",
+                      "start": 7.36,
+                      "end": 8.04
+                    },
+                    {
+                      "word": " Rheinübergangs",
+                      "start": 8.04,
+                      "end": 8.72
+                    },
+                    {
+                      "word": " ablenken.",
+                      "start": 8.72,
+                      "end": 9.32
+                    }
+                  ]
+                },
+                {
+                  "start": 9.74,
+                  "end": 11.8,
+                  "text": " Die echten Truppen setzen an anderer Stelle über.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 9.74,
+                      "end": 9.84
+                    },
+                    {
+                      "word": " echten",
+                      "start": 9.84,
+                      "end": 10.18
+                    },
+                    {
+                      "word": " Truppen",
+                      "start": 10.18,
+                      "end": 10.48
+                    },
+                    {
+                      "word": " setzen",
+                      "start": 10.48,
+                      "end": 10.72
+                    },
+                    {
+                      "word": " an",
+                      "start": 10.72,
+                      "end": 11.02
+                    },
+                    {
+                      "word": " anderer",
+                      "start": 11.02,
+                      "end": 11.26
+                    },
+                    {
+                      "word": " Stelle",
+                      "start": 11.26,
+                      "end": 11.54
+                    },
+                    {
+                      "word": " über.",
+                      "start": 11.54,
+                      "end": 11.8
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "c76e2872148b250ffcf422137e800c46f65bd5028c8eaf0b47fced51f26796fc",
+          "start": 60.666667000000004,
+          "duration": 12.291667
+        },
+        {
+          "scene_id": "aufloesung",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "aufloesung",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                65.3,
+                69.5,
+                73.7
+              ],
+              "frame_sha256": [
+                "5a3964bd3402e709d8a7181cea85b2242c797c6997662e35ec545cb8521622ac",
+                "ac1d7d07f0c6cdc5ba52929f54499047d906ade98640a05e4ffed99dcde4c89a",
+                "ea6a644dc6945d02f5398d49c359dbbf75f6e2a8fd97653d4a8ad3bb02ce29ad"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                65,
+                9
+              ],
+              [
+                34,
+                1.583333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "36c717207c9f84c729eba8d68f78813ddc5b3c2717c390860b25d675442673ce",
+            "export_frame_sha256": [
+              "40a68f471ad921a7c7ae953b150bd55e4e23babd6aecfc8fb77fdf0d1208afcd",
+              "a4eedaeffb7892d0326174ea6efea53d9724c42c60108e0a8747c0592b158ba8",
+              "1eb804a08249accc1c865c3f68c0db59c3c2b51fddf3124e133fa6091634ce25"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9974160206718347,
+            "transcript": " Die Panzer mussten also nicht kämpfen, ihre Wirkung entstand dadurch, dass der Gegner  falsche Schüsse zog.  Ein Bild allein beweist eben noch keine Armee, erst der Zusammenhang erklärt die Täuschung.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "a03182649272e8a7243aae70f0c39d1a63b417ab86f9edde7cc6eed9e8861655",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "4dbe67bd7e45f596f59e598d7c6d5f47e244dca1da00223b8bbe2b117120ea0f",
+            "recognition": {
+              "text": " Die Panzer mussten also nicht kämpfen, ihre Wirkung entstand dadurch, dass der Gegner  falsche Schüsse zog.  Ein Bild allein beweist eben noch keine Armee, erst der Zusammenhang erklärt die Täuschung.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.3,
+                  "text": " Die Panzer mussten also nicht kämpfen, ihre Wirkung entstand dadurch, dass der Gegner",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.42
+                    },
+                    {
+                      "word": " Panzer",
+                      "start": 0.42,
+                      "end": 0.78
+                    },
+                    {
+                      "word": " mussten",
+                      "start": 0.78,
+                      "end": 1.04
+                    },
+                    {
+                      "word": " also",
+                      "start": 1.04,
+                      "end": 1.26
+                    },
+                    {
+                      "word": " nicht",
+                      "start": 1.26,
+                      "end": 1.42
+                    },
+                    {
+                      "word": " kämpfen,",
+                      "start": 1.42,
+                      "end": 1.98
+                    },
+                    {
+                      "word": " ihre",
+                      "start": 2.22,
+                      "end": 2.34
+                    },
+                    {
+                      "word": " Wirkung",
+                      "start": 2.34,
+                      "end": 2.7
+                    },
+                    {
+                      "word": " entstand",
+                      "start": 2.7,
+                      "end": 3.04
+                    },
+                    {
+                      "word": " dadurch,",
+                      "start": 3.04,
+                      "end": 3.5
+                    },
+                    {
+                      "word": " dass",
+                      "start": 3.8,
+                      "end": 3.9
+                    },
+                    {
+                      "word": " der",
+                      "start": 3.9,
+                      "end": 4.04
+                    },
+                    {
+                      "word": " Gegner",
+                      "start": 4.04,
+                      "end": 4.3
+                    }
+                  ]
+                },
+                {
+                  "start": 4.3,
+                  "end": 5.3,
+                  "text": " falsche Schüsse zog.",
+                  "words": [
+                    {
+                      "word": " falsche",
+                      "start": 4.3,
+                      "end": 4.62
+                    },
+                    {
+                      "word": " Schüsse",
+                      "start": 4.62,
+                      "end": 4.96
+                    },
+                    {
+                      "word": " zog.",
+                      "start": 4.96,
+                      "end": 5.3
+                    }
+                  ]
+                },
+                {
+                  "start": 5.62,
+                  "end": 10.0,
+                  "text": " Ein Bild allein beweist eben noch keine Armee, erst der Zusammenhang erklärt die Täuschung.",
+                  "words": [
+                    {
+                      "word": " Ein",
+                      "start": 5.62,
+                      "end": 5.74
+                    },
+                    {
+                      "word": " Bild",
+                      "start": 5.74,
+                      "end": 6.04
+                    },
+                    {
+                      "word": " allein",
+                      "start": 6.04,
+                      "end": 6.44
+                    },
+                    {
+                      "word": " beweist",
+                      "start": 6.44,
+                      "end": 6.92
+                    },
+                    {
+                      "word": " eben",
+                      "start": 6.92,
+                      "end": 7.04
+                    },
+                    {
+                      "word": " noch",
+                      "start": 7.04,
+                      "end": 7.36
+                    },
+                    {
+                      "word": " keine",
+                      "start": 7.36,
+                      "end": 7.56
+                    },
+                    {
+                      "word": " Armee,",
+                      "start": 7.56,
+                      "end": 8.04
+                    },
+                    {
+                      "word": " erst",
+                      "start": 8.38,
+                      "end": 8.46
+                    },
+                    {
+                      "word": " der",
+                      "start": 8.46,
+                      "end": 8.72
+                    },
+                    {
+                      "word": " Zusammenhang",
+                      "start": 8.72,
+                      "end": 9.14
+                    },
+                    {
+                      "word": " erklärt",
+                      "start": 9.14,
+                      "end": 9.44
+                    },
+                    {
+                      "word": " die",
+                      "start": 9.44,
+                      "end": 9.62
+                    },
+                    {
+                      "word": " Täuschung.",
+                      "start": 9.62,
+                      "end": 10.0
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "e0243e1787efd727e1309f43b3a65020f16efb7dd066b45bf9e619765240941b",
+          "start": 72.95833400000001,
+          "duration": 10.583333
+        },
+        {
+          "scene_id": "ausblick",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/916202/congressional-gold-medal-honoring-ghost-army",
+            "creator": "Brenda Cecil / Faith Quiroga · U.S. Army Multimedia and Visual Information Division",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+            "independent_audit": {
+              "asset_sha256": "b1a84b3eac107a6ef82f4483e566c6d4be1ab59f517a57de9abce3d1948098b4",
+              "scene_id": "ausblick",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                24.3,
+                26.0,
+                27.7
+              ],
+              "frame_sha256": [
+                "0cc807996ceff1a4cde68d364c8fd438f949a5c7bc6d712fcdb3fd552ba421fe",
+                "c656578bd5ca5f3cb9bc2904b8cff0a38242f2425d5ccc82e1733039219496d6",
+                "782b26b8e21d986d957fab1b31da8e20ef0819fe82a5e4323d06a328f4f03ba5"
+              ],
+              "context": "Archivmontage aus 2024 mit historischem Material; illustrative Methoden, keine Zuordnung der Bilder zu Operation Viersen. Kein Originalton; bekannte fremdmarkierte Sequenz 56–59 s ausgeschlossen."
+            },
+            "used_segments": [
+              [
+                24,
+                4
+              ],
+              [
+                60,
+                5
+              ],
+              [
+                69,
+                0.75
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "6aaf8c3331d3638e40e87bdf93d1ffa0aded5dd2e139c647ac85ca43a98dc4d5",
+            "export_frame_sha256": [
+              "ae4858774825ad64d6023c858c2fd5a0dda2dcd59b2a2752618e7261fe910efa",
+              "e58b7f6035a78639a2524e6475d0bc7103cd2316f0b15d793201bb14e82181af",
+              "4c030ff9082903f71284183bce5d931e1095cee1bead471b4ac8c96a7bcb1348"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Das war Folge 1 von Unglaublich, aber passiert.  Als nächstes ein Doppelagent und 27 Spione, die es nie gab.  Wie konnte ein erfundenes Netz Vertrauen gewinnen?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "2437e1890794ebff5490f5a7b6d416fbdfa349a5b65c6633b30be8d716048a57",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "202d75b2af4f98f278518f1164cfa3a2bf694995bbd50a0c29efaeaff9f1ef7a",
+            "recognition": {
+              "text": " Das war Folge 1 von Unglaublich, aber passiert.  Als nächstes ein Doppelagent und 27 Spione, die es nie gab.  Wie konnte ein erfundenes Netz Vertrauen gewinnen?",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 2.64,
+                  "text": " Das war Folge 1 von Unglaublich, aber passiert.",
+                  "words": [
+                    {
+                      "word": " Das",
+                      "start": 0.0,
+                      "end": 0.4
+                    },
+                    {
+                      "word": " war",
+                      "start": 0.4,
+                      "end": 0.62
+                    },
+                    {
+                      "word": " Folge",
+                      "start": 0.62,
+                      "end": 0.86
+                    },
+                    {
+                      "word": " 1",
+                      "start": 0.86,
+                      "end": 1.1
+                    },
+                    {
+                      "word": " von",
+                      "start": 1.1,
+                      "end": 1.3
+                    },
+                    {
+                      "word": " Unglaublich,",
+                      "start": 1.3,
+                      "end": 1.88
+                    },
+                    {
+                      "word": " aber",
+                      "start": 2.14,
+                      "end": 2.24
+                    },
+                    {
+                      "word": " passiert.",
+                      "start": 2.24,
+                      "end": 2.64
+                    }
+                  ]
+                },
+                {
+                  "start": 3.14,
+                  "end": 6.42,
+                  "text": " Als nächstes ein Doppelagent und 27 Spione, die es nie gab.",
+                  "words": [
+                    {
+                      "word": " Als",
+                      "start": 3.14,
+                      "end": 3.42
+                    },
+                    {
+                      "word": " nächstes",
+                      "start": 3.42,
+                      "end": 3.82
+                    },
+                    {
+                      "word": " ein",
+                      "start": 3.82,
+                      "end": 4.06
+                    },
+                    {
+                      "word": " Doppelagent",
+                      "start": 4.06,
+                      "end": 4.54
+                    },
+                    {
+                      "word": " und",
+                      "start": 4.54,
+                      "end": 4.7
+                    },
+                    {
+                      "word": " 27",
+                      "start": 4.7,
+                      "end": 5.3
+                    },
+                    {
+                      "word": " Spione,",
+                      "start": 5.3,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " die",
+                      "start": 5.74,
+                      "end": 5.88
+                    },
+                    {
+                      "word": " es",
+                      "start": 5.88,
+                      "end": 6.02
+                    },
+                    {
+                      "word": " nie",
+                      "start": 6.02,
+                      "end": 6.2
+                    },
+                    {
+                      "word": " gab.",
+                      "start": 6.2,
+                      "end": 6.42
+                    }
+                  ]
+                },
+                {
+                  "start": 6.9,
+                  "end": 9.0,
+                  "text": " Wie konnte ein erfundenes Netz Vertrauen gewinnen?",
+                  "words": [
+                    {
+                      "word": " Wie",
+                      "start": 6.9,
+                      "end": 7.1
+                    },
+                    {
+                      "word": " konnte",
+                      "start": 7.1,
+                      "end": 7.28
+                    },
+                    {
+                      "word": " ein",
+                      "start": 7.28,
+                      "end": 7.48
+                    },
+                    {
+                      "word": " erfundenes",
+                      "start": 7.48,
+                      "end": 8.02
+                    },
+                    {
+                      "word": " Netz",
+                      "start": 8.02,
+                      "end": 8.18
+                    },
+                    {
+                      "word": " Vertrauen",
+                      "start": 8.18,
+                      "end": 8.62
+                    },
+                    {
+                      "word": " gewinnen?",
+                      "start": 8.62,
+                      "end": 9.0
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "cf073e1be3d514cf3d23324570aac57d46cd95df85c3e826fc8a8e501f7505eb",
+          "start": 83.541667,
+          "duration": 9.75
+        }
+      ]
+    }
+  }
+}
