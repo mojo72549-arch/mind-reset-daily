@@ -1,0 +1,19 @@
+{
+  "gate_version": "story_explainer_v1",
+  "passed": true,
+  "targets": [
+    "youtube_shorts",
+    "tiktok"
+  ],
+  "variants": {
+    "youtube_shorts": {
+      "passed": true,
+      "sha256": "e75a7562dbde6fcd3d275347d4c030a74a5b2c8b962db4e02dd1e1df4aaee768"
+    },
+    "tiktok": {
+      "passed": true,
+      "sha256": "e75a7562dbde6fcd3d275347d4c030a74a5b2c8b962db4e02dd1e1df4aaee768"
+    }
+  },
+  "quality_gates_weakened": false
+}

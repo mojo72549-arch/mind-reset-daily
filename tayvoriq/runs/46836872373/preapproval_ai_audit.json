@@ -1,0 +1,420 @@
+{
+  "passed": true,
+  "human_review_allowed": true,
+  "quality_gates_weakened": false,
+  "visual_review": {
+    "passed": true,
+    "scenes": [
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+        "creator": "War.gov · DVIDS",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+        "independent_audit": {
+          "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+          "scene_id": "auftakt",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            270.4,
+            272.5,
+            274.6
+          ],
+          "frame_sha256": [
+            "acca49f4bd5ba897236dc55d2f794511f27c2f17604ebc117772d44d12bda542",
+            "c0a4057658d5f57148eef02056c42cebae8b1a7c2ed62f287329be4ba7c01a5f",
+            "da27a356c33c47ff4344069feebaa6e67f3c587b6ae8f29590dd04588303a7c5"
+          ],
+          "context": "Schiffe und Vorbereitungen der Alliierten als historischer Kontext für den Auftakt."
+        },
+        "used_segments": [
+          [
+            270,
+            5
+          ],
+          [
+            126,
+            7
+          ],
+          [
+            17,
+            3.333333333333334
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "9cb39f2487db78c42e245dda99a4603dd5ab37ddedd32b5402403cd2903a4616",
+        "export_frame_sha256": [
+          "8177e88da5fd59ef15c377875b0831cdff882fc63559c207fb88d230ba70a3c1",
+          "757d4a2c34ffb29ca9d4b224f081807e34c846f53662383e67ab4370afafff3f",
+          "d144d3ff7e813efef0d5a58d8b594ec6d1caf224dd17c311138b1d0b90956220"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "text_overlay": "spoken_subtitles",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+        "creator": "War.gov · DVIDS",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+        "independent_audit": {
+          "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+          "scene_id": "pujol",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            145.4,
+            148.5,
+            151.6
+          ],
+          "frame_sha256": [
+            "1a0efcdadca683b7e5af6eaeb6363751460ac9120f80857f3a3b372f88aef909",
+            "335e1adc3fa1d2c8eab1842ec9efc84939c0e53c932754afcbb13a8406502db4",
+            "9d19ce9161f9a0e37fd8641502e954bbffeecaf84d6b71b499702ccad8ddee3d"
+          ],
+          "context": "Schiffe und Küstenbilder zeigen den Kriegsschauplatz. Die Szene verwendet keine Porträtaufnahme."
+        },
+        "used_segments": [
+          [
+            145,
+            7
+          ],
+          [
+            233,
+            7
+          ],
+          [
+            81,
+            1.666666666666666
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "f75e62aa12ecbea0493e690aba6f9e838a9ee0bf3d348fcdf1f11bd26ab305a4",
+        "export_frame_sha256": [
+          "7602605ba4a42a92f5bda9de80e4de04c9d734f171b6b38ff6bd7f7a1089f872",
+          "e5a0c1537148ef4a13127a1b28b374e318adeb3fb769057b58089df0307ac104",
+          "2fb99d26b858cb0fa4dfa6c2923f3c2fb04f63e9efd6c00de67148dbbc862ba5"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "text_overlay": "spoken_subtitles",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+        "creator": "War.gov · DVIDS",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+        "independent_audit": {
+          "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+          "scene_id": "netz",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            63.4,
+            67.0,
+            70.6
+          ],
+          "frame_sha256": [
+            "50895ec1b4206ec346dbd0e0055b033f6d35b3251b13f87892076aabc86037d7",
+            "f1cdc73d6cc69fbc79bf4f5d8e81b7ef2e9c5653efd0f9733710c7daa192cd83",
+            "c44a5cad604888d22cd6afe5d64827eca554e78fc79552434a8a1b30692386ee"
+          ],
+          "context": "Ausrüstung und Einschiffung als Kontext zur alliierten Invasion."
+        },
+        "used_segments": [
+          [
+            63,
+            8
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            261,
+            2.833333333333334
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "021a5abe59e82fd4d7f05e1b1ea1a73f97f794128bb67791e1dd66e86882d2dc",
+        "export_frame_sha256": [
+          "8528fdaf2c32c779b562b97fe40dbff34716e7d17d39ef6008e3a4b652a4a50c",
+          "90281e49187795ac06bbeec5d80140565483e028ab7048c160dd4545a4b2a545",
+          "65f5602601d4c4deb3d3cee1ce33676606e6161592de5e4972e07168ee8a6cc1"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "text_overlay": "spoken_subtitles",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+        "creator": "War.gov · DVIDS",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+        "independent_audit": {
+          "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+          "scene_id": "vertrauen",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            177.4,
+            180.0,
+            182.6
+          ],
+          "frame_sha256": [
+            "e4eb28e4d894aa2b05a7e06598ad1acb073889ed18e3ac82419f37d8286bcb49",
+            "331c1aae1e2fec8bb616d497ad8ab3cfbcc35a5e7f75d87b7f06e8c2c5bc8b6f",
+            "baaf748bf4ae857f817dc5c7dc4722a99e1e44feb19bbd86bba4f423bf83125b"
+          ],
+          "context": "Schiffsaufnahmen vom D-Day illustrieren das Motiv Konvoi. Sie zeigen nicht den hier erwähnten früheren Konvoi."
+        },
+        "used_segments": [
+          [
+            177,
+            6
+          ],
+          [
+            185,
+            5
+          ],
+          [
+            240,
+            2.375
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "761d50e21e5c65e54088e2ce7d9cbb5316d67573b5d658c143203e1829e8ec35",
+        "export_frame_sha256": [
+          "914004c36bc733c62286337ea249bca26256ea75bfbae74129228f3e2e411cc4",
+          "a0a681055e203b4edd9e4ddd30eff580694dc11810e51e481fe9043eb8481767",
+          "bfca04d1b8449bbcfeea258d31d1f1494626a5410772785f80debf2a280011b8"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "text_overlay": "spoken_subtitles",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+        "creator": "War.gov · DVIDS",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+        "independent_audit": {
+          "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+          "scene_id": "landung",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            286.4,
+            290.5,
+            294.6
+          ],
+          "frame_sha256": [
+            "b9b2f578cc6a3d1bf919d9f08c9a04e5e5ad5e36bc137fb1bd32500cb61a61e1",
+            "0afc421464e917fd0ee8ff978fc434b92f7230ccc4a6099fd8dcc73227d4510f",
+            "ca48d2391bafa83139ff69b299c95320babfd2cf2f6e372254ccb0b5a9c57e2b"
+          ],
+          "context": "Landungsboote und Küste aus der D-Day-Archivmontage."
+        },
+        "used_segments": [
+          [
+            286,
+            9
+          ],
+          [
+            310,
+            2.291666666666666
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "13a02b13e59f93c921355ba351b7803d7697a9667586df6533039a70ac71b77a",
+        "export_frame_sha256": [
+          "75f53a7480c4b8cbd74626a72b4df3ef41312df89e929ef6a255614ee9004745",
+          "f456a0ceed7959f6115bc9c383d08c7ebf92fdea869d2c93d2d6066bc77fdece",
+          "a908adc9ddc04c4708d32d7c4875ed4860d5af9094cdd98bbc98665a07e479c4"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "text_overlay": "spoken_subtitles",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+        "creator": "War.gov · DVIDS",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+        "independent_audit": {
+          "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+          "scene_id": "nachricht",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            474.4,
+            478.0,
+            481.6
+          ],
+          "frame_sha256": [
+            "acb0bab61356bb17704c0ee112777385f5d48d6feccb679b05bf452b977d9c8e",
+            "9ce9168fe73697e2e10f0cc0973f27b0570213fd1478eb5a7ec2e8316206d235",
+            "b050d304c047097627857b34eeea7a8ca86c873e500b2db37e687f78a3365568"
+          ],
+          "context": "Historische Aufnahmen der Normandie als Bezug zur Behauptung in der Nachricht. Kein Bildmaterial aus Calais."
+        },
+        "used_segments": [
+          [
+            474,
+            8
+          ],
+          [
+            446,
+            5.041666666666666
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "c379dad0afac2e78236de9411d04c9b91a04043a0183e8bc0f5a47d94dd77602",
+        "export_frame_sha256": [
+          "be2edd70b78da2224f51ff70f41ed477ec71be8e10c5cfaa7b7a470e31db30e6",
+          "4d0fbd7803645078b921ce1c425561ef6457f0cb0ee0e4032b534a97cab0fd02",
+          "a507d5844cf410861988e46af0f01a3c02bd180c4447f28409df79dbe031e2a6"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "text_overlay": "spoken_subtitles",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+        "creator": "War.gov · DVIDS",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+        "independent_audit": {
+          "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+          "scene_id": "herkunft",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            371.4,
+            376.5,
+            381.6
+          ],
+          "frame_sha256": [
+            "275d1c9e0175264aba0f92c6e7def8082903557bf1aab92b1ae322d9f0877bca",
+            "a1e60a6484cba722fdd05da93430815829b075526a54ba56dac9f852f1ba8f7a",
+            "f0e5ad0af2ba11520761b9e369777959eacb52fe74310523b26983cd3e5f1ee4"
+          ],
+          "context": "Luftlandung als Kontext der Normandie-Invasion im Rückblick."
+        },
+        "used_segments": [
+          [
+            371,
+            11
+          ],
+          [
+            389,
+            5.458333333333332
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "3798f088a183593106fe552fcb318df0ccfec97f9c187c9eb7e1aa0164ec1d08",
+        "export_frame_sha256": [
+          "b9cccf7ebf65a6eb7b844f0c43e617c3605c0e28aafe0a5cfd8a9fc33439a360",
+          "ccea12af0bc812b062f66b17812385d21d44ebdb87db539696e2734a5531bd4f",
+          "33754496e8ba440d52468aa6d4287e9f101fd3dc662c520bd22909571c2fd0bb"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "text_overlay": "spoken_subtitles",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      },
+      {
+        "source": "public_domain_archive",
+        "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+        "creator": "War.gov · DVIDS",
+        "license": "Public Domain",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+        "independent_audit": {
+          "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+          "scene_id": "ausblick",
+          "origin": "independent_visual_review",
+          "historical_context_checked": true,
+          "frame_timestamps": [
+            414.4,
+            417.0,
+            419.6
+          ],
+          "frame_sha256": [
+            "6684160a8650a80688d78e30626e36da5407934a03fbdba2626d6d1947e2ddb8",
+            "44f5937ad1dc7ca3a0c22dc653af5e55581be41b31a0afd308968378df71b77a",
+            "25f081b3dc7f90e303900c41c4f74c6ad5c508a28ec4f4b5233bae1d8b36b3b9"
+          ],
+          "context": "Einschiffungsrampe und Küstenansicht schließen den historischen Kontext ab."
+        },
+        "used_segments": [
+          [
+            414,
+            6
+          ],
+          [
+            432,
+            5.708333333333334
+          ]
+        ],
+        "passed": true,
+        "final_export_checked": true,
+        "scene_export_sha256": "02f0c60ac20ccbb58b6eda8332085645fa936d626ba2ca665b4d3a3d6afbc369",
+        "export_frame_sha256": [
+          "da81a60eafc1c911fb6f26729c8bf52baa63066786d32a13b78d3d9cf4730486",
+          "9264a1f37077d94dcef05f0c3f51130b249b5efd7575dac6e1a6e0ebc925deb3",
+          "44e858b69c5d1063d498886cc96ca0b28d6fa5234892ec95b9d486cb77cffe46"
+        ],
+        "illustration": true,
+        "visual_mode": "archival_montage",
+        "text_overlay": "spoken_subtitles",
+        "original_audio_used": false,
+        "historical_event_reconstruction_claimed": false
+      }
+    ]
+  },
+  "audio_reports": {
+    "youtube_shorts": {
+      "passed": true,
+      "postmux_checked": true
+    },
+    "tiktok": {
+      "passed": true,
+      "postmux_checked": true
+    }
+  }
+}

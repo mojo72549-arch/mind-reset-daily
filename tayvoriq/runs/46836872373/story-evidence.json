@@ -1,0 +1,3773 @@
+{
+  "audio_assembly": {
+    "method": "single_pcm_stream_before_one_aac_encode",
+    "sample_rate": 24000,
+    "sha256": "47d3549204d16f17ebbe981846dcd3e18a974bffdec54c65c13435ad2d45b2e0",
+    "scenes": [
+      {
+        "scene_id": "auftakt",
+        "source_audio_sha256": "499e3a4a6952d51daadd8aad246f0b3cc9593f9cd7a886d3eaaf627c5e08c9bb",
+        "source_frames": 360576,
+        "head_frames": 4800,
+        "tail_frames": 2624,
+        "total_frames": 368000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "pujol",
+        "source_audio_sha256": "07a59faf799ed7699541c509d4c5e867fb3c3559255f0d10b0f0f156d052383f",
+        "source_frames": 368640,
+        "head_frames": 4800,
+        "tail_frames": 2560,
+        "total_frames": 376000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "netz",
+        "source_audio_sha256": "96b90af65803ace10328cb97571167fe44c38185096f2139fdbf2291a634ea0d",
+        "source_frames": 348480,
+        "head_frames": 4800,
+        "tail_frames": 2720,
+        "total_frames": 356000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "vertrauen",
+        "source_audio_sha256": "2377ebbb2e9b54e7f5765d7816089829b763cf0ecb84cc83eafe12c3e77c4241",
+        "source_frames": 313920,
+        "head_frames": 4800,
+        "tail_frames": 2280,
+        "total_frames": 321000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "landung",
+        "source_audio_sha256": "f67e868bba3ca7b4abfa1ee16f02e935d1eaa49ad73c272e555b556583d785d3",
+        "source_frames": 263808,
+        "head_frames": 4800,
+        "tail_frames": 2392,
+        "total_frames": 271000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "nachricht",
+        "source_audio_sha256": "2b51d80260921947a9118048c7a29307fc03dd9d770ffd595250d5f145d4af43",
+        "source_frames": 305856,
+        "head_frames": 4800,
+        "tail_frames": 2344,
+        "total_frames": 313000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "herkunft",
+        "source_audio_sha256": "37426e367d104059441fa6f6f7fb9b780c87ebdbd0d8b7cdd078b23ff1457025",
+        "source_frames": 388224,
+        "head_frames": 4800,
+        "tail_frames": 1976,
+        "total_frames": 395000,
+        "all_source_samples_preserved": true
+      },
+      {
+        "scene_id": "ausblick",
+        "source_audio_sha256": "367e6b4bf06b7e248b12674471d6eb749c491ab8c36b2a2cbf1453df8ff04653",
+        "source_frames": 274176,
+        "head_frames": 4800,
+        "tail_frames": 2024,
+        "total_frames": 281000,
+        "all_source_samples_preserved": true
+      }
+    ]
+  },
+  "plan_sha256": "a2dfa505e87a51a0384a725859a05d2073c23a2af70a6435d234ad11716883cb",
+  "source_context_sha256": "6661e508bb65e4d3aea95a62fc2a2b973c2813f4f04aa98e2622d92d1c91d53b",
+  "masters": {
+    "youtube_shorts": {
+      "sha256": "e75a7562dbde6fcd3d275347d4c030a74a5b2c8b962db4e02dd1e1df4aaee768",
+      "postmux_checked": true,
+      "audio_sha256": "21fed2fb65894a1e06d66646b1f223d9b924b253398c3aa67ef43631084d3eeb",
+      "scenes": [
+        {
+          "scene_id": "auftakt",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "auftakt",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                270.4,
+                272.5,
+                274.6
+              ],
+              "frame_sha256": [
+                "acca49f4bd5ba897236dc55d2f794511f27c2f17604ebc117772d44d12bda542",
+                "c0a4057658d5f57148eef02056c42cebae8b1a7c2ed62f287329be4ba7c01a5f",
+                "da27a356c33c47ff4344069feebaa6e67f3c587b6ae8f29590dd04588303a7c5"
+              ],
+              "context": "Schiffe und Vorbereitungen der Alliierten als historischer Kontext für den Auftakt."
+            },
+            "used_segments": [
+              [
+                270,
+                5
+              ],
+              [
+                126,
+                7
+              ],
+              [
+                17,
+                3.333333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "9cb39f2487db78c42e245dda99a4603dd5ab37ddedd32b5402403cd2903a4616",
+            "export_frame_sha256": [
+              "8177e88da5fd59ef15c377875b0831cdff882fc63559c207fb88d230ba70a3c1",
+              "757d4a2c34ffb29ca9d4b224f081807e34c846f53662383e67ab4370afafff3f",
+              "d144d3ff7e813efef0d5a58d8b594ec6d1caf224dd17c311138b1d0b90956220"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Vor der Landung in der Normandie verlassen sich deutsche Nachrichtendienstler auf Berichte aus Großbritannien.  Sie glauben, die Meldungen kämen von 27 Spionen. Jeden dieser Spione haben zwei Männer erfunden.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "d5fcd3354dd854e6ddd77e21aa6cec649f9e3c0dbdd2556e195f13d8f241a7e1",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "0f9c9795eff29476dad949e8162857021dbf93711c4f51a9934bc1e3498ed68d",
+            "recognition": {
+              "text": " Vor der Landung in der Normandie verlassen sich deutsche Nachrichtendienstler auf Berichte aus Großbritannien.  Sie glauben, die Meldungen kämen von 27 Spionen. Jeden dieser Spione haben zwei Männer erfunden.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 6.4,
+                  "text": " Vor der Landung in der Normandie verlassen sich deutsche Nachrichtendienstler auf Berichte aus Großbritannien.",
+                  "words": [
+                    {
+                      "word": " Vor",
+                      "start": 0.0,
+                      "end": 0.64
+                    },
+                    {
+                      "word": " der",
+                      "start": 0.64,
+                      "end": 0.88
+                    },
+                    {
+                      "word": " Landung",
+                      "start": 0.88,
+                      "end": 1.3
+                    },
+                    {
+                      "word": " in",
+                      "start": 1.3,
+                      "end": 1.48
+                    },
+                    {
+                      "word": " der",
+                      "start": 1.48,
+                      "end": 1.64
+                    },
+                    {
+                      "word": " Normandie",
+                      "start": 1.64,
+                      "end": 2.1
+                    },
+                    {
+                      "word": " verlassen",
+                      "start": 2.1,
+                      "end": 2.48
+                    },
+                    {
+                      "word": " sich",
+                      "start": 2.48,
+                      "end": 2.76
+                    },
+                    {
+                      "word": " deutsche",
+                      "start": 2.76,
+                      "end": 3.14
+                    },
+                    {
+                      "word": " Nachrichtendienstler",
+                      "start": 3.14,
+                      "end": 4.24
+                    },
+                    {
+                      "word": " auf",
+                      "start": 4.24,
+                      "end": 4.48
+                    },
+                    {
+                      "word": " Berichte",
+                      "start": 4.48,
+                      "end": 4.86
+                    },
+                    {
+                      "word": " aus",
+                      "start": 4.86,
+                      "end": 5.14
+                    },
+                    {
+                      "word": " Großbritannien.",
+                      "start": 5.14,
+                      "end": 6.4
+                    }
+                  ]
+                },
+                {
+                  "start": 7.1,
+                  "end": 14.22,
+                  "text": " Sie glauben, die Meldungen kämen von 27 Spionen. Jeden dieser Spione haben zwei Männer erfunden.",
+                  "words": [
+                    {
+                      "word": " Sie",
+                      "start": 7.1,
+                      "end": 7.3
+                    },
+                    {
+                      "word": " glauben,",
+                      "start": 7.3,
+                      "end": 7.66
+                    },
+                    {
+                      "word": " die",
+                      "start": 8.04,
+                      "end": 8.14
+                    },
+                    {
+                      "word": " Meldungen",
+                      "start": 8.14,
+                      "end": 8.64
+                    },
+                    {
+                      "word": " kämen",
+                      "start": 8.64,
+                      "end": 8.98
+                    },
+                    {
+                      "word": " von",
+                      "start": 8.98,
+                      "end": 9.24
+                    },
+                    {
+                      "word": " 27",
+                      "start": 9.24,
+                      "end": 10.02
+                    },
+                    {
+                      "word": " Spionen.",
+                      "start": 10.02,
+                      "end": 10.58
+                    },
+                    {
+                      "word": " Jeden",
+                      "start": 11.74,
+                      "end": 12.06
+                    },
+                    {
+                      "word": " dieser",
+                      "start": 12.06,
+                      "end": 12.38
+                    },
+                    {
+                      "word": " Spione",
+                      "start": 12.38,
+                      "end": 12.82
+                    },
+                    {
+                      "word": " haben",
+                      "start": 12.82,
+                      "end": 13.16
+                    },
+                    {
+                      "word": " zwei",
+                      "start": 13.16,
+                      "end": 13.5
+                    },
+                    {
+                      "word": " Männer",
+                      "start": 13.5,
+                      "end": 13.74
+                    },
+                    {
+                      "word": " erfunden.",
+                      "start": 13.74,
+                      "end": 14.22
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "7324f061aabf69be81f69311ef84ec84bb22de4c21ddff12b72f9be4ce620ba0",
+          "start": 0,
+          "duration": 15.333333
+        },
+        {
+          "scene_id": "pujol",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "pujol",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                145.4,
+                148.5,
+                151.6
+              ],
+              "frame_sha256": [
+                "1a0efcdadca683b7e5af6eaeb6363751460ac9120f80857f3a3b372f88aef909",
+                "335e1adc3fa1d2c8eab1842ec9efc84939c0e53c932754afcbb13a8406502db4",
+                "9d19ce9161f9a0e37fd8641502e954bbffeecaf84d6b71b499702ccad8ddee3d"
+              ],
+              "context": "Schiffe und Küstenbilder zeigen den Kriegsschauplatz. Die Szene verwendet keine Porträtaufnahme."
+            },
+            "used_segments": [
+              [
+                145,
+                7
+              ],
+              [
+                233,
+                7
+              ],
+              [
+                81,
+                1.666666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "f75e62aa12ecbea0493e690aba6f9e838a9ee0bf3d348fcdf1f11bd26ab305a4",
+            "export_frame_sha256": [
+              "7602605ba4a42a92f5bda9de80e4de04c9d734f171b6b38ff6bd7f7a1089f872",
+              "e5a0c1537148ef4a13127a1b28b374e318adeb3fb769057b58089df0307ac104",
+              "2fb99d26b858cb0fa4dfa6c2923f3c2fb04f63e9efd6c00de67148dbbc862ba5"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9883720930232558,
+            "transcript": " Der Spanier Juan Puyol Garcia arbeitet in London für den britischen Geheimdienst.  Die Deutschen halten ihn für ihren Agenten.  Sein Deckname besteht aus fünf Buchstaben.  G.A.R.B.O.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "7b8beb6682c2a5b1a7469fd3cc0f63952ef1c0e89f07c8205402d3c4b930c10c",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--dropbox-dash--faster-whisper-large-v3-turbo/snapshots/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+            "recognition_report_sha256": "31ebf08d2beaaeeafa8d91230f229a7ec06e2a2cc69b54d2d211610b30e5465a",
+            "recognition": {
+              "text": " Der Spanier Juan Puyol Garcia arbeitet in London für den britischen Geheimdienst.  Die Deutschen halten ihn für ihren Agenten.  Sein Deckname besteht aus fünf Buchstaben.  G.A.R.B.O.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 5.04,
+                  "text": " Der Spanier Juan Puyol Garcia arbeitet in London für den britischen Geheimdienst.",
+                  "words": [
+                    {
+                      "word": " Der",
+                      "start": 0.0,
+                      "end": 0.56
+                    },
+                    {
+                      "word": " Spanier",
+                      "start": 0.56,
+                      "end": 1.14
+                    },
+                    {
+                      "word": " Juan",
+                      "start": 1.14,
+                      "end": 1.38
+                    },
+                    {
+                      "word": " Puyol",
+                      "start": 1.38,
+                      "end": 1.8
+                    },
+                    {
+                      "word": " Garcia",
+                      "start": 1.8,
+                      "end": 2.16
+                    },
+                    {
+                      "word": " arbeitet",
+                      "start": 2.16,
+                      "end": 2.72
+                    },
+                    {
+                      "word": " in",
+                      "start": 2.72,
+                      "end": 2.98
+                    },
+                    {
+                      "word": " London",
+                      "start": 2.98,
+                      "end": 3.32
+                    },
+                    {
+                      "word": " für",
+                      "start": 3.32,
+                      "end": 3.62
+                    },
+                    {
+                      "word": " den",
+                      "start": 3.62,
+                      "end": 3.82
+                    },
+                    {
+                      "word": " britischen",
+                      "start": 3.82,
+                      "end": 4.32
+                    },
+                    {
+                      "word": " Geheimdienst.",
+                      "start": 4.32,
+                      "end": 5.04
+                    }
+                  ]
+                },
+                {
+                  "start": 6.12,
+                  "end": 8.26,
+                  "text": " Die Deutschen halten ihn für ihren Agenten.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 5.84,
+                      "end": 6.24
+                    },
+                    {
+                      "word": " Deutschen",
+                      "start": 6.24,
+                      "end": 6.56
+                    },
+                    {
+                      "word": " halten",
+                      "start": 6.56,
+                      "end": 6.96
+                    },
+                    {
+                      "word": " ihn",
+                      "start": 6.96,
+                      "end": 7.2
+                    },
+                    {
+                      "word": " für",
+                      "start": 7.2,
+                      "end": 7.42
+                    },
+                    {
+                      "word": " ihren",
+                      "start": 7.42,
+                      "end": 7.7
+                    },
+                    {
+                      "word": " Agenten.",
+                      "start": 7.7,
+                      "end": 8.26
+                    }
+                  ]
+                },
+                {
+                  "start": 9.38,
+                  "end": 11.64,
+                  "text": " Sein Deckname besteht aus fünf Buchstaben.",
+                  "words": [
+                    {
+                      "word": " Sein",
+                      "start": 9.26,
+                      "end": 9.66
+                    },
+                    {
+                      "word": " Deckname",
+                      "start": 9.66,
+                      "end": 10.06
+                    },
+                    {
+                      "word": " besteht",
+                      "start": 10.06,
+                      "end": 10.4
+                    },
+                    {
+                      "word": " aus",
+                      "start": 10.4,
+                      "end": 10.7
+                    },
+                    {
+                      "word": " fünf",
+                      "start": 10.7,
+                      "end": 10.94
+                    },
+                    {
+                      "word": " Buchstaben.",
+                      "start": 10.94,
+                      "end": 11.64
+                    }
+                  ]
+                },
+                {
+                  "start": 12.3,
+                  "end": 14.6,
+                  "text": " G.A.R.B.O.",
+                  "words": [
+                    {
+                      "word": " G",
+                      "start": 12.3,
+                      "end": 12.92
+                    },
+                    {
+                      "word": ".A",
+                      "start": 12.92,
+                      "end": 13.3
+                    },
+                    {
+                      "word": ".R",
+                      "start": 13.3,
+                      "end": 13.66
+                    },
+                    {
+                      "word": ".B",
+                      "start": 13.66,
+                      "end": 14.12
+                    },
+                    {
+                      "word": ".O.",
+                      "start": 14.12,
+                      "end": 14.6
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "482a223e0cc045c0a7cc9572d898975b153bb19b76f9f60a7f6de03116404e3f",
+          "start": 15.333333,
+          "duration": 15.666667
+        },
+        {
+          "scene_id": "netz",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "netz",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                63.4,
+                67.0,
+                70.6
+              ],
+              "frame_sha256": [
+                "50895ec1b4206ec346dbd0e0055b033f6d35b3251b13f87892076aabc86037d7",
+                "f1cdc73d6cc69fbc79bf4f5d8e81b7ef2e9c5653efd0f9733710c7daa192cd83",
+                "c44a5cad604888d22cd6afe5d64827eca554e78fc79552434a8a1b30692386ee"
+              ],
+              "context": "Ausrüstung und Einschiffung als Kontext zur alliierten Invasion."
+            },
+            "used_segments": [
+              [
+                63,
+                8
+              ],
+              [
+                15,
+                4
+              ],
+              [
+                261,
+                2.833333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "021a5abe59e82fd4d7f05e1b1ea1a73f97f794128bb67791e1dd66e86882d2dc",
+            "export_frame_sha256": [
+              "8528fdaf2c32c779b562b97fe40dbff34716e7d17d39ef6008e3a4b652a4a50c",
+              "90281e49187795ac06bbeec5d80140565483e028ab7048c160dd4545a4b2a545",
+              "65f5602601d4c4deb3d3cee1ce33676606e6161592de5e4972e07168ee8a6cc1"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9925187032418953,
+            "transcript": " Sein britischer Führungsoffizier heißt Thomas Harris.  Gemeinsam geben sie den erfundenen Agenten Berufe, Wohnorte und Lebensgeschichten.  Die deutschen Empfänger halten diese Figuren für echte Informanten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "da4b5c04da6ab3cb969ff079dcf2605f69035b60fb5eda04727577b3cf7fcdfb",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "51747dace41441d1c41c9c8cd001e3c8797aeea304814c7301b899a4814a88fc",
+            "recognition": {
+              "text": " Sein britischer Führungsoffizier heißt Thomas Harris.  Gemeinsam geben sie den erfundenen Agenten Berufe, Wohnorte und Lebensgeschichten.  Die deutschen Empfänger halten diese Figuren für echte Informanten.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.38,
+                  "text": " Sein britischer Führungsoffizier heißt Thomas Harris.",
+                  "words": [
+                    {
+                      "word": " Sein",
+                      "start": 0.0,
+                      "end": 0.78
+                    },
+                    {
+                      "word": " britischer",
+                      "start": 0.78,
+                      "end": 1.26
+                    },
+                    {
+                      "word": " Führungsoffizier",
+                      "start": 1.26,
+                      "end": 2.22
+                    },
+                    {
+                      "word": " heißt",
+                      "start": 2.22,
+                      "end": 2.5
+                    },
+                    {
+                      "word": " Thomas",
+                      "start": 2.5,
+                      "end": 2.92
+                    },
+                    {
+                      "word": " Harris.",
+                      "start": 2.92,
+                      "end": 3.38
+                    }
+                  ]
+                },
+                {
+                  "start": 4.52,
+                  "end": 9.22,
+                  "text": " Gemeinsam geben sie den erfundenen Agenten Berufe, Wohnorte und Lebensgeschichten.",
+                  "words": [
+                    {
+                      "word": " Gemeinsam",
+                      "start": 4.52,
+                      "end": 5.0
+                    },
+                    {
+                      "word": " geben",
+                      "start": 5.0,
+                      "end": 5.24
+                    },
+                    {
+                      "word": " sie",
+                      "start": 5.24,
+                      "end": 5.48
+                    },
+                    {
+                      "word": " den",
+                      "start": 5.48,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " erfundenen",
+                      "start": 5.72,
+                      "end": 6.34
+                    },
+                    {
+                      "word": " Agenten",
+                      "start": 6.34,
+                      "end": 6.84
+                    },
+                    {
+                      "word": " Berufe,",
+                      "start": 6.84,
+                      "end": 7.34
+                    },
+                    {
+                      "word": " Wohnorte",
+                      "start": 7.52,
+                      "end": 7.96
+                    },
+                    {
+                      "word": " und",
+                      "start": 7.96,
+                      "end": 8.32
+                    },
+                    {
+                      "word": " Lebensgeschichten.",
+                      "start": 8.32,
+                      "end": 9.22
+                    }
+                  ]
+                },
+                {
+                  "start": 10.28,
+                  "end": 13.74,
+                  "text": " Die deutschen Empfänger halten diese Figuren für echte Informanten.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 10.28,
+                      "end": 10.54
+                    },
+                    {
+                      "word": " deutschen",
+                      "start": 10.54,
+                      "end": 10.86
+                    },
+                    {
+                      "word": " Empfänger",
+                      "start": 10.86,
+                      "end": 11.34
+                    },
+                    {
+                      "word": " halten",
+                      "start": 11.34,
+                      "end": 11.7
+                    },
+                    {
+                      "word": " diese",
+                      "start": 11.7,
+                      "end": 12.04
+                    },
+                    {
+                      "word": " Figuren",
+                      "start": 12.04,
+                      "end": 12.52
+                    },
+                    {
+                      "word": " für",
+                      "start": 12.52,
+                      "end": 12.78
+                    },
+                    {
+                      "word": " echte",
+                      "start": 12.78,
+                      "end": 13.14
+                    },
+                    {
+                      "word": " Informanten.",
+                      "start": 13.14,
+                      "end": 13.74
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "751e50716fcbf3aeaf6f39425d6f2eb90ff8eb7c92026dc21aebe2d880faf3a1",
+          "start": 31.0,
+          "duration": 14.833333
+        },
+        {
+          "scene_id": "vertrauen",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "vertrauen",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                177.4,
+                180.0,
+                182.6
+              ],
+              "frame_sha256": [
+                "e4eb28e4d894aa2b05a7e06598ad1acb073889ed18e3ac82419f37d8286bcb49",
+                "331c1aae1e2fec8bb616d497ad8ab3cfbcc35a5e7f75d87b7f06e8c2c5bc8b6f",
+                "baaf748bf4ae857f817dc5c7dc4722a99e1e44feb19bbd86bba4f423bf83125b"
+              ],
+              "context": "Schiffsaufnahmen vom D-Day illustrieren das Motiv Konvoi. Sie zeigen nicht den hier erwähnten früheren Konvoi."
+            },
+            "used_segments": [
+              [
+                177,
+                6
+              ],
+              [
+                185,
+                5
+              ],
+              [
+                240,
+                2.375
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "761d50e21e5c65e54088e2ce7d9cbb5316d67573b5d658c143203e1829e8ec35",
+            "export_frame_sha256": [
+              "914004c36bc733c62286337ea249bca26256ea75bfbae74129228f3e2e411cc4",
+              "a0a681055e203b4edd9e4ddd30eff580694dc11810e51e481fe9043eb8481767",
+              "bfca04d1b8449bbcfeea258d31d1f1494626a5410772785f80debf2a280011b8"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Einmal melden Sie einen tatsächlich ausgelaufenen Konvoi.  Der Brief trifft so spät ein, dass die Deutschen nichts mehr unternehmen können.  Die richtige Meldung stärkt trotzdem seinen Ruf.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "d0c26aa63cd63ebfde0d405a3de482b82819aa7b57c0e8a1d2bae09bc0ff3bcd",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--dropbox-dash--faster-whisper-large-v3-turbo/snapshots/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+            "recognition_report_sha256": "cfab510d8011b7290a0d68c0885917b9731f91b892037cb50f22129c29cfb100",
+            "recognition": {
+              "text": " Einmal melden Sie einen tatsächlich ausgelaufenen Konvoi.  Der Brief trifft so spät ein, dass die Deutschen nichts mehr unternehmen können.  Die richtige Meldung stärkt trotzdem seinen Ruf.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.6,
+                  "text": " Einmal melden Sie einen tatsächlich ausgelaufenen Konvoi.",
+                  "words": [
+                    {
+                      "word": " Einmal",
+                      "start": 0.0,
+                      "end": 0.8
+                    },
+                    {
+                      "word": " melden",
+                      "start": 0.8,
+                      "end": 1.16
+                    },
+                    {
+                      "word": " Sie",
+                      "start": 1.16,
+                      "end": 1.36
+                    },
+                    {
+                      "word": " einen",
+                      "start": 1.36,
+                      "end": 1.62
+                    },
+                    {
+                      "word": " tatsächlich",
+                      "start": 1.62,
+                      "end": 2.16
+                    },
+                    {
+                      "word": " ausgelaufenen",
+                      "start": 2.16,
+                      "end": 3.12
+                    },
+                    {
+                      "word": " Konvoi.",
+                      "start": 3.12,
+                      "end": 3.6
+                    }
+                  ]
+                },
+                {
+                  "start": 4.6000000000000005,
+                  "end": 8.44,
+                  "text": " Der Brief trifft so spät ein, dass die Deutschen nichts mehr unternehmen können.",
+                  "words": [
+                    {
+                      "word": " Der",
+                      "start": 4.36,
+                      "end": 4.72
+                    },
+                    {
+                      "word": " Brief",
+                      "start": 4.72,
+                      "end": 5.0
+                    },
+                    {
+                      "word": " trifft",
+                      "start": 5.0,
+                      "end": 5.34
+                    },
+                    {
+                      "word": " so",
+                      "start": 5.34,
+                      "end": 5.5
+                    },
+                    {
+                      "word": " spät",
+                      "start": 5.5,
+                      "end": 5.82
+                    },
+                    {
+                      "word": " ein,",
+                      "start": 5.82,
+                      "end": 6.08
+                    },
+                    {
+                      "word": " dass",
+                      "start": 6.28,
+                      "end": 6.52
+                    },
+                    {
+                      "word": " die",
+                      "start": 6.52,
+                      "end": 6.68
+                    },
+                    {
+                      "word": " Deutschen",
+                      "start": 6.68,
+                      "end": 7.02
+                    },
+                    {
+                      "word": " nichts",
+                      "start": 7.02,
+                      "end": 7.34
+                    },
+                    {
+                      "word": " mehr",
+                      "start": 7.34,
+                      "end": 7.58
+                    },
+                    {
+                      "word": " unternehmen",
+                      "start": 7.58,
+                      "end": 8.08
+                    },
+                    {
+                      "word": " können.",
+                      "start": 8.08,
+                      "end": 8.44
+                    }
+                  ]
+                },
+                {
+                  "start": 9.620000000000001,
+                  "end": 12.3,
+                  "text": " Die richtige Meldung stärkt trotzdem seinen Ruf.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 9.38,
+                      "end": 9.74
+                    },
+                    {
+                      "word": " richtige",
+                      "start": 9.74,
+                      "end": 10.12
+                    },
+                    {
+                      "word": " Meldung",
+                      "start": 10.12,
+                      "end": 10.68
+                    },
+                    {
+                      "word": " stärkt",
+                      "start": 10.68,
+                      "end": 11.1
+                    },
+                    {
+                      "word": " trotzdem",
+                      "start": 11.1,
+                      "end": 11.56
+                    },
+                    {
+                      "word": " seinen",
+                      "start": 11.56,
+                      "end": 11.94
+                    },
+                    {
+                      "word": " Ruf.",
+                      "start": 11.94,
+                      "end": 12.3
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "6eedbdc3bcf7a9d92d1b7942bd8ae6b45c86fde478e43759a582d8ba7863c1c1",
+          "start": 45.833332999999996,
+          "duration": 13.375
+        },
+        {
+          "scene_id": "landung",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "landung",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                286.4,
+                290.5,
+                294.6
+              ],
+              "frame_sha256": [
+                "b9b2f578cc6a3d1bf919d9f08c9a04e5e5ad5e36bc137fb1bd32500cb61a61e1",
+                "0afc421464e917fd0ee8ff978fc434b92f7230ccc4a6099fd8dcc73227d4510f",
+                "ca48d2391bafa83139ff69b299c95320babfd2cf2f6e372254ccb0b5a9c57e2b"
+              ],
+              "context": "Landungsboote und Küste aus der D-Day-Archivmontage."
+            },
+            "used_segments": [
+              [
+                286,
+                9
+              ],
+              [
+                310,
+                2.291666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "13a02b13e59f93c921355ba351b7803d7697a9667586df6533039a70ac71b77a",
+            "export_frame_sha256": [
+              "75f53a7480c4b8cbd74626a72b4df3ef41312df89e929ef6a255614ee9004745",
+              "f456a0ceed7959f6115bc9c383d08c7ebf92fdea869d2c93d2d6066bc77fdece",
+              "a908adc9ddc04c4708d32d7c4875ed4860d5af9094cdd98bbc98665a07e479c4"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Als die Alliierten am 6. Juni 1944 in der Normandie landen, steht für die deutsche Führung eine Frage im Raum, war das schon der Hauptangriff?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "4a185cd2025758e273760568a2d5bea84a0e091bf586c00dd224adc23603fc9f",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "e56ef0d9890c0c0d9bfe3775d7f23b9ce1e482dc809885ff35dfee7c053cb32c",
+            "recognition": {
+              "text": " Als die Alliierten am 6. Juni 1944 in der Normandie landen, steht für die deutsche Führung eine Frage im Raum, war das schon der Hauptangriff?",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 10.28,
+                  "text": " Als die Alliierten am 6. Juni 1944 in der Normandie landen, steht für die deutsche Führung eine Frage im Raum, war das schon der Hauptangriff?",
+                  "words": [
+                    {
+                      "word": " Als",
+                      "start": 0.0,
+                      "end": 0.7
+                    },
+                    {
+                      "word": " die",
+                      "start": 0.7,
+                      "end": 0.94
+                    },
+                    {
+                      "word": " Alliierten",
+                      "start": 0.94,
+                      "end": 1.38
+                    },
+                    {
+                      "word": " am",
+                      "start": 1.38,
+                      "end": 1.62
+                    },
+                    {
+                      "word": " 6.",
+                      "start": 1.62,
+                      "end": 1.94
+                    },
+                    {
+                      "word": " Juni",
+                      "start": 2.34,
+                      "end": 2.9
+                    },
+                    {
+                      "word": " 1944",
+                      "start": 2.9,
+                      "end": 3.98
+                    },
+                    {
+                      "word": " in",
+                      "start": 3.98,
+                      "end": 4.48
+                    },
+                    {
+                      "word": " der",
+                      "start": 4.48,
+                      "end": 4.64
+                    },
+                    {
+                      "word": " Normandie",
+                      "start": 4.64,
+                      "end": 5.14
+                    },
+                    {
+                      "word": " landen,",
+                      "start": 5.14,
+                      "end": 5.84
+                    },
+                    {
+                      "word": " steht",
+                      "start": 6.04,
+                      "end": 6.18
+                    },
+                    {
+                      "word": " für",
+                      "start": 6.18,
+                      "end": 6.4
+                    },
+                    {
+                      "word": " die",
+                      "start": 6.4,
+                      "end": 6.58
+                    },
+                    {
+                      "word": " deutsche",
+                      "start": 6.58,
+                      "end": 6.88
+                    },
+                    {
+                      "word": " Führung",
+                      "start": 6.88,
+                      "end": 7.36
+                    },
+                    {
+                      "word": " eine",
+                      "start": 7.36,
+                      "end": 7.66
+                    },
+                    {
+                      "word": " Frage",
+                      "start": 7.66,
+                      "end": 7.92
+                    },
+                    {
+                      "word": " im",
+                      "start": 7.92,
+                      "end": 8.2
+                    },
+                    {
+                      "word": " Raum,",
+                      "start": 8.2,
+                      "end": 8.48
+                    },
+                    {
+                      "word": " war",
+                      "start": 8.86,
+                      "end": 8.96
+                    },
+                    {
+                      "word": " das",
+                      "start": 8.96,
+                      "end": 9.16
+                    },
+                    {
+                      "word": " schon",
+                      "start": 9.16,
+                      "end": 9.38
+                    },
+                    {
+                      "word": " der",
+                      "start": 9.38,
+                      "end": 9.6
+                    },
+                    {
+                      "word": " Hauptangriff?",
+                      "start": 9.6,
+                      "end": 10.28
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "93f6dbe6ac943529ef6cb8d3b2e977e527bffa5e30e8d32457cb6f5b711c9261",
+          "start": 59.208332999999996,
+          "duration": 11.291667
+        },
+        {
+          "scene_id": "nachricht",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "nachricht",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                474.4,
+                478.0,
+                481.6
+              ],
+              "frame_sha256": [
+                "acb0bab61356bb17704c0ee112777385f5d48d6feccb679b05bf452b977d9c8e",
+                "9ce9168fe73697e2e10f0cc0973f27b0570213fd1478eb5a7ec2e8316206d235",
+                "b050d304c047097627857b34eeea7a8ca86c873e500b2db37e687f78a3365568"
+              ],
+              "context": "Historische Aufnahmen der Normandie als Bezug zur Behauptung in der Nachricht. Kein Bildmaterial aus Calais."
+            },
+            "used_segments": [
+              [
+                474,
+                8
+              ],
+              [
+                446,
+                5.041666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "c379dad0afac2e78236de9411d04c9b91a04043a0183e8bc0f5a47d94dd77602",
+            "export_frame_sha256": [
+              "be2edd70b78da2224f51ff70f41ed477ec71be8e10c5cfaa7b7a470e31db30e6",
+              "4d0fbd7803645078b921ce1c425561ef6457f0cb0ee0e4032b534a97cab0fd02",
+              "a507d5844cf410861988e46af0f01a3c02bd180c4447f28409df79dbe031e2a6"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Drei Tage später meldet der Doppelagent, die Normandie sei nur eine Ablenkung.  Der eigentliche Angriff komme bei Calais.  Seine Nachricht stützt damit die Täuschung der Alliierten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "273eb938335581ee6a1f03ab6bbaa88dc0d27553b23040efc56a291de41d3a26",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "5b35a5c1203d54d08b7308128733f10dc9056f193750492ef05e08606b0636f6",
+            "recognition": {
+              "text": " Drei Tage später meldet der Doppelagent, die Normandie sei nur eine Ablenkung.  Der eigentliche Angriff komme bei Calais.  Seine Nachricht stützt damit die Täuschung der Alliierten.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 5.1,
+                  "text": " Drei Tage später meldet der Doppelagent, die Normandie sei nur eine Ablenkung.",
+                  "words": [
+                    {
+                      "word": " Drei",
+                      "start": 0.0,
+                      "end": 0.74
+                    },
+                    {
+                      "word": " Tage",
+                      "start": 0.74,
+                      "end": 1.04
+                    },
+                    {
+                      "word": " später",
+                      "start": 1.04,
+                      "end": 1.48
+                    },
+                    {
+                      "word": " meldet",
+                      "start": 1.48,
+                      "end": 1.82
+                    },
+                    {
+                      "word": " der",
+                      "start": 1.82,
+                      "end": 2.06
+                    },
+                    {
+                      "word": " Doppelagent,",
+                      "start": 2.06,
+                      "end": 2.82
+                    },
+                    {
+                      "word": " die",
+                      "start": 3.08,
+                      "end": 3.2
+                    },
+                    {
+                      "word": " Normandie",
+                      "start": 3.2,
+                      "end": 3.76
+                    },
+                    {
+                      "word": " sei",
+                      "start": 3.76,
+                      "end": 3.88
+                    },
+                    {
+                      "word": " nur",
+                      "start": 3.88,
+                      "end": 4.12
+                    },
+                    {
+                      "word": " eine",
+                      "start": 4.12,
+                      "end": 4.44
+                    },
+                    {
+                      "word": " Ablenkung.",
+                      "start": 4.44,
+                      "end": 5.1
+                    }
+                  ]
+                },
+                {
+                  "start": 6.08,
+                  "end": 8.42,
+                  "text": " Der eigentliche Angriff komme bei Calais.",
+                  "words": [
+                    {
+                      "word": " Der",
+                      "start": 6.08,
+                      "end": 6.18
+                    },
+                    {
+                      "word": " eigentliche",
+                      "start": 6.18,
+                      "end": 6.8
+                    },
+                    {
+                      "word": " Angriff",
+                      "start": 6.8,
+                      "end": 7.16
+                    },
+                    {
+                      "word": " komme",
+                      "start": 7.16,
+                      "end": 7.34
+                    },
+                    {
+                      "word": " bei",
+                      "start": 7.34,
+                      "end": 7.66
+                    },
+                    {
+                      "word": " Calais.",
+                      "start": 7.66,
+                      "end": 8.42
+                    }
+                  ]
+                },
+                {
+                  "start": 9.26,
+                  "end": 11.88,
+                  "text": " Seine Nachricht stützt damit die Täuschung der Alliierten.",
+                  "words": [
+                    {
+                      "word": " Seine",
+                      "start": 9.26,
+                      "end": 9.4
+                    },
+                    {
+                      "word": " Nachricht",
+                      "start": 9.4,
+                      "end": 9.98
+                    },
+                    {
+                      "word": " stützt",
+                      "start": 9.98,
+                      "end": 10.28
+                    },
+                    {
+                      "word": " damit",
+                      "start": 10.28,
+                      "end": 10.56
+                    },
+                    {
+                      "word": " die",
+                      "start": 10.56,
+                      "end": 10.78
+                    },
+                    {
+                      "word": " Täuschung",
+                      "start": 10.78,
+                      "end": 11.18
+                    },
+                    {
+                      "word": " der",
+                      "start": 11.18,
+                      "end": 11.38
+                    },
+                    {
+                      "word": " Alliierten.",
+                      "start": 11.38,
+                      "end": 11.88
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "5b524ed8c199e00a9e80ab99d356b5ac0e89a6ea0bdea23ee4963b1608ae06ed",
+          "start": 70.5,
+          "duration": 13.041667
+        },
+        {
+          "scene_id": "herkunft",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "herkunft",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                371.4,
+                376.5,
+                381.6
+              ],
+              "frame_sha256": [
+                "275d1c9e0175264aba0f92c6e7def8082903557bf1aab92b1ae322d9f0877bca",
+                "a1e60a6484cba722fdd05da93430815829b075526a54ba56dac9f852f1ba8f7a",
+                "f0e5ad0af2ba11520761b9e369777959eacb52fe74310523b26983cd3e5f1ee4"
+              ],
+              "context": "Luftlandung als Kontext der Normandie-Invasion im Rückblick."
+            },
+            "used_segments": [
+              [
+                371,
+                11
+              ],
+              [
+                389,
+                5.458333333333332
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "3798f088a183593106fe552fcb318df0ccfec97f9c187c9eb7e1aa0164ec1d08",
+            "export_frame_sha256": [
+              "b9cccf7ebf65a6eb7b844f0c43e617c3605c0e28aafe0a5cfd8a9fc33439a360",
+              "ccea12af0bc812b062f66b17812385d21d44ebdb87db539696e2734a5531bd4f",
+              "33754496e8ba440d52468aa6d4287e9f101fd3dc662c520bd22909571c2fd0bb"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die deutschen Empfänger meinten, Meldungen aus einem ganzen Netz zu bekommen.  Tatsächlich stammten die erfundenen Berichte von Pujol und Harris.  Die Geschichte zeigt, warum mehrere Meldungen allein noch keine unabhängige Bestätigung sind.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "52e48369f7a2367307580d64fc41ae7174b51df506ca10deb7550621e53b5f15",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--dropbox-dash--faster-whisper-large-v3-turbo/snapshots/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+            "recognition_report_sha256": "477b1884bf93df34b33a46add0f0cb77f297961853e10e28ae39dd30622cac75",
+            "recognition": {
+              "text": " Die deutschen Empfänger meinten, Meldungen aus einem ganzen Netz zu bekommen.  Tatsächlich stammten die erfundenen Berichte von Pujol und Harris.  Die Geschichte zeigt, warum mehrere Meldungen allein noch keine unabhängige Bestätigung sind.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.36,
+                  "text": " Die deutschen Empfänger meinten, Meldungen aus einem ganzen Netz zu bekommen.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.5
+                    },
+                    {
+                      "word": " deutschen",
+                      "start": 0.5,
+                      "end": 0.9
+                    },
+                    {
+                      "word": " Empfänger",
+                      "start": 0.9,
+                      "end": 1.34
+                    },
+                    {
+                      "word": " meinten,",
+                      "start": 1.34,
+                      "end": 1.86
+                    },
+                    {
+                      "word": " Meldungen",
+                      "start": 2.14,
+                      "end": 2.56
+                    },
+                    {
+                      "word": " aus",
+                      "start": 2.56,
+                      "end": 2.88
+                    },
+                    {
+                      "word": " einem",
+                      "start": 2.88,
+                      "end": 3.14
+                    },
+                    {
+                      "word": " ganzen",
+                      "start": 3.14,
+                      "end": 3.52
+                    },
+                    {
+                      "word": " Netz",
+                      "start": 3.52,
+                      "end": 3.8
+                    },
+                    {
+                      "word": " zu",
+                      "start": 3.8,
+                      "end": 4.0
+                    },
+                    {
+                      "word": " bekommen.",
+                      "start": 4.0,
+                      "end": 4.36
+                    }
+                  ]
+                },
+                {
+                  "start": 5.32,
+                  "end": 8.94,
+                  "text": " Tatsächlich stammten die erfundenen Berichte von Pujol und Harris.",
+                  "words": [
+                    {
+                      "word": " Tatsächlich",
+                      "start": 5.32,
+                      "end": 6.08
+                    },
+                    {
+                      "word": " stammten",
+                      "start": 6.08,
+                      "end": 6.58
+                    },
+                    {
+                      "word": " die",
+                      "start": 6.58,
+                      "end": 6.72
+                    },
+                    {
+                      "word": " erfundenen",
+                      "start": 6.72,
+                      "end": 7.28
+                    },
+                    {
+                      "word": " Berichte",
+                      "start": 7.28,
+                      "end": 7.66
+                    },
+                    {
+                      "word": " von",
+                      "start": 7.66,
+                      "end": 7.92
+                    },
+                    {
+                      "word": " Pujol",
+                      "start": 7.92,
+                      "end": 8.36
+                    },
+                    {
+                      "word": " und",
+                      "start": 8.36,
+                      "end": 8.58
+                    },
+                    {
+                      "word": " Harris.",
+                      "start": 8.58,
+                      "end": 8.94
+                    }
+                  ]
+                },
+                {
+                  "start": 10.040000000000001,
+                  "end": 15.36,
+                  "text": " Die Geschichte zeigt, warum mehrere Meldungen allein noch keine unabhängige Bestätigung sind.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 9.84,
+                      "end": 10.22
+                    },
+                    {
+                      "word": " Geschichte",
+                      "start": 10.22,
+                      "end": 10.64
+                    },
+                    {
+                      "word": " zeigt,",
+                      "start": 10.64,
+                      "end": 11.1
+                    },
+                    {
+                      "word": " warum",
+                      "start": 11.38,
+                      "end": 11.68
+                    },
+                    {
+                      "word": " mehrere",
+                      "start": 11.68,
+                      "end": 12.14
+                    },
+                    {
+                      "word": " Meldungen",
+                      "start": 12.14,
+                      "end": 12.72
+                    },
+                    {
+                      "word": " allein",
+                      "start": 12.72,
+                      "end": 13.08
+                    },
+                    {
+                      "word": " noch",
+                      "start": 13.08,
+                      "end": 13.4
+                    },
+                    {
+                      "word": " keine",
+                      "start": 13.4,
+                      "end": 13.72
+                    },
+                    {
+                      "word": " unabhängige",
+                      "start": 13.72,
+                      "end": 14.42
+                    },
+                    {
+                      "word": " Bestätigung",
+                      "start": 14.42,
+                      "end": 15.04
+                    },
+                    {
+                      "word": " sind.",
+                      "start": 15.04,
+                      "end": 15.36
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "258a0c01288d5995161621ee9438fce4fe8c7d4847f9b01235b672f66765ae5c",
+          "start": 83.541667,
+          "duration": 16.458333
+        },
+        {
+          "scene_id": "ausblick",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "ausblick",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                414.4,
+                417.0,
+                419.6
+              ],
+              "frame_sha256": [
+                "6684160a8650a80688d78e30626e36da5407934a03fbdba2626d6d1947e2ddb8",
+                "44f5937ad1dc7ca3a0c22dc653af5e55581be41b31a0afd308968378df71b77a",
+                "25f081b3dc7f90e303900c41c4f74c6ad5c508a28ec4f4b5233bae1d8b36b3b9"
+              ],
+              "context": "Einschiffungsrampe und Küstenansicht schließen den historischen Kontext ab."
+            },
+            "used_segments": [
+              [
+                414,
+                6
+              ],
+              [
+                432,
+                5.708333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "02f0c60ac20ccbb58b6eda8332085645fa936d626ba2ca665b4d3a3d6afbc369",
+            "export_frame_sha256": [
+              "da81a60eafc1c911fb6f26729c8bf52baa63066786d32a13b78d3d9cf4730486",
+              "9264a1f37077d94dcef05f0c3f51130b249b5efd7575dac6e1a6e0ebc925deb3",
+              "44e858b69c5d1063d498886cc96ca0b28d6fa5234892ec95b9d486cb77cffe46"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9934640522875817,
+            "transcript": " Die Nachricht von 9. Juni liegt heute im britischen Nationalarchiv.  In der nächsten Folge geht es um eine andere Täuschung, eine einzige erfundene Identität.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "a7381843efa7d456b8ce8d3bc19810cfe632870e2a79f12f738ab3621dc6082b",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "d44d44f618495d1728cb92136c133e2ac08de85aa0b679154d05f17d5bb46d08",
+            "recognition": {
+              "text": " Die Nachricht von 9. Juni liegt heute im britischen Nationalarchiv.  In der nächsten Folge geht es um eine andere Täuschung, eine einzige erfundene Identität.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.76,
+                  "text": " Die Nachricht von 9. Juni liegt heute im britischen Nationalarchiv.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.56
+                    },
+                    {
+                      "word": " Nachricht",
+                      "start": 0.56,
+                      "end": 1.08
+                    },
+                    {
+                      "word": " von",
+                      "start": 1.08,
+                      "end": 1.3
+                    },
+                    {
+                      "word": " 9.",
+                      "start": 1.3,
+                      "end": 1.6
+                    },
+                    {
+                      "word": " Juni",
+                      "start": 1.82,
+                      "end": 2.1
+                    },
+                    {
+                      "word": " liegt",
+                      "start": 2.1,
+                      "end": 2.32
+                    },
+                    {
+                      "word": " heute",
+                      "start": 2.32,
+                      "end": 2.68
+                    },
+                    {
+                      "word": " im",
+                      "start": 2.68,
+                      "end": 2.92
+                    },
+                    {
+                      "word": " britischen",
+                      "start": 2.92,
+                      "end": 3.48
+                    },
+                    {
+                      "word": " Nationalarchiv.",
+                      "start": 3.48,
+                      "end": 4.76
+                    }
+                  ]
+                },
+                {
+                  "start": 5.52,
+                  "end": 10.68,
+                  "text": " In der nächsten Folge geht es um eine andere Täuschung, eine einzige erfundene Identität.",
+                  "words": [
+                    {
+                      "word": " In",
+                      "start": 5.52,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " der",
+                      "start": 5.72,
+                      "end": 5.82
+                    },
+                    {
+                      "word": " nächsten",
+                      "start": 5.82,
+                      "end": 6.2
+                    },
+                    {
+                      "word": " Folge",
+                      "start": 6.2,
+                      "end": 6.56
+                    },
+                    {
+                      "word": " geht",
+                      "start": 6.56,
+                      "end": 6.78
+                    },
+                    {
+                      "word": " es",
+                      "start": 6.78,
+                      "end": 6.98
+                    },
+                    {
+                      "word": " um",
+                      "start": 6.98,
+                      "end": 7.16
+                    },
+                    {
+                      "word": " eine",
+                      "start": 7.16,
+                      "end": 7.44
+                    },
+                    {
+                      "word": " andere",
+                      "start": 7.44,
+                      "end": 7.78
+                    },
+                    {
+                      "word": " Täuschung,",
+                      "start": 7.78,
+                      "end": 8.4
+                    },
+                    {
+                      "word": " eine",
+                      "start": 8.72,
+                      "end": 8.84
+                    },
+                    {
+                      "word": " einzige",
+                      "start": 8.84,
+                      "end": 9.34
+                    },
+                    {
+                      "word": " erfundene",
+                      "start": 9.34,
+                      "end": 10.0
+                    },
+                    {
+                      "word": " Identität.",
+                      "start": 10.0,
+                      "end": 10.68
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "a1443c3177329fce9df7b5fdd4eb5718f4be154f1a485d2674bc65e9a90b690f",
+          "start": 100.0,
+          "duration": 11.708333
+        }
+      ]
+    },
+    "tiktok": {
+      "sha256": "e75a7562dbde6fcd3d275347d4c030a74a5b2c8b962db4e02dd1e1df4aaee768",
+      "postmux_checked": true,
+      "audio_sha256": "21fed2fb65894a1e06d66646b1f223d9b924b253398c3aa67ef43631084d3eeb",
+      "scenes": [
+        {
+          "scene_id": "auftakt",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "auftakt",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                270.4,
+                272.5,
+                274.6
+              ],
+              "frame_sha256": [
+                "acca49f4bd5ba897236dc55d2f794511f27c2f17604ebc117772d44d12bda542",
+                "c0a4057658d5f57148eef02056c42cebae8b1a7c2ed62f287329be4ba7c01a5f",
+                "da27a356c33c47ff4344069feebaa6e67f3c587b6ae8f29590dd04588303a7c5"
+              ],
+              "context": "Schiffe und Vorbereitungen der Alliierten als historischer Kontext für den Auftakt."
+            },
+            "used_segments": [
+              [
+                270,
+                5
+              ],
+              [
+                126,
+                7
+              ],
+              [
+                17,
+                3.333333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "9cb39f2487db78c42e245dda99a4603dd5ab37ddedd32b5402403cd2903a4616",
+            "export_frame_sha256": [
+              "8177e88da5fd59ef15c377875b0831cdff882fc63559c207fb88d230ba70a3c1",
+              "757d4a2c34ffb29ca9d4b224f081807e34c846f53662383e67ab4370afafff3f",
+              "d144d3ff7e813efef0d5a58d8b594ec6d1caf224dd17c311138b1d0b90956220"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Vor der Landung in der Normandie verlassen sich deutsche Nachrichtendienstler auf Berichte aus Großbritannien.  Sie glauben, die Meldungen kämen von 27 Spionen. Jeden dieser Spione haben zwei Männer erfunden.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "d5fcd3354dd854e6ddd77e21aa6cec649f9e3c0dbdd2556e195f13d8f241a7e1",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "0f9c9795eff29476dad949e8162857021dbf93711c4f51a9934bc1e3498ed68d",
+            "recognition": {
+              "text": " Vor der Landung in der Normandie verlassen sich deutsche Nachrichtendienstler auf Berichte aus Großbritannien.  Sie glauben, die Meldungen kämen von 27 Spionen. Jeden dieser Spione haben zwei Männer erfunden.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 6.4,
+                  "text": " Vor der Landung in der Normandie verlassen sich deutsche Nachrichtendienstler auf Berichte aus Großbritannien.",
+                  "words": [
+                    {
+                      "word": " Vor",
+                      "start": 0.0,
+                      "end": 0.64
+                    },
+                    {
+                      "word": " der",
+                      "start": 0.64,
+                      "end": 0.88
+                    },
+                    {
+                      "word": " Landung",
+                      "start": 0.88,
+                      "end": 1.3
+                    },
+                    {
+                      "word": " in",
+                      "start": 1.3,
+                      "end": 1.48
+                    },
+                    {
+                      "word": " der",
+                      "start": 1.48,
+                      "end": 1.64
+                    },
+                    {
+                      "word": " Normandie",
+                      "start": 1.64,
+                      "end": 2.1
+                    },
+                    {
+                      "word": " verlassen",
+                      "start": 2.1,
+                      "end": 2.48
+                    },
+                    {
+                      "word": " sich",
+                      "start": 2.48,
+                      "end": 2.76
+                    },
+                    {
+                      "word": " deutsche",
+                      "start": 2.76,
+                      "end": 3.14
+                    },
+                    {
+                      "word": " Nachrichtendienstler",
+                      "start": 3.14,
+                      "end": 4.24
+                    },
+                    {
+                      "word": " auf",
+                      "start": 4.24,
+                      "end": 4.48
+                    },
+                    {
+                      "word": " Berichte",
+                      "start": 4.48,
+                      "end": 4.86
+                    },
+                    {
+                      "word": " aus",
+                      "start": 4.86,
+                      "end": 5.14
+                    },
+                    {
+                      "word": " Großbritannien.",
+                      "start": 5.14,
+                      "end": 6.4
+                    }
+                  ]
+                },
+                {
+                  "start": 7.1,
+                  "end": 14.22,
+                  "text": " Sie glauben, die Meldungen kämen von 27 Spionen. Jeden dieser Spione haben zwei Männer erfunden.",
+                  "words": [
+                    {
+                      "word": " Sie",
+                      "start": 7.1,
+                      "end": 7.3
+                    },
+                    {
+                      "word": " glauben,",
+                      "start": 7.3,
+                      "end": 7.66
+                    },
+                    {
+                      "word": " die",
+                      "start": 8.04,
+                      "end": 8.14
+                    },
+                    {
+                      "word": " Meldungen",
+                      "start": 8.14,
+                      "end": 8.64
+                    },
+                    {
+                      "word": " kämen",
+                      "start": 8.64,
+                      "end": 8.98
+                    },
+                    {
+                      "word": " von",
+                      "start": 8.98,
+                      "end": 9.24
+                    },
+                    {
+                      "word": " 27",
+                      "start": 9.24,
+                      "end": 10.02
+                    },
+                    {
+                      "word": " Spionen.",
+                      "start": 10.02,
+                      "end": 10.58
+                    },
+                    {
+                      "word": " Jeden",
+                      "start": 11.74,
+                      "end": 12.06
+                    },
+                    {
+                      "word": " dieser",
+                      "start": 12.06,
+                      "end": 12.38
+                    },
+                    {
+                      "word": " Spione",
+                      "start": 12.38,
+                      "end": 12.82
+                    },
+                    {
+                      "word": " haben",
+                      "start": 12.82,
+                      "end": 13.16
+                    },
+                    {
+                      "word": " zwei",
+                      "start": 13.16,
+                      "end": 13.5
+                    },
+                    {
+                      "word": " Männer",
+                      "start": 13.5,
+                      "end": 13.74
+                    },
+                    {
+                      "word": " erfunden.",
+                      "start": 13.74,
+                      "end": 14.22
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "7324f061aabf69be81f69311ef84ec84bb22de4c21ddff12b72f9be4ce620ba0",
+          "start": 0,
+          "duration": 15.333333
+        },
+        {
+          "scene_id": "pujol",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "pujol",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                145.4,
+                148.5,
+                151.6
+              ],
+              "frame_sha256": [
+                "1a0efcdadca683b7e5af6eaeb6363751460ac9120f80857f3a3b372f88aef909",
+                "335e1adc3fa1d2c8eab1842ec9efc84939c0e53c932754afcbb13a8406502db4",
+                "9d19ce9161f9a0e37fd8641502e954bbffeecaf84d6b71b499702ccad8ddee3d"
+              ],
+              "context": "Schiffe und Küstenbilder zeigen den Kriegsschauplatz. Die Szene verwendet keine Porträtaufnahme."
+            },
+            "used_segments": [
+              [
+                145,
+                7
+              ],
+              [
+                233,
+                7
+              ],
+              [
+                81,
+                1.666666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "f75e62aa12ecbea0493e690aba6f9e838a9ee0bf3d348fcdf1f11bd26ab305a4",
+            "export_frame_sha256": [
+              "7602605ba4a42a92f5bda9de80e4de04c9d734f171b6b38ff6bd7f7a1089f872",
+              "e5a0c1537148ef4a13127a1b28b374e318adeb3fb769057b58089df0307ac104",
+              "2fb99d26b858cb0fa4dfa6c2923f3c2fb04f63e9efd6c00de67148dbbc862ba5"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9883720930232558,
+            "transcript": " Der Spanier Juan Puyol Garcia arbeitet in London für den britischen Geheimdienst.  Die Deutschen halten ihn für ihren Agenten.  Sein Deckname besteht aus fünf Buchstaben.  G.A.R.B.O.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "7b8beb6682c2a5b1a7469fd3cc0f63952ef1c0e89f07c8205402d3c4b930c10c",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--dropbox-dash--faster-whisper-large-v3-turbo/snapshots/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+            "recognition_report_sha256": "31ebf08d2beaaeeafa8d91230f229a7ec06e2a2cc69b54d2d211610b30e5465a",
+            "recognition": {
+              "text": " Der Spanier Juan Puyol Garcia arbeitet in London für den britischen Geheimdienst.  Die Deutschen halten ihn für ihren Agenten.  Sein Deckname besteht aus fünf Buchstaben.  G.A.R.B.O.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 5.04,
+                  "text": " Der Spanier Juan Puyol Garcia arbeitet in London für den britischen Geheimdienst.",
+                  "words": [
+                    {
+                      "word": " Der",
+                      "start": 0.0,
+                      "end": 0.56
+                    },
+                    {
+                      "word": " Spanier",
+                      "start": 0.56,
+                      "end": 1.14
+                    },
+                    {
+                      "word": " Juan",
+                      "start": 1.14,
+                      "end": 1.38
+                    },
+                    {
+                      "word": " Puyol",
+                      "start": 1.38,
+                      "end": 1.8
+                    },
+                    {
+                      "word": " Garcia",
+                      "start": 1.8,
+                      "end": 2.16
+                    },
+                    {
+                      "word": " arbeitet",
+                      "start": 2.16,
+                      "end": 2.72
+                    },
+                    {
+                      "word": " in",
+                      "start": 2.72,
+                      "end": 2.98
+                    },
+                    {
+                      "word": " London",
+                      "start": 2.98,
+                      "end": 3.32
+                    },
+                    {
+                      "word": " für",
+                      "start": 3.32,
+                      "end": 3.62
+                    },
+                    {
+                      "word": " den",
+                      "start": 3.62,
+                      "end": 3.82
+                    },
+                    {
+                      "word": " britischen",
+                      "start": 3.82,
+                      "end": 4.32
+                    },
+                    {
+                      "word": " Geheimdienst.",
+                      "start": 4.32,
+                      "end": 5.04
+                    }
+                  ]
+                },
+                {
+                  "start": 6.12,
+                  "end": 8.26,
+                  "text": " Die Deutschen halten ihn für ihren Agenten.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 5.84,
+                      "end": 6.24
+                    },
+                    {
+                      "word": " Deutschen",
+                      "start": 6.24,
+                      "end": 6.56
+                    },
+                    {
+                      "word": " halten",
+                      "start": 6.56,
+                      "end": 6.96
+                    },
+                    {
+                      "word": " ihn",
+                      "start": 6.96,
+                      "end": 7.2
+                    },
+                    {
+                      "word": " für",
+                      "start": 7.2,
+                      "end": 7.42
+                    },
+                    {
+                      "word": " ihren",
+                      "start": 7.42,
+                      "end": 7.7
+                    },
+                    {
+                      "word": " Agenten.",
+                      "start": 7.7,
+                      "end": 8.26
+                    }
+                  ]
+                },
+                {
+                  "start": 9.38,
+                  "end": 11.64,
+                  "text": " Sein Deckname besteht aus fünf Buchstaben.",
+                  "words": [
+                    {
+                      "word": " Sein",
+                      "start": 9.26,
+                      "end": 9.66
+                    },
+                    {
+                      "word": " Deckname",
+                      "start": 9.66,
+                      "end": 10.06
+                    },
+                    {
+                      "word": " besteht",
+                      "start": 10.06,
+                      "end": 10.4
+                    },
+                    {
+                      "word": " aus",
+                      "start": 10.4,
+                      "end": 10.7
+                    },
+                    {
+                      "word": " fünf",
+                      "start": 10.7,
+                      "end": 10.94
+                    },
+                    {
+                      "word": " Buchstaben.",
+                      "start": 10.94,
+                      "end": 11.64
+                    }
+                  ]
+                },
+                {
+                  "start": 12.3,
+                  "end": 14.6,
+                  "text": " G.A.R.B.O.",
+                  "words": [
+                    {
+                      "word": " G",
+                      "start": 12.3,
+                      "end": 12.92
+                    },
+                    {
+                      "word": ".A",
+                      "start": 12.92,
+                      "end": 13.3
+                    },
+                    {
+                      "word": ".R",
+                      "start": 13.3,
+                      "end": 13.66
+                    },
+                    {
+                      "word": ".B",
+                      "start": 13.66,
+                      "end": 14.12
+                    },
+                    {
+                      "word": ".O.",
+                      "start": 14.12,
+                      "end": 14.6
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "482a223e0cc045c0a7cc9572d898975b153bb19b76f9f60a7f6de03116404e3f",
+          "start": 15.333333,
+          "duration": 15.666667
+        },
+        {
+          "scene_id": "netz",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "netz",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                63.4,
+                67.0,
+                70.6
+              ],
+              "frame_sha256": [
+                "50895ec1b4206ec346dbd0e0055b033f6d35b3251b13f87892076aabc86037d7",
+                "f1cdc73d6cc69fbc79bf4f5d8e81b7ef2e9c5653efd0f9733710c7daa192cd83",
+                "c44a5cad604888d22cd6afe5d64827eca554e78fc79552434a8a1b30692386ee"
+              ],
+              "context": "Ausrüstung und Einschiffung als Kontext zur alliierten Invasion."
+            },
+            "used_segments": [
+              [
+                63,
+                8
+              ],
+              [
+                15,
+                4
+              ],
+              [
+                261,
+                2.833333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "021a5abe59e82fd4d7f05e1b1ea1a73f97f794128bb67791e1dd66e86882d2dc",
+            "export_frame_sha256": [
+              "8528fdaf2c32c779b562b97fe40dbff34716e7d17d39ef6008e3a4b652a4a50c",
+              "90281e49187795ac06bbeec5d80140565483e028ab7048c160dd4545a4b2a545",
+              "65f5602601d4c4deb3d3cee1ce33676606e6161592de5e4972e07168ee8a6cc1"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9925187032418953,
+            "transcript": " Sein britischer Führungsoffizier heißt Thomas Harris.  Gemeinsam geben sie den erfundenen Agenten Berufe, Wohnorte und Lebensgeschichten.  Die deutschen Empfänger halten diese Figuren für echte Informanten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "da4b5c04da6ab3cb969ff079dcf2605f69035b60fb5eda04727577b3cf7fcdfb",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "51747dace41441d1c41c9c8cd001e3c8797aeea304814c7301b899a4814a88fc",
+            "recognition": {
+              "text": " Sein britischer Führungsoffizier heißt Thomas Harris.  Gemeinsam geben sie den erfundenen Agenten Berufe, Wohnorte und Lebensgeschichten.  Die deutschen Empfänger halten diese Figuren für echte Informanten.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.38,
+                  "text": " Sein britischer Führungsoffizier heißt Thomas Harris.",
+                  "words": [
+                    {
+                      "word": " Sein",
+                      "start": 0.0,
+                      "end": 0.78
+                    },
+                    {
+                      "word": " britischer",
+                      "start": 0.78,
+                      "end": 1.26
+                    },
+                    {
+                      "word": " Führungsoffizier",
+                      "start": 1.26,
+                      "end": 2.22
+                    },
+                    {
+                      "word": " heißt",
+                      "start": 2.22,
+                      "end": 2.5
+                    },
+                    {
+                      "word": " Thomas",
+                      "start": 2.5,
+                      "end": 2.92
+                    },
+                    {
+                      "word": " Harris.",
+                      "start": 2.92,
+                      "end": 3.38
+                    }
+                  ]
+                },
+                {
+                  "start": 4.52,
+                  "end": 9.22,
+                  "text": " Gemeinsam geben sie den erfundenen Agenten Berufe, Wohnorte und Lebensgeschichten.",
+                  "words": [
+                    {
+                      "word": " Gemeinsam",
+                      "start": 4.52,
+                      "end": 5.0
+                    },
+                    {
+                      "word": " geben",
+                      "start": 5.0,
+                      "end": 5.24
+                    },
+                    {
+                      "word": " sie",
+                      "start": 5.24,
+                      "end": 5.48
+                    },
+                    {
+                      "word": " den",
+                      "start": 5.48,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " erfundenen",
+                      "start": 5.72,
+                      "end": 6.34
+                    },
+                    {
+                      "word": " Agenten",
+                      "start": 6.34,
+                      "end": 6.84
+                    },
+                    {
+                      "word": " Berufe,",
+                      "start": 6.84,
+                      "end": 7.34
+                    },
+                    {
+                      "word": " Wohnorte",
+                      "start": 7.52,
+                      "end": 7.96
+                    },
+                    {
+                      "word": " und",
+                      "start": 7.96,
+                      "end": 8.32
+                    },
+                    {
+                      "word": " Lebensgeschichten.",
+                      "start": 8.32,
+                      "end": 9.22
+                    }
+                  ]
+                },
+                {
+                  "start": 10.28,
+                  "end": 13.74,
+                  "text": " Die deutschen Empfänger halten diese Figuren für echte Informanten.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 10.28,
+                      "end": 10.54
+                    },
+                    {
+                      "word": " deutschen",
+                      "start": 10.54,
+                      "end": 10.86
+                    },
+                    {
+                      "word": " Empfänger",
+                      "start": 10.86,
+                      "end": 11.34
+                    },
+                    {
+                      "word": " halten",
+                      "start": 11.34,
+                      "end": 11.7
+                    },
+                    {
+                      "word": " diese",
+                      "start": 11.7,
+                      "end": 12.04
+                    },
+                    {
+                      "word": " Figuren",
+                      "start": 12.04,
+                      "end": 12.52
+                    },
+                    {
+                      "word": " für",
+                      "start": 12.52,
+                      "end": 12.78
+                    },
+                    {
+                      "word": " echte",
+                      "start": 12.78,
+                      "end": 13.14
+                    },
+                    {
+                      "word": " Informanten.",
+                      "start": 13.14,
+                      "end": 13.74
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "751e50716fcbf3aeaf6f39425d6f2eb90ff8eb7c92026dc21aebe2d880faf3a1",
+          "start": 31.0,
+          "duration": 14.833333
+        },
+        {
+          "scene_id": "vertrauen",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "vertrauen",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                177.4,
+                180.0,
+                182.6
+              ],
+              "frame_sha256": [
+                "e4eb28e4d894aa2b05a7e06598ad1acb073889ed18e3ac82419f37d8286bcb49",
+                "331c1aae1e2fec8bb616d497ad8ab3cfbcc35a5e7f75d87b7f06e8c2c5bc8b6f",
+                "baaf748bf4ae857f817dc5c7dc4722a99e1e44feb19bbd86bba4f423bf83125b"
+              ],
+              "context": "Schiffsaufnahmen vom D-Day illustrieren das Motiv Konvoi. Sie zeigen nicht den hier erwähnten früheren Konvoi."
+            },
+            "used_segments": [
+              [
+                177,
+                6
+              ],
+              [
+                185,
+                5
+              ],
+              [
+                240,
+                2.375
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "761d50e21e5c65e54088e2ce7d9cbb5316d67573b5d658c143203e1829e8ec35",
+            "export_frame_sha256": [
+              "914004c36bc733c62286337ea249bca26256ea75bfbae74129228f3e2e411cc4",
+              "a0a681055e203b4edd9e4ddd30eff580694dc11810e51e481fe9043eb8481767",
+              "bfca04d1b8449bbcfeea258d31d1f1494626a5410772785f80debf2a280011b8"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Einmal melden Sie einen tatsächlich ausgelaufenen Konvoi.  Der Brief trifft so spät ein, dass die Deutschen nichts mehr unternehmen können.  Die richtige Meldung stärkt trotzdem seinen Ruf.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "d0c26aa63cd63ebfde0d405a3de482b82819aa7b57c0e8a1d2bae09bc0ff3bcd",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--dropbox-dash--faster-whisper-large-v3-turbo/snapshots/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+            "recognition_report_sha256": "cfab510d8011b7290a0d68c0885917b9731f91b892037cb50f22129c29cfb100",
+            "recognition": {
+              "text": " Einmal melden Sie einen tatsächlich ausgelaufenen Konvoi.  Der Brief trifft so spät ein, dass die Deutschen nichts mehr unternehmen können.  Die richtige Meldung stärkt trotzdem seinen Ruf.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 3.6,
+                  "text": " Einmal melden Sie einen tatsächlich ausgelaufenen Konvoi.",
+                  "words": [
+                    {
+                      "word": " Einmal",
+                      "start": 0.0,
+                      "end": 0.8
+                    },
+                    {
+                      "word": " melden",
+                      "start": 0.8,
+                      "end": 1.16
+                    },
+                    {
+                      "word": " Sie",
+                      "start": 1.16,
+                      "end": 1.36
+                    },
+                    {
+                      "word": " einen",
+                      "start": 1.36,
+                      "end": 1.62
+                    },
+                    {
+                      "word": " tatsächlich",
+                      "start": 1.62,
+                      "end": 2.16
+                    },
+                    {
+                      "word": " ausgelaufenen",
+                      "start": 2.16,
+                      "end": 3.12
+                    },
+                    {
+                      "word": " Konvoi.",
+                      "start": 3.12,
+                      "end": 3.6
+                    }
+                  ]
+                },
+                {
+                  "start": 4.6000000000000005,
+                  "end": 8.44,
+                  "text": " Der Brief trifft so spät ein, dass die Deutschen nichts mehr unternehmen können.",
+                  "words": [
+                    {
+                      "word": " Der",
+                      "start": 4.36,
+                      "end": 4.72
+                    },
+                    {
+                      "word": " Brief",
+                      "start": 4.72,
+                      "end": 5.0
+                    },
+                    {
+                      "word": " trifft",
+                      "start": 5.0,
+                      "end": 5.34
+                    },
+                    {
+                      "word": " so",
+                      "start": 5.34,
+                      "end": 5.5
+                    },
+                    {
+                      "word": " spät",
+                      "start": 5.5,
+                      "end": 5.82
+                    },
+                    {
+                      "word": " ein,",
+                      "start": 5.82,
+                      "end": 6.08
+                    },
+                    {
+                      "word": " dass",
+                      "start": 6.28,
+                      "end": 6.52
+                    },
+                    {
+                      "word": " die",
+                      "start": 6.52,
+                      "end": 6.68
+                    },
+                    {
+                      "word": " Deutschen",
+                      "start": 6.68,
+                      "end": 7.02
+                    },
+                    {
+                      "word": " nichts",
+                      "start": 7.02,
+                      "end": 7.34
+                    },
+                    {
+                      "word": " mehr",
+                      "start": 7.34,
+                      "end": 7.58
+                    },
+                    {
+                      "word": " unternehmen",
+                      "start": 7.58,
+                      "end": 8.08
+                    },
+                    {
+                      "word": " können.",
+                      "start": 8.08,
+                      "end": 8.44
+                    }
+                  ]
+                },
+                {
+                  "start": 9.620000000000001,
+                  "end": 12.3,
+                  "text": " Die richtige Meldung stärkt trotzdem seinen Ruf.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 9.38,
+                      "end": 9.74
+                    },
+                    {
+                      "word": " richtige",
+                      "start": 9.74,
+                      "end": 10.12
+                    },
+                    {
+                      "word": " Meldung",
+                      "start": 10.12,
+                      "end": 10.68
+                    },
+                    {
+                      "word": " stärkt",
+                      "start": 10.68,
+                      "end": 11.1
+                    },
+                    {
+                      "word": " trotzdem",
+                      "start": 11.1,
+                      "end": 11.56
+                    },
+                    {
+                      "word": " seinen",
+                      "start": 11.56,
+                      "end": 11.94
+                    },
+                    {
+                      "word": " Ruf.",
+                      "start": 11.94,
+                      "end": 12.3
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "6eedbdc3bcf7a9d92d1b7942bd8ae6b45c86fde478e43759a582d8ba7863c1c1",
+          "start": 45.833332999999996,
+          "duration": 13.375
+        },
+        {
+          "scene_id": "landung",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "landung",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                286.4,
+                290.5,
+                294.6
+              ],
+              "frame_sha256": [
+                "b9b2f578cc6a3d1bf919d9f08c9a04e5e5ad5e36bc137fb1bd32500cb61a61e1",
+                "0afc421464e917fd0ee8ff978fc434b92f7230ccc4a6099fd8dcc73227d4510f",
+                "ca48d2391bafa83139ff69b299c95320babfd2cf2f6e372254ccb0b5a9c57e2b"
+              ],
+              "context": "Landungsboote und Küste aus der D-Day-Archivmontage."
+            },
+            "used_segments": [
+              [
+                286,
+                9
+              ],
+              [
+                310,
+                2.291666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "13a02b13e59f93c921355ba351b7803d7697a9667586df6533039a70ac71b77a",
+            "export_frame_sha256": [
+              "75f53a7480c4b8cbd74626a72b4df3ef41312df89e929ef6a255614ee9004745",
+              "f456a0ceed7959f6115bc9c383d08c7ebf92fdea869d2c93d2d6066bc77fdece",
+              "a908adc9ddc04c4708d32d7c4875ed4860d5af9094cdd98bbc98665a07e479c4"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Als die Alliierten am 6. Juni 1944 in der Normandie landen, steht für die deutsche Führung eine Frage im Raum, war das schon der Hauptangriff?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "4a185cd2025758e273760568a2d5bea84a0e091bf586c00dd224adc23603fc9f",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "e56ef0d9890c0c0d9bfe3775d7f23b9ce1e482dc809885ff35dfee7c053cb32c",
+            "recognition": {
+              "text": " Als die Alliierten am 6. Juni 1944 in der Normandie landen, steht für die deutsche Führung eine Frage im Raum, war das schon der Hauptangriff?",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 10.28,
+                  "text": " Als die Alliierten am 6. Juni 1944 in der Normandie landen, steht für die deutsche Führung eine Frage im Raum, war das schon der Hauptangriff?",
+                  "words": [
+                    {
+                      "word": " Als",
+                      "start": 0.0,
+                      "end": 0.7
+                    },
+                    {
+                      "word": " die",
+                      "start": 0.7,
+                      "end": 0.94
+                    },
+                    {
+                      "word": " Alliierten",
+                      "start": 0.94,
+                      "end": 1.38
+                    },
+                    {
+                      "word": " am",
+                      "start": 1.38,
+                      "end": 1.62
+                    },
+                    {
+                      "word": " 6.",
+                      "start": 1.62,
+                      "end": 1.94
+                    },
+                    {
+                      "word": " Juni",
+                      "start": 2.34,
+                      "end": 2.9
+                    },
+                    {
+                      "word": " 1944",
+                      "start": 2.9,
+                      "end": 3.98
+                    },
+                    {
+                      "word": " in",
+                      "start": 3.98,
+                      "end": 4.48
+                    },
+                    {
+                      "word": " der",
+                      "start": 4.48,
+                      "end": 4.64
+                    },
+                    {
+                      "word": " Normandie",
+                      "start": 4.64,
+                      "end": 5.14
+                    },
+                    {
+                      "word": " landen,",
+                      "start": 5.14,
+                      "end": 5.84
+                    },
+                    {
+                      "word": " steht",
+                      "start": 6.04,
+                      "end": 6.18
+                    },
+                    {
+                      "word": " für",
+                      "start": 6.18,
+                      "end": 6.4
+                    },
+                    {
+                      "word": " die",
+                      "start": 6.4,
+                      "end": 6.58
+                    },
+                    {
+                      "word": " deutsche",
+                      "start": 6.58,
+                      "end": 6.88
+                    },
+                    {
+                      "word": " Führung",
+                      "start": 6.88,
+                      "end": 7.36
+                    },
+                    {
+                      "word": " eine",
+                      "start": 7.36,
+                      "end": 7.66
+                    },
+                    {
+                      "word": " Frage",
+                      "start": 7.66,
+                      "end": 7.92
+                    },
+                    {
+                      "word": " im",
+                      "start": 7.92,
+                      "end": 8.2
+                    },
+                    {
+                      "word": " Raum,",
+                      "start": 8.2,
+                      "end": 8.48
+                    },
+                    {
+                      "word": " war",
+                      "start": 8.86,
+                      "end": 8.96
+                    },
+                    {
+                      "word": " das",
+                      "start": 8.96,
+                      "end": 9.16
+                    },
+                    {
+                      "word": " schon",
+                      "start": 9.16,
+                      "end": 9.38
+                    },
+                    {
+                      "word": " der",
+                      "start": 9.38,
+                      "end": 9.6
+                    },
+                    {
+                      "word": " Hauptangriff?",
+                      "start": 9.6,
+                      "end": 10.28
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "93f6dbe6ac943529ef6cb8d3b2e977e527bffa5e30e8d32457cb6f5b711c9261",
+          "start": 59.208332999999996,
+          "duration": 11.291667
+        },
+        {
+          "scene_id": "nachricht",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "nachricht",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                474.4,
+                478.0,
+                481.6
+              ],
+              "frame_sha256": [
+                "acb0bab61356bb17704c0ee112777385f5d48d6feccb679b05bf452b977d9c8e",
+                "9ce9168fe73697e2e10f0cc0973f27b0570213fd1478eb5a7ec2e8316206d235",
+                "b050d304c047097627857b34eeea7a8ca86c873e500b2db37e687f78a3365568"
+              ],
+              "context": "Historische Aufnahmen der Normandie als Bezug zur Behauptung in der Nachricht. Kein Bildmaterial aus Calais."
+            },
+            "used_segments": [
+              [
+                474,
+                8
+              ],
+              [
+                446,
+                5.041666666666666
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "c379dad0afac2e78236de9411d04c9b91a04043a0183e8bc0f5a47d94dd77602",
+            "export_frame_sha256": [
+              "be2edd70b78da2224f51ff70f41ed477ec71be8e10c5cfaa7b7a470e31db30e6",
+              "4d0fbd7803645078b921ce1c425561ef6457f0cb0ee0e4032b534a97cab0fd02",
+              "a507d5844cf410861988e46af0f01a3c02bd180c4447f28409df79dbe031e2a6"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Drei Tage später meldet der Doppelagent, die Normandie sei nur eine Ablenkung.  Der eigentliche Angriff komme bei Calais.  Seine Nachricht stützt damit die Täuschung der Alliierten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "273eb938335581ee6a1f03ab6bbaa88dc0d27553b23040efc56a291de41d3a26",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "5b35a5c1203d54d08b7308128733f10dc9056f193750492ef05e08606b0636f6",
+            "recognition": {
+              "text": " Drei Tage später meldet der Doppelagent, die Normandie sei nur eine Ablenkung.  Der eigentliche Angriff komme bei Calais.  Seine Nachricht stützt damit die Täuschung der Alliierten.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 5.1,
+                  "text": " Drei Tage später meldet der Doppelagent, die Normandie sei nur eine Ablenkung.",
+                  "words": [
+                    {
+                      "word": " Drei",
+                      "start": 0.0,
+                      "end": 0.74
+                    },
+                    {
+                      "word": " Tage",
+                      "start": 0.74,
+                      "end": 1.04
+                    },
+                    {
+                      "word": " später",
+                      "start": 1.04,
+                      "end": 1.48
+                    },
+                    {
+                      "word": " meldet",
+                      "start": 1.48,
+                      "end": 1.82
+                    },
+                    {
+                      "word": " der",
+                      "start": 1.82,
+                      "end": 2.06
+                    },
+                    {
+                      "word": " Doppelagent,",
+                      "start": 2.06,
+                      "end": 2.82
+                    },
+                    {
+                      "word": " die",
+                      "start": 3.08,
+                      "end": 3.2
+                    },
+                    {
+                      "word": " Normandie",
+                      "start": 3.2,
+                      "end": 3.76
+                    },
+                    {
+                      "word": " sei",
+                      "start": 3.76,
+                      "end": 3.88
+                    },
+                    {
+                      "word": " nur",
+                      "start": 3.88,
+                      "end": 4.12
+                    },
+                    {
+                      "word": " eine",
+                      "start": 4.12,
+                      "end": 4.44
+                    },
+                    {
+                      "word": " Ablenkung.",
+                      "start": 4.44,
+                      "end": 5.1
+                    }
+                  ]
+                },
+                {
+                  "start": 6.08,
+                  "end": 8.42,
+                  "text": " Der eigentliche Angriff komme bei Calais.",
+                  "words": [
+                    {
+                      "word": " Der",
+                      "start": 6.08,
+                      "end": 6.18
+                    },
+                    {
+                      "word": " eigentliche",
+                      "start": 6.18,
+                      "end": 6.8
+                    },
+                    {
+                      "word": " Angriff",
+                      "start": 6.8,
+                      "end": 7.16
+                    },
+                    {
+                      "word": " komme",
+                      "start": 7.16,
+                      "end": 7.34
+                    },
+                    {
+                      "word": " bei",
+                      "start": 7.34,
+                      "end": 7.66
+                    },
+                    {
+                      "word": " Calais.",
+                      "start": 7.66,
+                      "end": 8.42
+                    }
+                  ]
+                },
+                {
+                  "start": 9.26,
+                  "end": 11.88,
+                  "text": " Seine Nachricht stützt damit die Täuschung der Alliierten.",
+                  "words": [
+                    {
+                      "word": " Seine",
+                      "start": 9.26,
+                      "end": 9.4
+                    },
+                    {
+                      "word": " Nachricht",
+                      "start": 9.4,
+                      "end": 9.98
+                    },
+                    {
+                      "word": " stützt",
+                      "start": 9.98,
+                      "end": 10.28
+                    },
+                    {
+                      "word": " damit",
+                      "start": 10.28,
+                      "end": 10.56
+                    },
+                    {
+                      "word": " die",
+                      "start": 10.56,
+                      "end": 10.78
+                    },
+                    {
+                      "word": " Täuschung",
+                      "start": 10.78,
+                      "end": 11.18
+                    },
+                    {
+                      "word": " der",
+                      "start": 11.18,
+                      "end": 11.38
+                    },
+                    {
+                      "word": " Alliierten.",
+                      "start": 11.38,
+                      "end": 11.88
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "5b524ed8c199e00a9e80ab99d356b5ac0e89a6ea0bdea23ee4963b1608ae06ed",
+          "start": 70.5,
+          "duration": 13.041667
+        },
+        {
+          "scene_id": "herkunft",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "herkunft",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                371.4,
+                376.5,
+                381.6
+              ],
+              "frame_sha256": [
+                "275d1c9e0175264aba0f92c6e7def8082903557bf1aab92b1ae322d9f0877bca",
+                "a1e60a6484cba722fdd05da93430815829b075526a54ba56dac9f852f1ba8f7a",
+                "f0e5ad0af2ba11520761b9e369777959eacb52fe74310523b26983cd3e5f1ee4"
+              ],
+              "context": "Luftlandung als Kontext der Normandie-Invasion im Rückblick."
+            },
+            "used_segments": [
+              [
+                371,
+                11
+              ],
+              [
+                389,
+                5.458333333333332
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "3798f088a183593106fe552fcb318df0ccfec97f9c187c9eb7e1aa0164ec1d08",
+            "export_frame_sha256": [
+              "b9cccf7ebf65a6eb7b844f0c43e617c3605c0e28aafe0a5cfd8a9fc33439a360",
+              "ccea12af0bc812b062f66b17812385d21d44ebdb87db539696e2734a5531bd4f",
+              "33754496e8ba440d52468aa6d4287e9f101fd3dc662c520bd22909571c2fd0bb"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die deutschen Empfänger meinten, Meldungen aus einem ganzen Netz zu bekommen.  Tatsächlich stammten die erfundenen Berichte von Pujol und Harris.  Die Geschichte zeigt, warum mehrere Meldungen allein noch keine unabhängige Bestätigung sind.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "52e48369f7a2367307580d64fc41ae7174b51df506ca10deb7550621e53b5f15",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--dropbox-dash--faster-whisper-large-v3-turbo/snapshots/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+            "recognition_report_sha256": "477b1884bf93df34b33a46add0f0cb77f297961853e10e28ae39dd30622cac75",
+            "recognition": {
+              "text": " Die deutschen Empfänger meinten, Meldungen aus einem ganzen Netz zu bekommen.  Tatsächlich stammten die erfundenen Berichte von Pujol und Harris.  Die Geschichte zeigt, warum mehrere Meldungen allein noch keine unabhängige Bestätigung sind.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.36,
+                  "text": " Die deutschen Empfänger meinten, Meldungen aus einem ganzen Netz zu bekommen.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.5
+                    },
+                    {
+                      "word": " deutschen",
+                      "start": 0.5,
+                      "end": 0.9
+                    },
+                    {
+                      "word": " Empfänger",
+                      "start": 0.9,
+                      "end": 1.34
+                    },
+                    {
+                      "word": " meinten,",
+                      "start": 1.34,
+                      "end": 1.86
+                    },
+                    {
+                      "word": " Meldungen",
+                      "start": 2.14,
+                      "end": 2.56
+                    },
+                    {
+                      "word": " aus",
+                      "start": 2.56,
+                      "end": 2.88
+                    },
+                    {
+                      "word": " einem",
+                      "start": 2.88,
+                      "end": 3.14
+                    },
+                    {
+                      "word": " ganzen",
+                      "start": 3.14,
+                      "end": 3.52
+                    },
+                    {
+                      "word": " Netz",
+                      "start": 3.52,
+                      "end": 3.8
+                    },
+                    {
+                      "word": " zu",
+                      "start": 3.8,
+                      "end": 4.0
+                    },
+                    {
+                      "word": " bekommen.",
+                      "start": 4.0,
+                      "end": 4.36
+                    }
+                  ]
+                },
+                {
+                  "start": 5.32,
+                  "end": 8.94,
+                  "text": " Tatsächlich stammten die erfundenen Berichte von Pujol und Harris.",
+                  "words": [
+                    {
+                      "word": " Tatsächlich",
+                      "start": 5.32,
+                      "end": 6.08
+                    },
+                    {
+                      "word": " stammten",
+                      "start": 6.08,
+                      "end": 6.58
+                    },
+                    {
+                      "word": " die",
+                      "start": 6.58,
+                      "end": 6.72
+                    },
+                    {
+                      "word": " erfundenen",
+                      "start": 6.72,
+                      "end": 7.28
+                    },
+                    {
+                      "word": " Berichte",
+                      "start": 7.28,
+                      "end": 7.66
+                    },
+                    {
+                      "word": " von",
+                      "start": 7.66,
+                      "end": 7.92
+                    },
+                    {
+                      "word": " Pujol",
+                      "start": 7.92,
+                      "end": 8.36
+                    },
+                    {
+                      "word": " und",
+                      "start": 8.36,
+                      "end": 8.58
+                    },
+                    {
+                      "word": " Harris.",
+                      "start": 8.58,
+                      "end": 8.94
+                    }
+                  ]
+                },
+                {
+                  "start": 10.040000000000001,
+                  "end": 15.36,
+                  "text": " Die Geschichte zeigt, warum mehrere Meldungen allein noch keine unabhängige Bestätigung sind.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 9.84,
+                      "end": 10.22
+                    },
+                    {
+                      "word": " Geschichte",
+                      "start": 10.22,
+                      "end": 10.64
+                    },
+                    {
+                      "word": " zeigt,",
+                      "start": 10.64,
+                      "end": 11.1
+                    },
+                    {
+                      "word": " warum",
+                      "start": 11.38,
+                      "end": 11.68
+                    },
+                    {
+                      "word": " mehrere",
+                      "start": 11.68,
+                      "end": 12.14
+                    },
+                    {
+                      "word": " Meldungen",
+                      "start": 12.14,
+                      "end": 12.72
+                    },
+                    {
+                      "word": " allein",
+                      "start": 12.72,
+                      "end": 13.08
+                    },
+                    {
+                      "word": " noch",
+                      "start": 13.08,
+                      "end": 13.4
+                    },
+                    {
+                      "word": " keine",
+                      "start": 13.4,
+                      "end": 13.72
+                    },
+                    {
+                      "word": " unabhängige",
+                      "start": 13.72,
+                      "end": 14.42
+                    },
+                    {
+                      "word": " Bestätigung",
+                      "start": 14.42,
+                      "end": 15.04
+                    },
+                    {
+                      "word": " sind.",
+                      "start": 15.04,
+                      "end": 15.36
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "258a0c01288d5995161621ee9438fce4fe8c7d4847f9b01235b672f66765ae5c",
+          "start": 83.541667,
+          "duration": 16.458333
+        },
+        {
+          "scene_id": "ausblick",
+          "visual": {
+            "source": "public_domain_archive",
+            "source_url": "https://www.dvidshub.net/video/341394/d-day-archival-footage",
+            "creator": "War.gov · DVIDS",
+            "license": "Public Domain",
+            "license_url": "https://www.dvidshub.net/about/copyright",
+            "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+            "independent_audit": {
+              "asset_sha256": "085e0e22f7df6a534d2565b533935625a9630546624de4fa5d33a0607e557a73",
+              "scene_id": "ausblick",
+              "origin": "independent_visual_review",
+              "historical_context_checked": true,
+              "frame_timestamps": [
+                414.4,
+                417.0,
+                419.6
+              ],
+              "frame_sha256": [
+                "6684160a8650a80688d78e30626e36da5407934a03fbdba2626d6d1947e2ddb8",
+                "44f5937ad1dc7ca3a0c22dc653af5e55581be41b31a0afd308968378df71b77a",
+                "25f081b3dc7f90e303900c41c4f74c6ad5c508a28ec4f4b5233bae1d8b36b3b9"
+              ],
+              "context": "Einschiffungsrampe und Küstenansicht schließen den historischen Kontext ab."
+            },
+            "used_segments": [
+              [
+                414,
+                6
+              ],
+              [
+                432,
+                5.708333333333334
+              ]
+            ],
+            "passed": true,
+            "final_export_checked": true,
+            "scene_export_sha256": "02f0c60ac20ccbb58b6eda8332085645fa936d626ba2ca665b4d3a3d6afbc369",
+            "export_frame_sha256": [
+              "da81a60eafc1c911fb6f26729c8bf52baa63066786d32a13b78d3d9cf4730486",
+              "9264a1f37077d94dcef05f0c3f51130b249b5efd7575dac6e1a6e0ebc925deb3",
+              "44e858b69c5d1063d498886cc96ca0b28d6fa5234892ec95b9d486cb77cffe46"
+            ],
+            "illustration": true,
+            "visual_mode": "archival_montage",
+            "text_overlay": "spoken_subtitles",
+            "original_audio_used": false,
+            "historical_event_reconstruction_claimed": false
+          },
+          "speech": {
+            "passed": true,
+            "similarity": 0.9934640522875817,
+            "transcript": " Die Nachricht von 9. Juni liegt heute im britischen Nationalarchiv.  In der nächsten Folge geht es um eine andere Täuschung, eine einzige erfundene Identität.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false,
+            "audio_sha256": "a7381843efa7d456b8ce8d3bc19810cfe632870e2a79f12f738ab3621dc6082b",
+            "recognizer_model": "/var/cache/tayvoriq/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+            "recognition_report_sha256": "d44d44f618495d1728cb92136c133e2ac08de85aa0b679154d05f17d5bb46d08",
+            "recognition": {
+              "text": " Die Nachricht von 9. Juni liegt heute im britischen Nationalarchiv.  In der nächsten Folge geht es um eine andere Täuschung, eine einzige erfundene Identität.",
+              "segments": [
+                {
+                  "start": 0.0,
+                  "end": 4.76,
+                  "text": " Die Nachricht von 9. Juni liegt heute im britischen Nationalarchiv.",
+                  "words": [
+                    {
+                      "word": " Die",
+                      "start": 0.0,
+                      "end": 0.56
+                    },
+                    {
+                      "word": " Nachricht",
+                      "start": 0.56,
+                      "end": 1.08
+                    },
+                    {
+                      "word": " von",
+                      "start": 1.08,
+                      "end": 1.3
+                    },
+                    {
+                      "word": " 9.",
+                      "start": 1.3,
+                      "end": 1.6
+                    },
+                    {
+                      "word": " Juni",
+                      "start": 1.82,
+                      "end": 2.1
+                    },
+                    {
+                      "word": " liegt",
+                      "start": 2.1,
+                      "end": 2.32
+                    },
+                    {
+                      "word": " heute",
+                      "start": 2.32,
+                      "end": 2.68
+                    },
+                    {
+                      "word": " im",
+                      "start": 2.68,
+                      "end": 2.92
+                    },
+                    {
+                      "word": " britischen",
+                      "start": 2.92,
+                      "end": 3.48
+                    },
+                    {
+                      "word": " Nationalarchiv.",
+                      "start": 3.48,
+                      "end": 4.76
+                    }
+                  ]
+                },
+                {
+                  "start": 5.52,
+                  "end": 10.68,
+                  "text": " In der nächsten Folge geht es um eine andere Täuschung, eine einzige erfundene Identität.",
+                  "words": [
+                    {
+                      "word": " In",
+                      "start": 5.52,
+                      "end": 5.72
+                    },
+                    {
+                      "word": " der",
+                      "start": 5.72,
+                      "end": 5.82
+                    },
+                    {
+                      "word": " nächsten",
+                      "start": 5.82,
+                      "end": 6.2
+                    },
+                    {
+                      "word": " Folge",
+                      "start": 6.2,
+                      "end": 6.56
+                    },
+                    {
+                      "word": " geht",
+                      "start": 6.56,
+                      "end": 6.78
+                    },
+                    {
+                      "word": " es",
+                      "start": 6.78,
+                      "end": 6.98
+                    },
+                    {
+                      "word": " um",
+                      "start": 6.98,
+                      "end": 7.16
+                    },
+                    {
+                      "word": " eine",
+                      "start": 7.16,
+                      "end": 7.44
+                    },
+                    {
+                      "word": " andere",
+                      "start": 7.44,
+                      "end": 7.78
+                    },
+                    {
+                      "word": " Täuschung,",
+                      "start": 7.78,
+                      "end": 8.4
+                    },
+                    {
+                      "word": " eine",
+                      "start": 8.72,
+                      "end": 8.84
+                    },
+                    {
+                      "word": " einzige",
+                      "start": 8.84,
+                      "end": 9.34
+                    },
+                    {
+                      "word": " erfundene",
+                      "start": 9.34,
+                      "end": 10.0
+                    },
+                    {
+                      "word": " Identität.",
+                      "start": 10.0,
+                      "end": 10.68
+                    }
+                  ]
+                }
+              ],
+              "expected_script_prompt_used": false
+            }
+          },
+          "captions_checked": true,
+          "subtitle_sha256": "a1443c3177329fce9df7b5fdd4eb5718f4be154f1a485d2674bc65e9a90b690f",
+          "start": 100.0,
+          "duration": 11.708333
+        }
+      ]
+    }
+  }
+}
