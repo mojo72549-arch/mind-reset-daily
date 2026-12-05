@@ -1,0 +1,124 @@
+{
+  "passed": true,
+  "human_review_allowed": true,
+  "quality_gates_weakened": false,
+  "visual_review": {
+    "passed": true,
+    "scenes": [
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "local_illustration": "coast",
+        "sha256": "44d256e8dde15291bbe7e31775cfc88245cb5f1a6c15197f312f939f74b47577",
+        "export_frame_sha256": [
+          "2d6f5ca975fe116945b955756bb103988a47cb1a8abdeb1e100e6809e2946878",
+          "348a0be2795cb14b92242e33e294b5093de7f151c77d007c909e70631d62a0a9",
+          "a98602f393fbfcaef708ab7352615b62617c87d92299729c9de64379b890b1d3"
+        ],
+        "final_export_checked": true,
+        "scene_export_sha256": "3f66e64b0a40669c1cd46d9d9f3e4642570f5bdb155c3152ec8196e67236d65b"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "local_illustration": "objective",
+        "sha256": "c4a8e5dcf682ca90c0ff6cfee3207e0e846df25809dbea31707cb3b8c7442329",
+        "export_frame_sha256": [
+          "3ca02f506335c9bb68c56ea3730ff8eb26401814bba005742c5937bd727ac432",
+          "de42dceb614519bab2b2b56ddfef977c646cf1c836bc2a4b60e4513aeac8fb43",
+          "6d5c093079066191ee9ca1a31cedc114001ccbdcf426944ecddb501c06e8bddc"
+        ],
+        "final_export_checked": true,
+        "scene_export_sha256": "c3011cfe24e6fbc0d0d306ae35fc0c5b398c79ef483e3c968581d8ff4010269c"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "local_illustration": "identity",
+        "sha256": "ea7323ee321fe45e589b22d12389d0c1ac073c175be0d6fc44d17c49c9923c18",
+        "export_frame_sha256": [
+          "8702fd8e5fe81c231f5ff66069b3c6d5bdc5681e19d20da2c882c9a30dbd75b3",
+          "f76029529fa2a7846874d306fa221a11db7d334777324477aca1df6f36e274ac",
+          "336b61d3c6cd9ce1d72fb057d0fc4b7fc68bbdf95a8b22874c28d31bb7e32154"
+        ],
+        "final_export_checked": true,
+        "scene_export_sha256": "645f2f9ab17658239a30cb90ee41c4c74656ba05e695170e27c0b17a6372fca3"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "local_illustration": "pockets",
+        "sha256": "00896aae2c4d67771ee49f8f84268148c1524479b09056aacd64f37ab16953a0",
+        "export_frame_sha256": [
+          "320ea79180f1b59ab42ad7642ca6e548b5a9cbefb98464dd151cd3ebac37701c",
+          "5d7e32f9a727c36e52bfa3aed97e9807a2ce5ebbfecf721b35f0fbbea87258b1",
+          "9c44b500257bfd6b8ad54cfdf76b954fc197f66f21b35973c4e2f9a223d69f5c"
+        ],
+        "final_export_checked": true,
+        "scene_export_sha256": "d8f2eaccab89a70c6edc941483dae47c61d05f408e0f6cbdb6f3a52e62e29d02"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "local_illustration": "letters",
+        "sha256": "24782e5d966f29bc51652b67e0e4358ae24de49fdc9a2366a0fb585dede45504",
+        "export_frame_sha256": [
+          "7a5b08ee9b1cad07b0ed9a8c46acaf6414ecc8c8c15ccff4887b0b71b1690667",
+          "516db200e41ba1987af8d91a35bde8fbecd90b03c12e17efe0df765b8c911f9b",
+          "13caba2f7afd423028f4267be766a7e68043dc0e92ab132ec617975a84abe6d1"
+        ],
+        "final_export_checked": true,
+        "scene_export_sha256": "475c67725c2b6a050f12acd720e6dfea80e985eba346781f334bb1453bdac353"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "local_illustration": "diversion",
+        "sha256": "d58da86cb328d58424144a075e86e11eceee42fcfef2912257bd31ea5a432a6b",
+        "export_frame_sha256": [
+          "70ae4e716cf7cff42e6f066386149946de9a299a6cc9811a20fe5516e03530ef",
+          "b50d8a6130ad81fdbab915171a2f3004f08cd63d1a43082b9d98e94e8da03f0c",
+          "bb21f9d6f4d1fa56f2748c0c57d7b3d201974ba05a9fbc65237857b2a9f7f306"
+        ],
+        "final_export_checked": true,
+        "scene_export_sha256": "d0068ae65ba423c3001c950764416934f9161adcca81a4b683458e5593f5b804"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "local_illustration": "landing",
+        "sha256": "93a97ad50a82e3e34f83175ad95c8689c93bb7d5140dfd453ff9ab50db1d932b",
+        "export_frame_sha256": [
+          "82eaf2a71e65e9a4c4ea0b5593e04169ea34efb1b09ee68ba1392becc38a7552",
+          "328caaf997e1d321e7fc6b9341e83d652d97b71c54d83576449eeeba74b82e87",
+          "76ce729e86255e77b262fb9e93aa6d61ea4818dc35410456b957ebfe7abb2b81"
+        ],
+        "final_export_checked": true,
+        "scene_export_sha256": "b8271af71d490ae35bfb94f9d059eace10afb6acd3814f2089f70a26df9a0b9f"
+      },
+      {
+        "source": "own_explanatory_animation",
+        "passed": true,
+        "local_illustration": "radar",
+        "sha256": "e718ef0e4f80ea47ad7c1ff2046bdf0fc3695cde6ef9f2ac21f51cc9d90234b3",
+        "export_frame_sha256": [
+          "9b0e7263895cda6db829490066967696474e7f4d67b9e7ec342b0dad84d91e1a",
+          "83734c86e59c53f3cc4077c5581451e800ce3faeae0d5fc50772e1a3f777e54a",
+          "4d46262cc5202da350999c0c85fe712b5263363445cc786b279c02cde0c66a49"
+        ],
+        "final_export_checked": true,
+        "scene_export_sha256": "8376a9bf5621b394721428a3ffba8b57247ff567c6657622485970b307222de5"
+      }
+    ]
+  },
+  "audio_reports": {
+    "youtube_shorts": {
+      "passed": true,
+      "postmux_checked": true
+    },
+    "tiktok": {
+      "passed": true,
+      "postmux_checked": true
+    }
+  }
+}
