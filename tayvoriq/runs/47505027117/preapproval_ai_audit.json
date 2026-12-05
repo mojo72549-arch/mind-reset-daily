@@ -1,0 +1,389 @@
+{
+  "schema_version": 3,
+  "agent": "TAYVORIQ_PREAPPROVAL_EVIDENCE_CALIBRATED_AGENT_V3",
+  "passed": true,
+  "scores": {
+    "factual_accuracy": 98,
+    "pronunciation": 98,
+    "marketing": 92,
+    "sales": 94,
+    "platform_fit": 96,
+    "visual": 94,
+    "overall": 95
+  },
+  "thresholds": {
+    "factual_accuracy": 90,
+    "pronunciation": 95,
+    "marketing": 80,
+    "sales": 75,
+    "platform_fit": 80,
+    "visual": 78,
+    "overall": 85
+  },
+  "audio_reports": {
+    "youtube_shorts": {
+      "platform": "youtube_shorts",
+      "passed": true,
+      "expected_spoken_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "similarity": 0.9833,
+      "average_logprob": -0.077,
+      "critical_terms": [
+        {
+          "source": "38",
+          "spoken": "achtunddreißig",
+          "kind": "number"
+        },
+        {
+          "source": "37,2",
+          "spoken": "siebenunddreißig Komma zwei",
+          "kind": "number"
+        }
+      ],
+      "missing_critical_terms": [],
+      "blockers": [],
+      "transcription_model": "whisper-large-v3",
+      "orthographic_pronunciation_alias_proofs": [],
+      "number_orthographic_alias_proofs": [
+        {
+          "source": "38",
+          "canonical_spoken_form_de": "achtunddreißig",
+          "tts_contract_proved": true,
+          "independent_asr_orthography": "38",
+          "quality_gates_weakened": false
+        },
+        {
+          "source": "37,2",
+          "canonical_spoken_form_de": "siebenunddreißig Komma zwei",
+          "tts_contract_proved": true,
+          "independent_asr_orthography": "37,2",
+          "quality_gates_weakened": false
+        }
+      ],
+      "pronunciation_contract_version": "de-acronym-letter-names-v2",
+      "strict_number_audit": {
+        "required": true,
+        "visible_script": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "number_replacements": {
+          "38": "achtunddreißig",
+          "37,2": "siebenunddreißig Komma zwei"
+        },
+        "transcription_prompt_used": false,
+        "version": "v2-unbiased-number-proof-compressed-audio"
+      },
+      "raw_similarity_before_safe_normalization": 0.9831,
+      "safe_orthographic_contract_normalization": true,
+      "normalized_expected_spoken_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "normalized_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "minimum_transcript_similarity": 0.82,
+      "request_bound_voice_quality_contract": false
+    },
+    "tiktok": {
+      "platform": "tiktok",
+      "passed": true,
+      "expected_spoken_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "similarity": 0.9667,
+      "average_logprob": -0.0623,
+      "critical_terms": [
+        {
+          "source": "38",
+          "spoken": "achtunddreißig",
+          "kind": "number"
+        },
+        {
+          "source": "37,2",
+          "spoken": "siebenunddreißig Komma zwei",
+          "kind": "number"
+        }
+      ],
+      "missing_critical_terms": [],
+      "blockers": [],
+      "transcription_model": "whisper-large-v3",
+      "orthographic_pronunciation_alias_proofs": [],
+      "number_orthographic_alias_proofs": [
+        {
+          "source": "38",
+          "canonical_spoken_form_de": "achtunddreißig",
+          "tts_contract_proved": true,
+          "independent_asr_orthography": "38",
+          "quality_gates_weakened": false
+        },
+        {
+          "source": "37,2",
+          "canonical_spoken_form_de": "siebenunddreißig Komma zwei",
+          "tts_contract_proved": true,
+          "independent_asr_orthography": "37,2",
+          "quality_gates_weakened": false
+        }
+      ],
+      "pronunciation_contract_version": "de-acronym-letter-names-v2",
+      "strict_number_audit": {
+        "required": true,
+        "visible_script": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "number_replacements": {
+          "38": "achtunddreißig",
+          "37,2": "siebenunddreißig Komma zwei"
+        },
+        "transcription_prompt_used": false,
+        "version": "v2-unbiased-number-proof-compressed-audio"
+      },
+      "raw_similarity_before_safe_normalization": 0.9661,
+      "safe_orthographic_contract_normalization": true,
+      "normalized_expected_spoken_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "normalized_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "minimum_transcript_similarity": 0.82,
+      "request_bound_voice_quality_contract": false
+    }
+  },
+  "spoken_claim_reports": {},
+  "marketing_review": {
+    "factual_accuracy": {
+      "score": 98.0,
+      "blockers": [],
+      "findings": [
+        "Alle genannten Daten (38 % E-Auto-Anteil, 37,2 % Hybride) und Kausalzusammenhänge (Erklärung von EY zur staatlichen Prämie) sind durch die gelieferten Quellen (Tagesschau, Reuters, ecomento) vollständig belegt."
+      ]
+    },
+    "pronunciation_interpretation": {
+      "score": 95.0,
+      "blockers": [],
+      "findings": [
+        "Das Audio-Transkript stimmt inhaltlich präzise mit dem sichtbaren Skript überein. Die Abweichung bei TikTok ('dem Kanal' statt 'diesem Kanal') ist grammatikalisch korrekt und entstellt den Sinn nicht."
+      ]
+    },
+    "marketing_effectiveness": {
+      "score": 92.0,
+      "blockers": [],
+      "findings": [
+        "Der Hook zieht mit konkreten Marktdaten sofort Aufmerksamkeit an. Der Nutzen für den Zuschauer (Überprüfung von Ladeprofil und Förderung) wird direkt und ohne Clickbait vermittelt."
+      ]
+    },
+    "sales_effectiveness": {
+      "score": 94.0,
+      "blockers": [],
+      "findings": [
+        "Klarer, nachvollziehbarer Expertise-CTA. Der Grund zum Folgen/Abonnieren basiert auf verifizierter Einordnung und echtem Informationswert ohne künstlichen Druck."
+      ]
+    },
+    "platform_fit": {
+      "score": 96.0,
+      "blockers": [],
+      "findings": [
+        "Plattformgerechte Trennung der Handlungsaufforderungen ('Abonniere' für YouTube Shorts, 'Folge' für TikTok) sowie passende Hashtags und Metadaten."
+      ]
+    },
+    "overall_score": 95.0,
+    "approval_recommendation": "PASS",
+    "blockers": [],
+    "strengths": [
+      "Faktisch lückenlose Absicherung durch drei unabhängige Medienquellen.",
+      "Plattformgerechte Differenzierung der Calls-to-Action.",
+      "Starke Verknüpfung von Marktstatistik und persönlicher Relevanz für den Zuschauer."
+    ],
+    "repair_instructions": [],
+    "score_scale_normalized": true,
+    "provider_model_fallback": {
+      "selected_model": "gemini-3.5-flash",
+      "attempted_models": [
+        "gemini-3.5-flash"
+      ],
+      "provider_failures_before_success": [],
+      "same_prompt": true,
+      "quality_gate_weakened": false
+    }
+  },
+  "visual_review": {
+    "score": 94,
+    "passed": true,
+    "blockers": [],
+    "findings": [
+      "Alle Szenen auf beiden Plattformen nutzen qualitativ hochwertiges, reales Videomaterial ohne Renderfehler oder KI-Artefakte.",
+      "Die Text-Overlays sind durch das dunkle Pill-Background-Design auf allen Hintergründen hervorragend mobil lesbar.",
+      "Der inhaltliche Bezug zwischen gesprochenem Text und visueller Ebene ist durchgehend schlüssig (Zulassungen, Ladetechnik, Kaufentscheidung, Autohaus).",
+      "Innerhalb jeder Plattform ist jede Szene visuell einzigartig und bietet Abwechslung im Bildfluss."
+    ],
+    "marketing_visual_strengths": [
+      "Starke visuelle Varianz durch den Mix aus Nahaufnahmen (Ladestecker, Ladesäulen), Totalen (Parkplatz/Bestand) und human-centric Szenen (Autohaus, Einstieg ins Fahrzeug).",
+      "Hohe Vertrauenswirkung durch authentische Produkt- und Infrastrukturaufnahmen.",
+      "Perfekte mobile Textlesbarkeit dank konsistentem typografischen Overlay."
+    ],
+    "score_rationale": "Das Bildmaterial erfüllt höchste professionelle Standards für Short-Form-Marketing. Es gibt keine Blocker, Renderfehler oder irreführende Darstellungen. Ein kleiner Abzug erfolgt lediglich, weil in einigen Ladeszenen sehr ähnliche Motive der Ladeinfrastruktur (z. B. Tesla Supercharger) auf beiden Plattformen wiederverwendet wurden, was aber innerhalb der jeweiligen Plattformen vollkommen korrekt und variabel gelöst ist.",
+    "quality_defects": [],
+    "scene_checks": [
+      {
+        "platform": "youtube_shorts",
+        "scene": 1,
+        "visible_subject": "Übersichtsaufnahme eines großen Autoparkplatzes mit zahlreichen Neufahrzeugen",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "youtube_shorts",
+        "scene": 2,
+        "visible_subject": "Nahaufnahme eines eingesteckten Ladekabel-Steckers an der Ladeklappe eines E-Autos",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "youtube_shorts",
+        "scene": 3,
+        "visible_subject": "Detailansicht eines eingehängten Tesla Supercharger-Ladesteckers an der Säule",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "youtube_shorts",
+        "scene": 4,
+        "visible_subject": "Dunkle Limousine beim Ladevorgang an einer Station im Freien",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "youtube_shorts",
+        "scene": 5,
+        "visible_subject": "Frau steigt auf einem Parkplatz in ein hellblaues Kompakt-Elektroauto ein",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "youtube_shorts",
+        "scene": 6,
+        "visible_subject": "Kundin begutachtet den Außenspiegel eines Neuwagens im Autohaus",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "tiktok",
+        "scene": 1,
+        "visible_subject": "Freistehende PowerCharge Ladesäule im Grünen",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "tiktok",
+        "scene": 2,
+        "visible_subject": "Weißes Elektrofahrzeug an der Ladesäule aus tiefem Blickwinkel",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "tiktok",
+        "scene": 3,
+        "visible_subject": "Nahaufnahme des Ladeanschlusses eines grauen Fahrzeugs mit eingestecktem Kabel",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "tiktok",
+        "scene": 4,
+        "visible_subject": "Rote Tesla Supercharger Ladesäule mit eingehängter Ladekupplung",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "tiktok",
+        "scene": 5,
+        "visible_subject": "Hand hält einen Elektroauto-Schnellladestecker (NACS/DC) in die Kamera",
+        "relevant": true,
+        "distinct": true
+      },
+      {
+        "platform": "tiktok",
+        "scene": 6,
+        "visible_subject": "Zwei Personen sitzen freudig im Innenraum eines Neufahrzeugs im Showroom",
+        "relevant": true,
+        "distinct": true
+      }
+    ],
+    "cinematic_export_evidence": {},
+    "scene_export_sha256": {
+      "youtube_shorts": "0654c7da28fcb2641c473ee484eccf97520f59c31c6d3fc5ef5b189b85154c68",
+      "tiktok": "3a9c3b97cb910944a9fa49ad748acbdb9d131af0d3489d5197cc91322c42801e"
+    },
+    "provider": "gemini:gemini-3.5-flash",
+    "reviewed_frames": [
+      "youtube_shorts-scene-01.jpg",
+      "youtube_shorts-scene-02.jpg",
+      "youtube_shorts-scene-03.jpg",
+      "youtube_shorts-scene-04.jpg",
+      "youtube_shorts-scene-05.jpg",
+      "youtube_shorts-scene-06.jpg",
+      "tiktok-scene-01.jpg",
+      "tiktok-scene-02.jpg",
+      "tiktok-scene-03.jpg",
+      "tiktok-scene-04.jpg",
+      "tiktok-scene-05.jpg",
+      "tiktok-scene-06.jpg"
+    ],
+    "score_contract_version": "visual-score-v1",
+    "provider_model_fallback": {
+      "selected_model": "gemini-3.5-flash",
+      "attempted_models": [
+        "gemini-3.5-flash"
+      ],
+      "provider_failures_before_success": [],
+      "same_frames_and_prompt": true,
+      "quality_gate_weakened": false,
+      "fail_closed": true
+    }
+  },
+  "objective_conversion_review": {
+    "passed": true,
+    "score": 83,
+    "action_ok": true,
+    "platform_specific_actions_ok": true,
+    "youtube_action_ok": true,
+    "tiktok_action_ok": true,
+    "required_platforms_present": true,
+    "benefit_hits": [
+      "verifiziert",
+      "konkrete schritte"
+    ],
+    "length_words": 9,
+    "length_ok": true,
+    "consistent_across_platforms": true,
+    "semantic_tail_consistent": true,
+    "platform_contracts_ok": true,
+    "manipulative_pressure": false,
+    "ctas": [
+      "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte."
+    ],
+    "ctas_by_platform": {
+      "youtube_shorts": "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "tiktok": "Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte."
+    },
+    "semantic_tails": [
+      "für verifizierte einordnung und konkrete schritte.",
+      "für verifizierte einordnung und konkrete schritte."
+    ],
+    "quality_gate_weakened": false
+  },
+  "blockers": [],
+  "strengths": [
+    "Faktisch lückenlose Absicherung durch drei unabhängige Medienquellen.",
+    "Plattformgerechte Differenzierung der Calls-to-Action.",
+    "Starke Verknüpfung von Marktstatistik und persönlicher Relevanz für den Zuschauer."
+  ],
+  "repair_instructions": [],
+  "providers": {
+    "marketing": "gemini:gemini-3.5-flash",
+    "visual": "gemini:gemini-3.5-flash",
+    "audio": "groq:whisper-large-v3-objective-score",
+    "conversion": "deterministic-cta-benefit-gate-v1"
+  },
+  "human_review_allowed": true,
+  "quality_gates_weakened": false,
+  "score_calibration": {
+    "provider_scales": "0-1-or-0-10-or-0-100-to-percent",
+    "pronunciation": "objective-transcript-similarity-and-confidence",
+    "sales": "max-independent-judge-and-objective-cta-benefit-score",
+    "overall": "fixed-weight-evidence-score",
+    "spoken_claim_coverage": "minimum-final-script-and-final-media-evidence",
+    "marketing_provider_order": "gemini-retry-first-groq-fallback",
+    "visual_provider_order": "configured-gemini-then-3.6-flash-then-3.5-flash-lite"
+  }
+}

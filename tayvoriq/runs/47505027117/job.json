@@ -1,0 +1,3552 @@
+{
+  "job_id": "20261204_140420_e-autos-liegen-im-november-bei-den-neuzulassungen-knapp-vor-hybriden",
+  "mode": "tayvoriq_context_first_dual_platform_v2",
+  "created_at": "2026-12-04T16:51:57+00:00",
+  "github_run_id": "47377250198",
+  "topic": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+  "language": "Deutsch",
+  "requested_platform": "youtube_tiktok",
+  "target_duration": 35,
+  "approval_status": "PENDING_HUMAN_REVIEW",
+  "render_status": "DONE",
+  "upload_status": "NOT_STARTED_PENDING_HUMAN_APPROVAL",
+  "llm_report": {
+    "source": {
+      "provider": "template:fallback",
+      "fallback": true,
+      "errors": [
+        {
+          "provider": "gemini",
+          "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+        },
+        {
+          "provider": "groq",
+          "error": "404 Client Error: Not Found for url: https://api.groq.com/openai/v1/chat/completions"
+        },
+        {
+          "provider": "huggingface",
+          "error": "HF_TOKEN fehlt"
+        }
+      ]
+    },
+    "rewrite": {
+      "youtube_shorts": {
+        "attempts": [
+          {
+            "provider": "local:source-grounded-context-template",
+            "fallback": true,
+            "errors": [],
+            "router_version": "v10",
+            "attempt": 1
+          }
+        ],
+        "provider_editorial_attempts": 1,
+        "provider_repair_attempted": false,
+        "provider_repair_issues_before": [],
+        "provider_repair_issues_after": [],
+        "selected_provider_issues": [],
+        "selected_payload_issues": [],
+        "initial_issues": [],
+        "final_issues": [],
+        "source_gate_issues": [],
+        "local_fallback_generated": false,
+        "local_editorial_repair_used": false,
+        "repair_strategy": "provider",
+        "repaired_fields": [],
+        "rewrite_version": "v27-topic-safe-cta-runtime",
+        "trend_origin": "manual-or-provider-only",
+        "fallback_policy": "cloud-primary-local-last-resort",
+        "visual_topic_guard": "strict-topic-bound-v23",
+        "spoken_brand_removed": false,
+        "spoken_brand_normalized": "TAYVORIQ=>Tai wo rik",
+        "care_cost_grounding_guard": "standard",
+        "brand_pronunciation": "Tayvorik",
+        "topic_specificity_repaired": false,
+        "topic_specificity_issues_before_repair": [],
+        "topic_specificity_issues_after_repair": [],
+        "topic_specificity_verified_locally": false,
+        "editorial_depth_gate": {
+          "passed": true,
+          "applicable": true,
+          "contract_version": "v1-verified-request-five-answer-recovery",
+          "contract_derived_from_sources": true,
+          "minimum_details_in_script": 3,
+          "available_source_bound_details": 4,
+          "consumed_source_bound_details": 4,
+          "planned_detail_available": false,
+          "planned_detail_consumed": false,
+          "rumor_or_unconfirmed_count": 0,
+          "consumed": [
+            {
+              "group": "confirmed_details",
+              "text": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+              "anchors": [],
+              "matched": [
+                "38 Prozent",
+                "Reine E-Autos"
+              ]
+            },
+            {
+              "group": "confirmed_details",
+              "text": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+              "anchors": [],
+              "matched": [
+                "Laut EY"
+              ]
+            },
+            {
+              "group": "confirmed_details",
+              "text": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+              "anchors": [],
+              "matched": [
+                "37,2 Prozent"
+              ]
+            },
+            {
+              "group": "confirmed_details",
+              "text": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+              "anchors": [],
+              "matched": [
+                "Autokauf Förderbedingungen"
+              ]
+            }
+          ],
+          "missing": [],
+          "blockers": [],
+          "quality_gates_weakened": false
+        },
+        "generic_script_allowed_when_specific_evidence_exists": false,
+        "quality_gates_weakened": false,
+        "universal_platform_cta": "Folge und abonniere TAYVORIQ für verifizierte Tech-Trends, klare Einordnungen und konkrete Schritte.",
+        "platform_gate_validation": {
+          "youtube_shorts": {
+            "passed": true,
+            "required_action": "subscribe"
+          },
+          "tiktok": {
+            "passed": true,
+            "required_action": "follow",
+            "distribution": "manual_after_user_approval"
+          }
+        },
+        "generic_contract_repair": {
+          "version": "v40-human-story-contract-aware-source-field-repair-before-render",
+          "script_words": 60,
+          "repair_target_words": 53,
+          "source_bound_minimum_only": true,
+          "repair_target_met": true,
+          "validator_minimum_words": 51,
+          "quality_gates_weakened": false,
+          "semantic_pre_render_gate": true,
+          "legacy_validator_passed": true,
+          "human_story_contract_applied": false,
+          "source_bound_editorial_preserved": true,
+          "placeholder_language_blocked": true,
+          "boundary": "captured-v25-to-v20-render-call"
+        },
+        "approval_status": "PENDING_REVIEW",
+        "upload_status": "NOT_STARTED_PENDING_APPROVAL",
+        "platform_cta_contract": {
+          "version": "v4-platform-specific-editorial-storytelling",
+          "platform": "youtube_shorts",
+          "cta": "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "source_bound_viewer_value": false,
+          "viewer_value": "",
+          "next_video_bridge": "",
+          "youtube_uses_subscribe_only": true,
+          "tiktok_uses_follow_only": true,
+          "llm_action_allowed": false,
+          "voice_and_captions_share_editorial_source": true,
+          "visible_script_audio_overlay_same_source": true,
+          "overlay_repeats_full_voiceover": false,
+          "quality_gates_weakened": false
+        },
+        "editorial_visual_standard": {
+          "version": "tayvoriq-editorial-visual-standard-v1",
+          "topic": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "domain": "technology",
+          "treatment_id": "HUMAN_WORKFLOW",
+          "visual_signature": "9dc9d09a1af055df",
+          "platform": "youtube_shorts",
+          "platform_specific_master_required": true,
+          "same_master_reuse_forbidden": true,
+          "full_voiceover_as_overlay_forbidden": true,
+          "supporting_callouts_only": true,
+          "random_decorative_visuals_forbidden": true,
+          "filler_scenes_forbidden": true,
+          "explanatory_graphics_enabled": true,
+          "music_arc": "restrained opening -> explanatory space -> measured tension -> resolve",
+          "music_policy": "No generic continuous loop. Use silence plus sparse accents unless a topic-appropriate licensed bed is explicitly configured.",
+          "voice_priority": true,
+          "quality_gates_weakened": false
+        },
+        "editorial_quality_gate": {
+          "version": "tayvoriq-editorial-visual-standard-v1",
+          "passed": true,
+          "issues": [],
+          "checklist": {
+            "interesting": true,
+            "beginner_clear": true,
+            "voice_pacing": true,
+            "visual_explanatory": true,
+            "visually_distinct": true,
+            "no_filler": true,
+            "watch_to_end": true
+          },
+          "metrics": {
+            "scene_count": 7,
+            "unique_visual_queries": 7,
+            "unique_visual_types": 7,
+            "callout_count": 3,
+            "script_words": 56,
+            "estimated_wpm": 97.5,
+            "duration_spread_seconds": 1.7,
+            "generated_explainer_scenes": 0
+          }
+        },
+        "platform_story_profile": {
+          "platform": "youtube_shorts",
+          "beats": [
+            "hook",
+            "context",
+            "explanation",
+            "evidence",
+            "development_problem",
+            "key_insight",
+            "consequence_outlook"
+          ],
+          "scene_count": 7,
+          "narrative_priority": "context, evidence and explanatory depth",
+          "estimated_wpm": 97.5,
+          "preferred_wpm": [
+            108,
+            138
+          ],
+          "hard_max_wpm": 160,
+          "caption_policy": "readable full captions plus sparse semantic callouts",
+          "cutting_policy": "idea-driven cuts; important explanatory shots may hold longer"
+        }
+      },
+      "tiktok": {
+        "source": "verified-pre-voice-checkpoint",
+        "checkpoint_sha256": "27d3fdce6b813a169076fed3987186b631a0d6a19bf2731571bbd7ca85284484",
+        "short_tiktok_cta": true,
+        "quality_gates_weakened": false
+      }
+    }
+  },
+  "quality_report": {
+    "passed": true,
+    "reason": "VOICE_REVISION_REAUDIT_REQUIRED",
+    "deterministic_passed": true,
+    "preapproval_ai_audit": {
+      "passed": true,
+      "scores": {
+        "factual_accuracy": 98,
+        "pronunciation": 98,
+        "marketing": 92,
+        "sales": 94,
+        "platform_fit": 96,
+        "visual": 94,
+        "overall": 95
+      },
+      "blockers": []
+    },
+    "audit_persistence_version": "v2-repeatable-existing-render"
+  },
+  "text_package": {
+    "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+    "category": "technology_ai",
+    "trend_angle": "Welche konkrete Veränderung hinter E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden wirklich steckt.",
+    "trend_signal": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+    "named_entities": [],
+    "why_now": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+    "affected_groups": [
+      "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent."
+    ],
+    "viewer_test": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung.",
+    "series_next": "",
+    "hook": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+    "script": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+    "cta": "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+    "scenes": [
+      {
+        "duration_seconds": 5.0,
+        "visual_query": "electric cars parked at car dealership",
+        "overlay_text": "",
+        "spoken_chunk": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen."
+      },
+      {
+        "duration_seconds": 5.0,
+        "visual_query": "electric vehicle plugged into a charging station",
+        "overlay_text": "",
+        "spoken_chunk": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie."
+      },
+      {
+        "duration_seconds": 5.0,
+        "visual_query": "hybrid car driving city street",
+        "overlay_text": "",
+        "spoken_chunk": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent."
+      },
+      {
+        "duration_seconds": 5.0,
+        "visual_query": "electric vehicle driving into public charging station",
+        "overlay_text": "",
+        "spoken_chunk": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze."
+      },
+      {
+        "duration_seconds": 5.0,
+        "visual_query": "driver plugs car charging cable close up",
+        "overlay_text": "",
+        "spoken_chunk": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung."
+      },
+      {
+        "duration_seconds": 5.0,
+        "visual_query": "customer inspecting an electric car at dealership",
+        "overlay_text": "",
+        "spoken_chunk": "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte."
+      }
+    ],
+    "youtube_metadata": {
+      "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+      "description": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. #TAYVORIQ #Trendjagd #Technologie #KI",
+      "hashtags": [
+        "#TAYVORIQ",
+        "#Trendjagd",
+        "#Technologie",
+        "#KI"
+      ],
+      "tags": [
+        "technology_ai",
+        "TAYVORIQ",
+        "Trendjagd",
+        "Shorts"
+      ]
+    },
+    "fallback_used": true,
+    "language": "Deutsch",
+    "platform": "youtube_shorts",
+    "target_duration": 35,
+    "llm_provider": "template:fallback",
+    "viewer_questions": {
+      "what_happened": "Aktuelle Meldungen richten Aufmerksamkeit auf E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden.",
+      "why_should_i_care": "Aus einer Ankündigung kann gerade eine praktisch relevante Veränderung werden.",
+      "what_changes_for_me": "Achte auf bestätigte Funktionen, Termin und konkrete Alltagsfolge.",
+      "what_is_certain": "Sicher ist nur der nachvollziehbar bestätigte Kern der Meldung.",
+      "what_is_uncertain": "Offen bleibt, wie stark und wie schnell sich die Entwicklung tatsächlich auswirkt.",
+      "what_should_i_watch": "Achte auf bestätigte Funktionen, Termin und konkrete Alltagsfolge."
+    },
+    "editorial_answers": {
+      "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+      "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+      "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+      "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+      "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung."
+    },
+    "editorial_repair_strategy": "verified-request-canonical-no-reexpand",
+    "source_context": {
+      "verified_at": "2026-12-03T21:30:11.930992Z",
+      "independent_news_count": 3,
+      "sources": [
+        {
+          "publisher": "tagesschau.de",
+          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
+          "supports": "Im November 2026 waren 38,0 Prozent der Neuzulassungen in Deutschland reine E-Autos, im Vorjahresmonat 22,2 Prozent. Hybride erreichten 37,2 Prozent, darunter Plug-in-Hybride mit 12,1 Prozent aller Neuzulassungen. EY führt den Nachfrageanstieg auf die staatliche Prämie zurück. Eine Korrektur stellt klar, dass E-Autos bereits im August 2023 einmal vor Hybriden lagen.",
+          "published_at": "2026-12-03T14:35:00+01:00",
+          "reporting_origin": "tagesschau.de, redaktioneller Bericht zu KBA-Neuzulassungen mit Berichtigung"
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/elektroautos-boomen-in-deutschland-wie-lange-noch-ce7851dddd8cf521",
+          "supports": "Reuters nennt auf Basis der KBA-Daten für November einen Anteil von 38 Prozent für reine E-Autos in Deutschland. Dazu kommen Plug-in-Hybride; gemeinsam liegen beide bei rund 50 Prozent. EY sieht die staatliche Förderung als Treiber, während der VDIK auch robuste Flottennachfrage sieht.",
+          "published_at": "2026-12-03T13:45:00+01:00",
+          "reporting_origin": "Reuters, Bericht von Ilona Wissenbach zum KBA und Stellungnahmen aus der Branche"
+        },
+        {
+          "publisher": "ecomento.de",
+          "url": "https://ecomento.de/2026/12/03/elektroauto-hybridauto-neuzulassungen-november-2026/",
+          "supports": "Der Datenbericht nennt 99.389 reine Elektro-Pkw und 97.229 Hybrid-Pkw bei den deutschen Neuzulassungen im November 2026. Das entspricht Anteilen von 38,0 und 37,2 Prozent. Von den Hybrid-Pkw waren 31.578 Plug-in-Hybride.",
+          "published_at": "2026-12-03T00:00:00+01:00",
+          "reporting_origin": "ecomento.de, Datenbericht von Thomas Langenbucher"
+        }
+      ],
+      "fallback_editorial_answers": {
+        "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+        "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+        "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+        "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+        "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung."
+      },
+      "retention_v5": {
+        "viral_potential": 84,
+        "tayvoriq_fit": 94,
+        "novelty_score": 91,
+        "series_fit_score": 82,
+        "return_viewer_score": 86,
+        "follow_conversion_potential": 84,
+        "open_loop_potential": 62,
+        "proposed_series_id": "",
+        "proposed_series_name": "",
+        "next_episode_candidate": "",
+        "recommended_cta_type": "EXPERTISE",
+        "primary_hook": "Fast vier von zehn Neuzulassungen im November waren reine E-Autos.",
+        "viewer_question": "Wie knapp lagen reine E-Autos vor Hybriden und was treibt den Anstieg?",
+        "explanation_core": "In Deutschland waren im November 38 Prozent der neu zugelassenen Pkw reine E-Autos. Hybridfahrzeuge kamen auf 37,2 Prozent, darin enthalten sind die Plug-in-Hybride.",
+        "surprise_or_reframe": "Der Elektroanteil lag im Vorjahresmonat noch bei 22,2 Prozent. EY sieht in der staatlichen Prämie einen wichtigen Treiber der höheren Nachfrage.",
+        "practical_relevance": "Wenn du einen Neuwagen suchst, prüfe, ob die Förderung und die Lademöglichkeiten zu deinem Alltag passen.",
+        "follow_reason": "TAYVORIQ erklärt, wie sich die Zulassungszahlen und Förderbedingungen auf die Auswahl von Neuwagen auswirken.",
+        "open_loop": "",
+        "open_loop_status": "NONE",
+        "cta_type": "EXPERTISE",
+        "cta_text": "Folge TAYVORIQ für weitere Vergleiche zu Elektroautos, Hybriden und dem Laden im Alltag.",
+        "trend_selection_score": 87
+      },
+      "growth_v2": {
+        "growth_score": 87,
+        "binding_score": 92,
+        "priority_score": 88,
+        "tier": "primary",
+        "series_candidate": false,
+        "targets": "10k/20k/50k/100k are optimization targets, never guarantees"
+      },
+      "claim_coherence": {
+        "passed": true,
+        "reasons": []
+      },
+      "audience_growth_v3": {
+        "subscriber_conversion_score": 81,
+        "returning_viewer_score": 85,
+        "continuation_score": 68,
+        "hook_strength_score": 55,
+        "standalone_payoff_score": 94,
+        "selection_priority_score": 86,
+        "promotion_test_candidate": true,
+        "promotion_requires_observed_performance": true,
+        "paid_boost_auto_enabled": false,
+        "optimization_goal": "turn qualified viewers into returning viewers and followers without weakening quality gates"
+      },
+      "duplicate_check": {
+        "state": "PASSED",
+        "content_fingerprint_sha256": "1cc481b8238f0bfec7158282192cea8472223c418e7395ef153117cacb9e568b",
+        "history_candidates_checked": 82
+      },
+      "reach_gate": {
+        "policy": "REGIONAL_GERMANY_CHANNEL_EVIDENCE_V2",
+        "scope": "germany",
+        "local_only_rejected": false,
+        "reach_score": 112
+      }
+    },
+    "viewer_payoff": "Du erhältst verifizierte Einordnung und den nächsten konkreten Schritt.",
+    "script_body": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung.",
+    "pronunciation_map": {
+      "TAYVORIQ": "Tayvorik"
+    },
+    "context_metrics": {
+      "cta_start_ratio": 0.783,
+      "body_words": 47,
+      "cta_words": 13,
+      "editorial_body_words": 47,
+      "script_words": 60,
+      "minimum_script_words": 51,
+      "maximum_script_words": 63,
+      "validator_minimum_words": 51,
+      "semantic_pre_render_gate": true,
+      "retention_contract_v5_locked": true,
+      "follow_conversion_gate": "PASS",
+      "return_viewer_gate": "PASS",
+      "audible_cta_budget_compaction": []
+    },
+    "trend_origin": "manual-or-provider-only",
+    "fallback_policy": "cloud-primary-local-last-resort",
+    "visual_topic_guard": "strict-topic-bound-v23",
+    "editorial_depth_gate": {
+      "passed": true,
+      "applicable": true,
+      "contract_version": "v1-verified-request-five-answer-recovery",
+      "contract_derived_from_sources": true,
+      "minimum_details_in_script": 3,
+      "available_source_bound_details": 4,
+      "consumed_source_bound_details": 4,
+      "planned_detail_available": false,
+      "planned_detail_consumed": false,
+      "rumor_or_unconfirmed_count": 0,
+      "consumed": [
+        {
+          "group": "confirmed_details",
+          "text": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+          "anchors": [],
+          "matched": [
+            "38 Prozent",
+            "Reine E-Autos"
+          ]
+        },
+        {
+          "group": "confirmed_details",
+          "text": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+          "anchors": [],
+          "matched": [
+            "Laut EY"
+          ]
+        },
+        {
+          "group": "confirmed_details",
+          "text": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+          "anchors": [],
+          "matched": [
+            "37,2 Prozent"
+          ]
+        },
+        {
+          "group": "confirmed_details",
+          "text": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+          "anchors": [],
+          "matched": [
+            "Autokauf Förderbedingungen"
+          ]
+        }
+      ],
+      "missing": [],
+      "blockers": [],
+      "quality_gates_weakened": false
+    },
+    "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+    "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+    "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+    "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+    "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung.",
+    "universal_platform_cta": true,
+    "shared_master_render_requested": true,
+    "approval_status": "PENDING_REVIEW",
+    "upload_status": "NOT_STARTED_PENDING_APPROVAL",
+    "instagram_status": "NOT_CONFIGURED_EXCLUDED",
+    "content_editor_version": "v27-topic-safe-cta-runtime",
+    "final_package_contract": {
+      "version": "v27-topic-safe-cta-runtime",
+      "word_count": 59,
+      "minimum_words": 51,
+      "maximum_words": 63,
+      "quality_gates_weakened": false
+    },
+    "platform_gate_validation": {
+      "youtube_shorts": {
+        "passed": true,
+        "required_action": "subscribe"
+      },
+      "tiktok": {
+        "passed": true,
+        "required_action": "follow",
+        "distribution": "manual_after_user_approval"
+      },
+      "platform_action": {
+        "passed": true,
+        "platform": "youtube_shorts",
+        "expected_prefix": "abonniere diesen kanal"
+      }
+    },
+    "source_bound_editorial_compiler": "verified-request-canonical-v2",
+    "authoritative_editorial_prevalidation_lock": {
+      "version": "v2-single-source-bound-prevalidation",
+      "body_words": 47,
+      "source_context_changed": false,
+      "quality_gates_weakened": false
+    },
+    "series_id": null,
+    "series_name": null,
+    "episode_id": null,
+    "episode_number": null,
+    "continuity_hook": null,
+    "next_episode_candidate": null,
+    "primary_hook": "Fast vier von zehn Neuzulassungen im November waren reine E-Autos.",
+    "viewer_question": "Wie knapp lagen reine E-Autos vor Hybriden und was treibt den Anstieg?",
+    "explanation_core": "In Deutschland waren im November 38 Prozent der neu zugelassenen Pkw reine E-Autos. Hybridfahrzeuge kamen auf 37,2 Prozent, darin enthalten sind die Plug-in-Hybride.",
+    "surprise_or_reframe": "Der Elektroanteil lag im Vorjahresmonat noch bei 22,2 Prozent. EY sieht in der staatlichen Prämie einen wichtigen Treiber der höheren Nachfrage.",
+    "practical_relevance": "Wenn du einen Neuwagen suchst, prüfe, ob die Förderung und die Lademöglichkeiten zu deinem Alltag passen.",
+    "follow_reason": "TAYVORIQ erklärt, wie sich die Zulassungszahlen und Förderbedingungen auf die Auswahl von Neuwagen auswirken.",
+    "open_loop": "",
+    "open_loop_status": "NONE",
+    "cta_type": "EXPERTISE",
+    "cta_text": "abonnier TAYVORIQ für weitere Vergleiche zu Elektroautos, Hybriden und dem Laden im Alltag.",
+    "audible_cta_compacted": false,
+    "audible_cta_word_count": 13,
+    "retention_contract_v5": {
+      "schema_version": "tayvoriq-retention-v5",
+      "contract_mode": "native_v5",
+      "request_id": "telegram-4060-trend-1",
+      "topic": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+      "trend_scope": "mobility_energy",
+      "content_angle": "Die neue KBA-Zulassungsstatistik für Deutschland und ihre Bedeutung für die Kaufentscheidung einordnen.",
+      "source_context_sha256": "093304d5d027a436f0e3ef263d838f5b0ff8817148582397099e5d579626ce7e",
+      "series_id": null,
+      "series_name": null,
+      "episode_id": null,
+      "episode_number": null,
+      "continuity_hook": null,
+      "next_episode_candidate": null,
+      "primary_hook": "Fast vier von zehn Neuzulassungen im November waren reine E-Autos.",
+      "viewer_question": "Wie knapp lagen reine E-Autos vor Hybriden und was treibt den Anstieg?",
+      "explanation_core": "In Deutschland waren im November 38 Prozent der neu zugelassenen Pkw reine E-Autos. Hybridfahrzeuge kamen auf 37,2 Prozent, darin enthalten sind die Plug-in-Hybride.",
+      "surprise_or_reframe": "Der Elektroanteil lag im Vorjahresmonat noch bei 22,2 Prozent. EY sieht in der staatlichen Prämie einen wichtigen Treiber der höheren Nachfrage.",
+      "practical_relevance": "Wenn du einen Neuwagen suchst, prüfe, ob die Förderung und die Lademöglichkeiten zu deinem Alltag passen.",
+      "follow_reason": "TAYVORIQ erklärt, wie sich die Zulassungszahlen und Förderbedingungen auf die Auswahl von Neuwagen auswirken.",
+      "open_loop": "",
+      "open_loop_status": "NONE",
+      "cta_type": "EXPERTISE",
+      "cta_text": "Folge TAYVORIQ für weitere Vergleiche zu Elektroautos, Hybriden und dem Laden im Alltag.",
+      "next_episode_queue_status": null,
+      "sensitive_story": false,
+      "approved_story_body": null,
+      "editorial_story_contract_version": 0,
+      "quality_gates_weakened": false,
+      "lifecycle_state": "RETENTION_CONTRACT_LOCKED",
+      "follow_conversion_gate": {
+        "result": "PASS",
+        "repair": null,
+        "issues": []
+      },
+      "story_depth_gate": {
+        "result": "PASS",
+        "repair": null,
+        "issues": []
+      },
+      "contract_sha256": "f86f753aefc806ddfd3e1e4f25b2a8da5f0d05b4b50e04301626e4524a1b18fd"
+    },
+    "follow_conversion_gate": {
+      "result": "PASS",
+      "repair": null,
+      "issues": []
+    },
+    "return_viewer_gate": {
+      "result": "PASS",
+      "issues": []
+    },
+    "story_depth_gate": {
+      "result": "PASS",
+      "repair": null,
+      "issues": []
+    },
+    "approved_story_body": null,
+    "editorial_story_contract_version": 0,
+    "retention_contract_locked": true,
+    "generic_contract_repair": {
+      "version": "v40-human-story-contract-aware-source-field-repair-before-render",
+      "script_words": 60,
+      "repair_target_words": 53,
+      "source_bound_minimum_only": true,
+      "repair_target_met": true,
+      "validator_minimum_words": 51,
+      "quality_gates_weakened": false,
+      "semantic_pre_render_gate": true,
+      "legacy_validator_passed": true,
+      "human_story_contract_applied": false,
+      "source_bound_editorial_preserved": true,
+      "placeholder_language_blocked": true,
+      "boundary": "captured-v25-to-v20-render-call"
+    },
+    "authoritative_editorial_lock": {
+      "version": "v2-v11-source-bound-pre-and-postcondition",
+      "body_words": 47,
+      "source_context_preserved": true,
+      "approved_source_restored": false,
+      "bounded_shortfall_drift_accepted": false,
+      "quality_gates_weakened": false
+    },
+    "golden_quality_floor": {
+      "version": "v1",
+      "passed": true,
+      "accepted_quality_may_not_regress": true,
+      "operator_rejections_are_negative_fixtures": true,
+      "quality_gates_weakened": false
+    },
+    "pronunciation_contract": {
+      "version": "v4-human-natural-explanatory-narrator",
+      "visible_script_preserved": true,
+      "terms": {},
+      "voice_router": "chatterbox-v3-human-narrator-v28",
+      "artificial_compound_splitting": false,
+      "narrator_pitch_shift_applied": false,
+      "calm_explanatory_pacing_required": true,
+      "max_atempo": 1.2,
+      "audio_end_padding_seconds": 0.55,
+      "quality_gates_weakened": false
+    },
+    "platform_cta_contract": {
+      "version": "v4-platform-specific-editorial-storytelling",
+      "platform": "youtube_shorts",
+      "cta": "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "source_bound_viewer_value": false,
+      "viewer_value": "",
+      "next_video_bridge": "",
+      "youtube_uses_subscribe_only": true,
+      "tiktok_uses_follow_only": true,
+      "llm_action_allowed": false,
+      "voice_and_captions_share_editorial_source": true,
+      "visible_script_audio_overlay_same_source": true,
+      "overlay_repeats_full_voiceover": false,
+      "quality_gates_weakened": false
+    },
+    "editorial_visual_standard": {
+      "version": "tayvoriq-editorial-visual-standard-v1",
+      "topic": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+      "domain": "technology",
+      "treatment_id": "HUMAN_WORKFLOW",
+      "visual_signature": "9dc9d09a1af055df",
+      "platform": "youtube_shorts",
+      "platform_specific_master_required": true,
+      "same_master_reuse_forbidden": true,
+      "full_voiceover_as_overlay_forbidden": true,
+      "supporting_callouts_only": true,
+      "random_decorative_visuals_forbidden": true,
+      "filler_scenes_forbidden": true,
+      "explanatory_graphics_enabled": true,
+      "music_arc": "restrained opening -> explanatory space -> measured tension -> resolve",
+      "music_policy": "No generic continuous loop. Use silence plus sparse accents unless a topic-appropriate licensed bed is explicitly configured.",
+      "voice_priority": true,
+      "quality_gates_weakened": false
+    },
+    "platform_story_profile": {
+      "platform": "youtube_shorts",
+      "beats": [
+        "hook",
+        "context",
+        "explanation",
+        "evidence",
+        "development_problem",
+        "key_insight",
+        "consequence_outlook"
+      ],
+      "scene_count": 7,
+      "narrative_priority": "context, evidence and explanatory depth",
+      "estimated_wpm": 97.5,
+      "preferred_wpm": [
+        108,
+        138
+      ],
+      "hard_max_wpm": 160,
+      "caption_policy": "readable full captions plus sparse semantic callouts",
+      "cutting_policy": "idea-driven cuts; important explanatory shots may hold longer"
+    },
+    "editorial_quality_gate": {
+      "version": "tayvoriq-editorial-visual-standard-v1",
+      "passed": true,
+      "issues": [],
+      "checklist": {
+        "interesting": true,
+        "beginner_clear": true,
+        "voice_pacing": true,
+        "visual_explanatory": true,
+        "visually_distinct": true,
+        "no_filler": true,
+        "watch_to_end": true
+      },
+      "metrics": {
+        "scene_count": 7,
+        "unique_visual_queries": 7,
+        "unique_visual_types": 7,
+        "callout_count": 3,
+        "script_words": 56,
+        "estimated_wpm": 97.5,
+        "duration_spread_seconds": 1.7,
+        "generated_explainer_scenes": 0
+      }
+    },
+    "tiktok_metadata": {
+      "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+      "caption": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. #TAYVORIQ #Trendjagd #Technologie #KI",
+      "hashtags": [
+        "#TAYVORIQ",
+        "#Trendjagd",
+        "#Technologie",
+        "#KI"
+      ],
+      "privacy_default": "PUBLIC_TO_EVERYONE",
+      "review_visibility": "PUBLIC_REVIEW_AFTER_APPROVAL"
+    },
+    "speech_preflight": {
+      "passed": true,
+      "visible_script_preserved": true,
+      "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+      "number_replacements": {
+        "38": "achtunddreißig",
+        "37,2": "siebenunddreißig Komma zwei"
+      },
+      "brand_spoken": false,
+      "brand_pronunciation": "TAYVORIQ=>Tayvorik",
+      "version": "v24-visible-to-tts-number-and-brand-proof",
+      "brand_replacements": {
+        "TAYVORIQ": "Tayvorik"
+      },
+      "brand_normalization_version": "final-v20-tayvorik-v1"
+    }
+  },
+  "variants": {
+    "youtube_shorts": {
+      "text_package": {
+        "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+        "category": "technology_ai",
+        "trend_angle": "Welche konkrete Veränderung hinter E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden wirklich steckt.",
+        "trend_signal": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+        "named_entities": [],
+        "why_now": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+        "affected_groups": [
+          "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent."
+        ],
+        "viewer_test": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung.",
+        "series_next": "",
+        "hook": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+        "script": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "cta": "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "scenes": [
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "electric cars parked at car dealership",
+            "overlay_text": "",
+            "spoken_chunk": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen."
+          },
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "electric vehicle plugged into a charging station",
+            "overlay_text": "",
+            "spoken_chunk": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie."
+          },
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "hybrid car driving city street",
+            "overlay_text": "",
+            "spoken_chunk": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent."
+          },
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "electric vehicle driving into public charging station",
+            "overlay_text": "",
+            "spoken_chunk": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze."
+          },
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "driver plugs car charging cable close up",
+            "overlay_text": "",
+            "spoken_chunk": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung."
+          },
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "customer inspecting an electric car at dealership",
+            "overlay_text": "",
+            "spoken_chunk": "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte."
+          }
+        ],
+        "youtube_metadata": {
+          "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "description": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. #TAYVORIQ #Trendjagd #Technologie #KI",
+          "hashtags": [
+            "#TAYVORIQ",
+            "#Trendjagd",
+            "#Technologie",
+            "#KI"
+          ],
+          "tags": [
+            "technology_ai",
+            "TAYVORIQ",
+            "Trendjagd",
+            "Shorts"
+          ]
+        },
+        "fallback_used": true,
+        "language": "Deutsch",
+        "platform": "youtube_shorts",
+        "target_duration": 35,
+        "llm_provider": "template:fallback",
+        "viewer_questions": {
+          "what_happened": "Aktuelle Meldungen richten Aufmerksamkeit auf E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden.",
+          "why_should_i_care": "Aus einer Ankündigung kann gerade eine praktisch relevante Veränderung werden.",
+          "what_changes_for_me": "Achte auf bestätigte Funktionen, Termin und konkrete Alltagsfolge.",
+          "what_is_certain": "Sicher ist nur der nachvollziehbar bestätigte Kern der Meldung.",
+          "what_is_uncertain": "Offen bleibt, wie stark und wie schnell sich die Entwicklung tatsächlich auswirkt.",
+          "what_should_i_watch": "Achte auf bestätigte Funktionen, Termin und konkrete Alltagsfolge."
+        },
+        "editorial_answers": {
+          "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+          "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+          "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+          "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+          "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung."
+        },
+        "editorial_repair_strategy": "verified-request-canonical-no-reexpand",
+        "source_context": {
+          "verified_at": "2026-12-03T21:30:11.930992Z",
+          "independent_news_count": 3,
+          "sources": [
+            {
+              "publisher": "tagesschau.de",
+              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
+              "supports": "Im November 2026 waren 38,0 Prozent der Neuzulassungen in Deutschland reine E-Autos, im Vorjahresmonat 22,2 Prozent. Hybride erreichten 37,2 Prozent, darunter Plug-in-Hybride mit 12,1 Prozent aller Neuzulassungen. EY führt den Nachfrageanstieg auf die staatliche Prämie zurück. Eine Korrektur stellt klar, dass E-Autos bereits im August 2023 einmal vor Hybriden lagen.",
+              "published_at": "2026-12-03T14:35:00+01:00",
+              "reporting_origin": "tagesschau.de, redaktioneller Bericht zu KBA-Neuzulassungen mit Berichtigung"
+            },
+            {
+              "publisher": "Reuters",
+              "url": "https://de.marketscreener.com/boerse-nachrichten/elektroautos-boomen-in-deutschland-wie-lange-noch-ce7851dddd8cf521",
+              "supports": "Reuters nennt auf Basis der KBA-Daten für November einen Anteil von 38 Prozent für reine E-Autos in Deutschland. Dazu kommen Plug-in-Hybride; gemeinsam liegen beide bei rund 50 Prozent. EY sieht die staatliche Förderung als Treiber, während der VDIK auch robuste Flottennachfrage sieht.",
+              "published_at": "2026-12-03T13:45:00+01:00",
+              "reporting_origin": "Reuters, Bericht von Ilona Wissenbach zum KBA und Stellungnahmen aus der Branche"
+            },
+            {
+              "publisher": "ecomento.de",
+              "url": "https://ecomento.de/2026/12/03/elektroauto-hybridauto-neuzulassungen-november-2026/",
+              "supports": "Der Datenbericht nennt 99.389 reine Elektro-Pkw und 97.229 Hybrid-Pkw bei den deutschen Neuzulassungen im November 2026. Das entspricht Anteilen von 38,0 und 37,2 Prozent. Von den Hybrid-Pkw waren 31.578 Plug-in-Hybride.",
+              "published_at": "2026-12-03T00:00:00+01:00",
+              "reporting_origin": "ecomento.de, Datenbericht von Thomas Langenbucher"
+            }
+          ],
+          "fallback_editorial_answers": {
+            "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+            "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+            "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+            "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+            "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung."
+          },
+          "retention_v5": {
+            "viral_potential": 84,
+            "tayvoriq_fit": 94,
+            "novelty_score": 91,
+            "series_fit_score": 82,
+            "return_viewer_score": 86,
+            "follow_conversion_potential": 84,
+            "open_loop_potential": 62,
+            "proposed_series_id": "",
+            "proposed_series_name": "",
+            "next_episode_candidate": "",
+            "recommended_cta_type": "EXPERTISE",
+            "primary_hook": "Fast vier von zehn Neuzulassungen im November waren reine E-Autos.",
+            "viewer_question": "Wie knapp lagen reine E-Autos vor Hybriden und was treibt den Anstieg?",
+            "explanation_core": "In Deutschland waren im November 38 Prozent der neu zugelassenen Pkw reine E-Autos. Hybridfahrzeuge kamen auf 37,2 Prozent, darin enthalten sind die Plug-in-Hybride.",
+            "surprise_or_reframe": "Der Elektroanteil lag im Vorjahresmonat noch bei 22,2 Prozent. EY sieht in der staatlichen Prämie einen wichtigen Treiber der höheren Nachfrage.",
+            "practical_relevance": "Wenn du einen Neuwagen suchst, prüfe, ob die Förderung und die Lademöglichkeiten zu deinem Alltag passen.",
+            "follow_reason": "TAYVORIQ erklärt, wie sich die Zulassungszahlen und Förderbedingungen auf die Auswahl von Neuwagen auswirken.",
+            "open_loop": "",
+            "open_loop_status": "NONE",
+            "cta_type": "EXPERTISE",
+            "cta_text": "Folge TAYVORIQ für weitere Vergleiche zu Elektroautos, Hybriden und dem Laden im Alltag.",
+            "trend_selection_score": 87
+          },
+          "growth_v2": {
+            "growth_score": 87,
+            "binding_score": 92,
+            "priority_score": 88,
+            "tier": "primary",
+            "series_candidate": false,
+            "targets": "10k/20k/50k/100k are optimization targets, never guarantees"
+          },
+          "claim_coherence": {
+            "passed": true,
+            "reasons": []
+          },
+          "audience_growth_v3": {
+            "subscriber_conversion_score": 81,
+            "returning_viewer_score": 85,
+            "continuation_score": 68,
+            "hook_strength_score": 55,
+            "standalone_payoff_score": 94,
+            "selection_priority_score": 86,
+            "promotion_test_candidate": true,
+            "promotion_requires_observed_performance": true,
+            "paid_boost_auto_enabled": false,
+            "optimization_goal": "turn qualified viewers into returning viewers and followers without weakening quality gates"
+          },
+          "duplicate_check": {
+            "state": "PASSED",
+            "content_fingerprint_sha256": "1cc481b8238f0bfec7158282192cea8472223c418e7395ef153117cacb9e568b",
+            "history_candidates_checked": 82
+          },
+          "reach_gate": {
+            "policy": "REGIONAL_GERMANY_CHANNEL_EVIDENCE_V2",
+            "scope": "germany",
+            "local_only_rejected": false,
+            "reach_score": 112
+          }
+        },
+        "viewer_payoff": "Du erhältst verifizierte Einordnung und den nächsten konkreten Schritt.",
+        "script_body": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung.",
+        "pronunciation_map": {
+          "TAYVORIQ": "Tayvorik"
+        },
+        "context_metrics": {
+          "cta_start_ratio": 0.783,
+          "body_words": 47,
+          "cta_words": 13,
+          "editorial_body_words": 47,
+          "script_words": 60,
+          "minimum_script_words": 51,
+          "maximum_script_words": 63,
+          "validator_minimum_words": 51,
+          "semantic_pre_render_gate": true,
+          "retention_contract_v5_locked": true,
+          "follow_conversion_gate": "PASS",
+          "return_viewer_gate": "PASS",
+          "audible_cta_budget_compaction": []
+        },
+        "trend_origin": "manual-or-provider-only",
+        "fallback_policy": "cloud-primary-local-last-resort",
+        "visual_topic_guard": "strict-topic-bound-v23",
+        "editorial_depth_gate": {
+          "passed": true,
+          "applicable": true,
+          "contract_version": "v1-verified-request-five-answer-recovery",
+          "contract_derived_from_sources": true,
+          "minimum_details_in_script": 3,
+          "available_source_bound_details": 4,
+          "consumed_source_bound_details": 4,
+          "planned_detail_available": false,
+          "planned_detail_consumed": false,
+          "rumor_or_unconfirmed_count": 0,
+          "consumed": [
+            {
+              "group": "confirmed_details",
+              "text": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+              "anchors": [],
+              "matched": [
+                "38 Prozent",
+                "Reine E-Autos"
+              ]
+            },
+            {
+              "group": "confirmed_details",
+              "text": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+              "anchors": [],
+              "matched": [
+                "Laut EY"
+              ]
+            },
+            {
+              "group": "confirmed_details",
+              "text": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+              "anchors": [],
+              "matched": [
+                "37,2 Prozent"
+              ]
+            },
+            {
+              "group": "confirmed_details",
+              "text": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+              "anchors": [],
+              "matched": [
+                "Autokauf Förderbedingungen"
+              ]
+            }
+          ],
+          "missing": [],
+          "blockers": [],
+          "quality_gates_weakened": false
+        },
+        "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+        "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+        "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+        "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+        "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung.",
+        "universal_platform_cta": true,
+        "shared_master_render_requested": true,
+        "approval_status": "PENDING_REVIEW",
+        "upload_status": "NOT_STARTED_PENDING_APPROVAL",
+        "instagram_status": "NOT_CONFIGURED_EXCLUDED",
+        "content_editor_version": "v27-topic-safe-cta-runtime",
+        "final_package_contract": {
+          "version": "v27-topic-safe-cta-runtime",
+          "word_count": 59,
+          "minimum_words": 51,
+          "maximum_words": 63,
+          "quality_gates_weakened": false
+        },
+        "platform_gate_validation": {
+          "platform_action": {
+            "passed": false,
+            "platform": "youtube_shorts",
+            "expected_prefix": "abonniere tayvoriq"
+          },
+          "verified_benefit": {
+            "passed": true,
+            "required": [
+              "verifiziert",
+              "konkrete schritte"
+            ],
+            "accepted_viewer_value_markers": [
+              "konkret",
+              "warnlag",
+              "reisehinweis",
+              "prüf"
+            ],
+            "matched_viewer_value_markers": [
+              "konkret"
+            ],
+            "source_bound_alternatives_allowed": true
+          },
+          "ethical_length": {
+            "passed": true,
+            "word_count": 9,
+            "manipulative_pressure": false
+          }
+        },
+        "source_bound_editorial_compiler": "verified-request-canonical-v2",
+        "authoritative_editorial_prevalidation_lock": {
+          "version": "v2-single-source-bound-prevalidation",
+          "body_words": 47,
+          "source_context_changed": false,
+          "quality_gates_weakened": false
+        },
+        "series_id": null,
+        "series_name": null,
+        "episode_id": null,
+        "episode_number": null,
+        "continuity_hook": null,
+        "next_episode_candidate": null,
+        "primary_hook": "Fast vier von zehn Neuzulassungen im November waren reine E-Autos.",
+        "viewer_question": "Wie knapp lagen reine E-Autos vor Hybriden und was treibt den Anstieg?",
+        "explanation_core": "In Deutschland waren im November 38 Prozent der neu zugelassenen Pkw reine E-Autos. Hybridfahrzeuge kamen auf 37,2 Prozent, darin enthalten sind die Plug-in-Hybride.",
+        "surprise_or_reframe": "Der Elektroanteil lag im Vorjahresmonat noch bei 22,2 Prozent. EY sieht in der staatlichen Prämie einen wichtigen Treiber der höheren Nachfrage.",
+        "practical_relevance": "Wenn du einen Neuwagen suchst, prüfe, ob die Förderung und die Lademöglichkeiten zu deinem Alltag passen.",
+        "follow_reason": "TAYVORIQ erklärt, wie sich die Zulassungszahlen und Förderbedingungen auf die Auswahl von Neuwagen auswirken.",
+        "open_loop": "",
+        "open_loop_status": "NONE",
+        "cta_type": "EXPERTISE",
+        "cta_text": "abonnier TAYVORIQ für weitere Vergleiche zu Elektroautos, Hybriden und dem Laden im Alltag.",
+        "audible_cta_compacted": false,
+        "audible_cta_word_count": 13,
+        "retention_contract_v5": {
+          "schema_version": "tayvoriq-retention-v5",
+          "contract_mode": "native_v5",
+          "request_id": "telegram-4060-trend-1",
+          "topic": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "trend_scope": "mobility_energy",
+          "content_angle": "Die neue KBA-Zulassungsstatistik für Deutschland und ihre Bedeutung für die Kaufentscheidung einordnen.",
+          "source_context_sha256": "093304d5d027a436f0e3ef263d838f5b0ff8817148582397099e5d579626ce7e",
+          "series_id": null,
+          "series_name": null,
+          "episode_id": null,
+          "episode_number": null,
+          "continuity_hook": null,
+          "next_episode_candidate": null,
+          "primary_hook": "Fast vier von zehn Neuzulassungen im November waren reine E-Autos.",
+          "viewer_question": "Wie knapp lagen reine E-Autos vor Hybriden und was treibt den Anstieg?",
+          "explanation_core": "In Deutschland waren im November 38 Prozent der neu zugelassenen Pkw reine E-Autos. Hybridfahrzeuge kamen auf 37,2 Prozent, darin enthalten sind die Plug-in-Hybride.",
+          "surprise_or_reframe": "Der Elektroanteil lag im Vorjahresmonat noch bei 22,2 Prozent. EY sieht in der staatlichen Prämie einen wichtigen Treiber der höheren Nachfrage.",
+          "practical_relevance": "Wenn du einen Neuwagen suchst, prüfe, ob die Förderung und die Lademöglichkeiten zu deinem Alltag passen.",
+          "follow_reason": "TAYVORIQ erklärt, wie sich die Zulassungszahlen und Förderbedingungen auf die Auswahl von Neuwagen auswirken.",
+          "open_loop": "",
+          "open_loop_status": "NONE",
+          "cta_type": "EXPERTISE",
+          "cta_text": "Folge TAYVORIQ für weitere Vergleiche zu Elektroautos, Hybriden und dem Laden im Alltag.",
+          "next_episode_queue_status": null,
+          "sensitive_story": false,
+          "approved_story_body": null,
+          "editorial_story_contract_version": 0,
+          "quality_gates_weakened": false,
+          "lifecycle_state": "RETENTION_CONTRACT_LOCKED",
+          "follow_conversion_gate": {
+            "result": "PASS",
+            "repair": null,
+            "issues": []
+          },
+          "story_depth_gate": {
+            "result": "PASS",
+            "repair": null,
+            "issues": []
+          },
+          "contract_sha256": "f86f753aefc806ddfd3e1e4f25b2a8da5f0d05b4b50e04301626e4524a1b18fd"
+        },
+        "follow_conversion_gate": {
+          "result": "PASS",
+          "repair": null,
+          "issues": []
+        },
+        "return_viewer_gate": {
+          "result": "PASS",
+          "issues": []
+        },
+        "story_depth_gate": {
+          "result": "PASS",
+          "repair": null,
+          "issues": []
+        },
+        "approved_story_body": null,
+        "editorial_story_contract_version": 0,
+        "retention_contract_locked": true,
+        "generic_contract_repair": {
+          "version": "v40-human-story-contract-aware-source-field-repair-before-render",
+          "script_words": 60,
+          "repair_target_words": 53,
+          "source_bound_minimum_only": true,
+          "repair_target_met": true,
+          "validator_minimum_words": 51,
+          "quality_gates_weakened": false,
+          "semantic_pre_render_gate": true,
+          "legacy_validator_passed": true,
+          "human_story_contract_applied": false,
+          "source_bound_editorial_preserved": true,
+          "placeholder_language_blocked": true,
+          "boundary": "captured-v25-to-v20-render-call"
+        },
+        "authoritative_editorial_lock": {
+          "version": "v2-v11-source-bound-pre-and-postcondition",
+          "body_words": 47,
+          "source_context_preserved": true,
+          "approved_source_restored": false,
+          "bounded_shortfall_drift_accepted": false,
+          "quality_gates_weakened": false
+        },
+        "golden_quality_floor": {
+          "version": "v1",
+          "passed": true,
+          "accepted_quality_may_not_regress": true,
+          "operator_rejections_are_negative_fixtures": true,
+          "quality_gates_weakened": false
+        },
+        "pronunciation_contract": {
+          "version": "v4-human-natural-explanatory-narrator",
+          "visible_script_preserved": true,
+          "terms": {},
+          "voice_router": "chatterbox-v3-human-narrator-v28",
+          "artificial_compound_splitting": false,
+          "narrator_pitch_shift_applied": false,
+          "calm_explanatory_pacing_required": true,
+          "max_atempo": 1.2,
+          "audio_end_padding_seconds": 0.55,
+          "quality_gates_weakened": false
+        },
+        "platform_cta_contract": {
+          "version": "v4-platform-specific-editorial-storytelling",
+          "platform": "youtube_shorts",
+          "cta": "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "source_bound_viewer_value": false,
+          "viewer_value": "",
+          "next_video_bridge": "",
+          "youtube_uses_subscribe_only": true,
+          "tiktok_uses_follow_only": true,
+          "llm_action_allowed": false,
+          "voice_and_captions_share_editorial_source": true,
+          "visible_script_audio_overlay_same_source": true,
+          "overlay_repeats_full_voiceover": false,
+          "quality_gates_weakened": false
+        },
+        "editorial_visual_standard": {
+          "version": "tayvoriq-editorial-visual-standard-v1",
+          "topic": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "domain": "technology",
+          "treatment_id": "HUMAN_WORKFLOW",
+          "visual_signature": "9dc9d09a1af055df",
+          "platform": "youtube_shorts",
+          "platform_specific_master_required": true,
+          "same_master_reuse_forbidden": true,
+          "full_voiceover_as_overlay_forbidden": true,
+          "supporting_callouts_only": true,
+          "random_decorative_visuals_forbidden": true,
+          "filler_scenes_forbidden": true,
+          "explanatory_graphics_enabled": true,
+          "music_arc": "restrained opening -> explanatory space -> measured tension -> resolve",
+          "music_policy": "No generic continuous loop. Use silence plus sparse accents unless a topic-appropriate licensed bed is explicitly configured.",
+          "voice_priority": true,
+          "quality_gates_weakened": false
+        },
+        "platform_story_profile": {
+          "platform": "youtube_shorts",
+          "beats": [
+            "hook",
+            "context",
+            "explanation",
+            "evidence",
+            "development_problem",
+            "key_insight",
+            "consequence_outlook"
+          ],
+          "scene_count": 7,
+          "narrative_priority": "context, evidence and explanatory depth",
+          "estimated_wpm": 97.5,
+          "preferred_wpm": [
+            108,
+            138
+          ],
+          "hard_max_wpm": 160,
+          "caption_policy": "readable full captions plus sparse semantic callouts",
+          "cutting_policy": "idea-driven cuts; important explanatory shots may hold longer"
+        },
+        "editorial_quality_gate": {
+          "version": "tayvoriq-editorial-visual-standard-v1",
+          "passed": true,
+          "issues": [],
+          "checklist": {
+            "interesting": true,
+            "beginner_clear": true,
+            "voice_pacing": true,
+            "visual_explanatory": true,
+            "visually_distinct": true,
+            "no_filler": true,
+            "watch_to_end": true
+          },
+          "metrics": {
+            "scene_count": 7,
+            "unique_visual_queries": 7,
+            "unique_visual_types": 7,
+            "callout_count": 3,
+            "script_words": 56,
+            "estimated_wpm": 97.5,
+            "duration_spread_seconds": 1.7,
+            "generated_explainer_scenes": 0
+          }
+        },
+        "tiktok_metadata": {
+          "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "caption": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. #TAYVORIQ #Trendjagd #Technologie #KI",
+          "hashtags": [
+            "#TAYVORIQ",
+            "#Trendjagd",
+            "#Technologie",
+            "#KI"
+          ],
+          "privacy_default": "PUBLIC_TO_EVERYONE",
+          "review_visibility": "PUBLIC_REVIEW_AFTER_APPROVAL"
+        },
+        "speech_preflight": {
+          "passed": true,
+          "visible_script_preserved": true,
+          "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "number_replacements": {
+            "38": "achtunddreißig",
+            "37,2": "siebenunddreißig Komma zwei"
+          },
+          "brand_spoken": false,
+          "brand_pronunciation": "TAYVORIQ=>Tayvorik",
+          "version": "v24-visible-to-tts-number-and-brand-proof",
+          "brand_replacements": {
+            "TAYVORIQ": "Tayvorik"
+          },
+          "brand_normalization_version": "final-v20-tayvorik-v1"
+        }
+      },
+      "quality_report": {
+        "passed": true,
+        "issues": [],
+        "word_count": 52,
+        "body_words": 47,
+        "cta_words": 5,
+        "cta_start_ratio": 0.904,
+        "self_contained": true,
+        "native_language_voice_configured": true,
+        "quality_version": "v20.1-provider-aware-german-narration",
+        "checked_at": "2026-12-04T14:06:30+00:00",
+        "editorial_five_answers": {
+          "passed": true,
+          "answers": {
+            "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+            "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+            "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+            "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+            "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung."
+          }
+        },
+        "v11_quality_cycle_guard": {
+          "passed": true,
+          "cycle_removed": true,
+          "base_quality": "v5-captured-by-v11",
+          "human_story_forced_prefix_suppressed": false,
+          "quality_gates_weakened": false
+        },
+        "editorial_repair_strategy": "verified-request-canonical-no-reexpand",
+        "content_editor_version": "v27-topic-safe-cta-runtime",
+        "factual_cause_guard": "standard",
+        "speech_preflight": {
+          "passed": true,
+          "visible_script_preserved": true,
+          "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "number_replacements": {
+            "38": "achtunddreißig",
+            "37,2": "siebenunddreißig Komma zwei"
+          },
+          "brand_spoken": false,
+          "brand_pronunciation": "TAYVORIQ=>Tayvorik",
+          "version": "v24-visible-to-tts-number-and-brand-proof",
+          "brand_replacements": {
+            "TAYVORIQ": "Tayvorik"
+          },
+          "brand_normalization_version": "final-v20-tayvorik-v1"
+        },
+        "tts_preview": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "policy_grounding_guard": "standard",
+        "authoritative_length_contract": {
+          "reconciled": false,
+          "reason": "no-legacy-shortfall",
+          "quality_gates_weakened": false
+        },
+        "native_language_voice": {
+          "configured": true,
+          "language_is_german": true,
+          "provider_requested": "chatterbox_v3",
+          "provider_id": "chatterbox-multilingual-v3:de",
+          "elevenlabs_german_voice_present": false,
+          "chatterbox_enabled": true,
+          "chatterbox_language": "de",
+          "edge_voice": "de-DE-ConradNeural",
+          "version": "v20.1-provider-aware-native-german-voice-gate"
+        }
+      },
+      "audio": {
+        "voice_path": "voice.mp3",
+        "voice_duration_seconds": 26.35,
+        "provider": "chatterbox_multilingual_v3",
+        "voice_provider_requested": "chatterbox_multilingual_v3",
+        "voice_provider_used": "chatterbox_multilingual_v3",
+        "model_id": "v3",
+        "voice_settings": {
+          "language_id": "de",
+          "exaggeration": 0.5,
+          "cfg_weight": 0.47,
+          "reference_audio_used": true,
+          "chunk_count": 1,
+          "loudness_target_lufs": -16,
+          "narrator_pitch_factor": 1.0,
+          "narrator_pitch_shift_applied": false,
+          "narrator_articulation_preserved": true,
+          "narrator_loudness_target_lufs": -16,
+          "narrator_mastering_profile": "neutral-native-v2",
+          "deep_voice_gate": {
+            "passed": true,
+            "repair_applied": false,
+            "repair_factor": 1.0,
+            "repair_factors": [],
+            "repair_passes": [],
+            "maximum_repair_passes": 0,
+            "minimum_cumulative_feedback_factor": 1.0,
+            "feedback_measurement_required": true,
+            "before": {
+              "median_f0_hz": 134.45,
+              "p10_f0_hz": 103.23,
+              "p90_f0_hz": 190.48,
+              "pitch_span_hz": 87.25,
+              "silence_ratio": 0.073
+            },
+            "after": {
+              "median_f0_hz": 134.45,
+              "p10_f0_hz": 103.23,
+              "p90_f0_hz": 190.48,
+              "pitch_span_hz": 87.25,
+              "silence_ratio": 0.073
+            },
+            "allowed_f0_hz": [
+              65.0,
+              230.0
+            ],
+            "bounded_repair_window_hz": [
+              65.0,
+              230.0
+            ],
+            "repair_window_basis": "final-gate-divided-by-bounded-pitch-factor",
+            "provider_required": "chatterbox_multilingual_v3",
+            "fallback_allowed": false,
+            "quality_gates_weakened": false,
+            "contract_version": "golden-path-deep-voice-self-heal-v3"
+          },
+          "quality_gates_weakened": false
+        },
+        "target_voice_duration_seconds": 26.364,
+        "raw_voice_duration_seconds": 23.36,
+        "duration_delta_seconds": -0.014,
+        "generation_elapsed_seconds": 383.473,
+        "fallback": false,
+        "quality_profile": "tayvoriq-native-natural-narrator-chatterbox-v38",
+        "worker_report": {
+          "provider": "chatterbox_multilingual",
+          "requested_model_version": "v3",
+          "model_version": "v3",
+          "installed_package_version": "0.1.7",
+          "language_id": "de",
+          "device": "cpu",
+          "hf_auth_mode": "anonymous-public-model",
+          "passed": true,
+          "compatibility_mode": "native-version-selection",
+          "model_version_fallback": false,
+          "sample_rate": 24000,
+          "duration_seconds": 23.36,
+          "chunks": [
+            "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte."
+          ],
+          "chunk_count": 1,
+          "model_load_seconds": 26.522,
+          "generation_seconds": [
+            335.061
+          ],
+          "total_seconds": 373.156,
+          "reference_audio_used": true,
+          "exaggeration": 0.5,
+          "cfg_weight": 0.47,
+          "output": "out/tayvoriq-youtube-tiktok/candidate-01/20261204_140420_e-autos-liegen-im-november-bei-den-neuzulassungen-knapp-vor-hybriden/youtube_shorts/voice_chatterbox_raw.wav",
+          "output_bytes": 1121324,
+          "audio_container": "wav-pcm16-standard-library"
+        },
+        "natural_voice_target_seconds": 26.364,
+        "natural_voice_wpm": 132.0,
+        "full_short_target_seconds": 35.0,
+        "coherent_chunk_limit": 1,
+        "configured_max_chars": 520,
+        "premium_voice_timeout_budget_seconds": 480,
+        "pronunciation_prepared": true,
+        "pronunciation_profile": "de-critical-terms-v1",
+        "narrator_tone_applied": false,
+        "narrator_pitch_shift_applied": false,
+        "human_narrator_quality_profile": true,
+        "natural_pacing_contract_passed": true,
+        "premium_voice_required": true,
+        "premium_voice_contract_passed": true,
+        "continuous_narrator_take": true,
+        "artificial_compound_splitting": false,
+        "internal_hyphen_preserved": true,
+        "human_pronunciation_profile": "de-critical-san-disk-ka-i-v1",
+        "targeted_acronym_pronunciation_aid": true,
+        "sandisk_spoken_form": "San Disk",
+        "critical_term_pronunciation_aid": true,
+        "critical_term_pronunciation_terms": [
+          "EY"
+        ],
+        "critical_term_speech_surface_only": true,
+        "pronunciation_contract_version": "de-acronym-letter-names-v2",
+        "all_visible_acronyms_normalized": true,
+        "pronunciation_replacements": {
+          "38": "achtunddreißig",
+          "37,2": "siebenunddreißig Komma zwei",
+          "TAYVORIQ": "Tayvorik"
+        },
+        "spoken_contract_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "tayvoriq_spoken_replacement": "",
+        "brand_spoken_fallback_used": false,
+        "brand_spoken_fallback_semantic_only": false,
+        "visible_script_unchanged": true,
+        "canonical_review_contract_unchanged": true,
+        "exact_chatterbox_model_required": "v3",
+        "exact_chatterbox_model_passed": true,
+        "golden_human_reference_required": true,
+        "golden_human_reference_used": true,
+        "golden_human_reference_commit": "08e2dada47d4e823ae139d1151a07fea1ff5d92c",
+        "quality_gates_weakened": false,
+        "deep_voice_gate": {
+          "passed": true,
+          "repair_applied": false,
+          "repair_factor": 1.0,
+          "repair_factors": [],
+          "repair_passes": [],
+          "maximum_repair_passes": 0,
+          "minimum_cumulative_feedback_factor": 1.0,
+          "feedback_measurement_required": true,
+          "before": {
+            "median_f0_hz": 134.45,
+            "p10_f0_hz": 103.23,
+            "p90_f0_hz": 190.48,
+            "pitch_span_hz": 87.25,
+            "silence_ratio": 0.073
+          },
+          "after": {
+            "median_f0_hz": 134.45,
+            "p10_f0_hz": 103.23,
+            "p90_f0_hz": 190.48,
+            "pitch_span_hz": 87.25,
+            "silence_ratio": 0.073
+          },
+          "allowed_f0_hz": [
+            65.0,
+            230.0
+          ],
+          "bounded_repair_window_hz": [
+            65.0,
+            230.0
+          ],
+          "repair_window_basis": "final-gate-divided-by-bounded-pitch-factor",
+          "provider_required": "chatterbox_multilingual_v3",
+          "fallback_allowed": false,
+          "quality_gates_weakened": false,
+          "contract_version": "golden-path-deep-voice-self-heal-v3"
+        },
+        "golden_voice_floor": {
+          "version": "v1",
+          "passed": true,
+          "artificial_pitch_shift_forbidden": true,
+          "narrator_pitch_factor": 1.0,
+          "human_rejected_profiles_forbidden": true,
+          "quality_gates_weakened": false
+        },
+        "pre_render_transcript_validation": {
+          "passed": true,
+          "similarity": 0.9833,
+          "missing_critical_terms": [],
+          "expected_tokens": 61,
+          "actual_tokens": 59,
+          "excessive_extra_words": false,
+          "forbidden_tail": false,
+          "transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "contract_expected": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "contract_actual": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "role": "final",
+          "raw_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "normalized_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "normalized_contract_expected": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "asr_orthographic_equivalence_applied": true,
+          "hallucinated_tail": false,
+          "terminal_token_match": true,
+          "segment_min_similarity": 0.95,
+          "similarity_gate_passed": true,
+          "transcription_attempt": 1,
+          "postmux_min_similarity": 0.95,
+          "base_gate_passed": true,
+          "attempts": [
+            {
+              "passed": true,
+              "similarity": 0.9833,
+              "missing_critical_terms": [],
+              "expected_tokens": 61,
+              "actual_tokens": 59,
+              "excessive_extra_words": false,
+              "forbidden_tail": false,
+              "transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "contract_expected": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "contract_actual": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "role": "final",
+              "raw_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "normalized_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "normalized_contract_expected": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "asr_orthographic_equivalence_applied": true,
+              "hallucinated_tail": false,
+              "terminal_token_match": true,
+              "segment_min_similarity": 0.95,
+              "similarity_gate_passed": true,
+              "transcription_attempt": 1,
+              "postmux_min_similarity": 0.95,
+              "base_gate_passed": true
+            }
+          ],
+          "attempt": 2,
+          "required": true,
+          "min_similarity": 0.95,
+          "quality_gates_weakened": false
+        },
+        "pre_render_voice_attempt": 2,
+        "post_audio_quality_gate": {
+          "passed": true,
+          "provider": "chatterbox_multilingual_v3",
+          "duration_seconds": 26.35,
+          "target_duration_seconds": 35,
+          "fallback": false,
+          "fallback_from": null,
+          "pre_render_transcript_passed": true,
+          "pre_render_transcript_similarity": 0.9833,
+          "pre_render_cta_morphology_passed": true,
+          "required_spoken_cta": "",
+          "quality_gates_weakened": false
+        },
+        "number_pronunciation_replacements": {
+          "38": "achtunddreißig",
+          "37,2": "siebenunddreißig Komma zwei"
+        },
+        "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "spoken_number_normalization_required": true,
+        "spoken_number_normalization_passed": true,
+        "speech_preflight_version": "v20-german-number-verbalization",
+        "native_language_voice_configured": true,
+        "native_language_voice": {
+          "configured": true,
+          "language_is_german": true,
+          "provider_requested": "chatterbox_v3",
+          "provider_id": "chatterbox-multilingual-v3:de",
+          "elevenlabs_german_voice_present": false,
+          "chatterbox_enabled": true,
+          "chatterbox_language": "de",
+          "edge_voice": "de-DE-ConradNeural",
+          "version": "v20.1-provider-aware-native-german-voice-gate"
+        }
+      },
+      "render": {
+        "video_path": "short.mp4",
+        "asset_report": [
+          {
+            "scene": 1,
+            "source": "pexels_video",
+            "query": "electric cars parked at car dealership",
+            "requested_query": "electric cars parked at car dealership",
+            "visual_query_repaired": false,
+            "real_video_provider_attempts": 1,
+            "duration": 4.235,
+            "subtitle_present": true,
+            "asset": "scene_01.mp4",
+            "pexels_source_sha256": "270d4147b66a8752dffe233e91a9e14a8baf12db383c703fb1a442aafc9029ba",
+            "source_clip_sha256": "582e79445503720974f7a6141a7380e6e24a7ccd7ea1ae796c2557101f670820",
+            "frame_range": [
+              0,
+              128
+            ]
+          },
+          {
+            "scene": 2,
+            "source": "pexels_video",
+            "query": "electric vehicle plugged into a charging station",
+            "requested_query": "electric vehicle plugged into a charging station",
+            "visual_query_repaired": false,
+            "real_video_provider_attempts": 1,
+            "duration": 5.176,
+            "subtitle_present": true,
+            "asset": "scene_02.mp4",
+            "pexels_source_sha256": "c0e20433d66b9504d36f07bd4fe6cc18cde3503c8f5c02c7609763f27a769cf8",
+            "source_clip_sha256": "669c02b89e84793fff0d57ccc4afaf2ba5e8d78204daf38d22891afeb284485f",
+            "frame_range": [
+              128,
+              283
+            ]
+          },
+          {
+            "scene": 3,
+            "duration": 4.235,
+            "source": "pexels_video",
+            "frame_range": [
+              283,
+              410
+            ],
+            "query": "plug in hybrid car charging port",
+            "requested_query": "hybrid car driving city street",
+            "asset": "stock.mp4",
+            "pexels_source_sha256": "842c6fb28bb278f84e0bcba03df5d50f618c2318ab745c0ee3b47764b89be0fd",
+            "source_clip_sha256": "f2b5fd9c4570c6dea0efe3aef21dbcd34cd51cc990719fda1a85cf6b7d3183a5",
+            "subtitle_present": true,
+            "source_media_url": "https://videos.pexels.com/video-files/9790182/9790182-hd_1080_1920_30fps.mp4",
+            "real_video_provider_attempts": 1
+          },
+          {
+            "scene": 4,
+            "source": "pexels_video",
+            "query": "electric vehicle driving into public charging station",
+            "requested_query": "electric vehicle driving into public charging station",
+            "visual_query_repaired": false,
+            "real_video_provider_attempts": 1,
+            "duration": 4.235,
+            "subtitle_present": true,
+            "asset": "scene_04.mp4",
+            "pexels_source_sha256": "9e132899f3d52cae8c824e32408b18931fbb6dc59a1ac816576da0cd2ee96c28",
+            "source_clip_sha256": "e4bd8491d9311fc8e00d5d2d036263cdc535e6ecedbdfc6bbfc7c763f2a4febe",
+            "frame_range": [
+              410,
+              537
+            ]
+          },
+          {
+            "scene": 5,
+            "duration": 4.235,
+            "source": "pexels_video",
+            "frame_range": [
+              537,
+              664
+            ],
+            "query": "woman using electric car charging station",
+            "requested_query": "driver plugs car charging cable close up",
+            "asset": "stock.mp4",
+            "pexels_source_sha256": "76335e91784951310cf4fde9f355538588fac99c17d1369c3c8f89372d26d4a0",
+            "source_clip_sha256": "6ac86e4b7025af16f1e21ae74022d5cf49f52a5b2d0ca1be02b369e551b926c4",
+            "subtitle_present": true,
+            "source_media_url": "https://videos.pexels.com/video-files/39808054/16976169_2160_3840_60fps.mp4",
+            "real_video_provider_attempts": 1
+          },
+          {
+            "scene": 6,
+            "source": "pexels_video",
+            "query": "customer inspecting an electric car at dealership",
+            "requested_query": "customer inspecting an electric car at dealership",
+            "visual_query_repaired": false,
+            "real_video_provider_attempts": 1,
+            "duration": 5.485,
+            "subtitle_present": true,
+            "asset": "scene_06.mp4",
+            "pexels_source_sha256": "2b799dbd8a6e0293c7a00813e91046630c67df7b3c0edf736e4b31f55571a805",
+            "source_clip_sha256": "5921fca599a0cdfa2d2bf2b77c70bd21d3938709b81fa9f2dedd74e2d838812d",
+            "frame_range": [
+              664,
+              828
+            ]
+          }
+        ],
+        "render_size": "1080x1920",
+        "bytes": 24310097,
+        "voice_duration_seconds": 26.35,
+        "final_duration_seconds": 27.6,
+        "end_padding_seconds": 1.25,
+        "requested_duration_seconds": 35.0,
+        "duration_delta_seconds": -7.4,
+        "duration_status": "REVIEW"
+      },
+      "video_path": "short_youtube.mp4",
+      "upload_status": "PENDING_APPROVAL",
+      "visual_checkpoint_repair": {
+        "profile": "single-audited-scene-replacement-v1",
+        "target_platform": "youtube_shorts",
+        "replacement_frame_checks": [
+          {
+            "source_clip_sha256": "6ac86e4b7025af16f1e21ae74022d5cf49f52a5b2d0ca1be02b369e551b926c4",
+            "provider": "gemini:gemini-3.5-flash",
+            "passed": true,
+            "observation": "Eine Frau steigt auf einem Parkplatz vor einem Supermarkt in ein hellblaues Elektroauto ein.",
+            "relevant": true,
+            "sharp": true,
+            "unobstructed": true
+          }
+        ],
+        "visual_motion_package_prevalidated": true,
+        "actual_frame_semantics_prevalidated": false,
+        "script_changed": false,
+        "sources_changed": false,
+        "voice_changed": false,
+        "full_pipeline_restarted": false,
+        "quality_gates_weakened": false,
+        "scene": 5,
+        "frames": [
+          537,
+          664
+        ],
+        "unchanged_video_frames": 701,
+        "audio_sha256": {
+          "copy": "c77f64ea05113337043ba45861c965f6c46c121e396706a9dabeebf29aac57d3",
+          "pcm_s16le": "97739c54403d6dfadd80cd1c5f74ec834d5c5a64fd3fd2ec6e92ec883f6c8627"
+        },
+        "revised_export_sha256": "18ade73e21c705ecb40d715ca3b2fb1b9c6c5257222a1fadfc38786cba41c07b"
+      }
+    },
+    "tiktok": {
+      "text_package": {
+        "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung.",
+        "affected_groups": [
+          "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent."
+        ],
+        "approval_status": "PENDING_REVIEW",
+        "approved_story_body": null,
+        "audible_cta_compacted": false,
+        "audible_cta_word_count": 13,
+        "authoritative_editorial_lock": {
+          "version": "v2-v11-source-bound-pre-and-postcondition",
+          "body_words": 47,
+          "source_context_preserved": true,
+          "approved_source_restored": false,
+          "bounded_shortfall_drift_accepted": false,
+          "quality_gates_weakened": false
+        },
+        "authoritative_editorial_prevalidation_lock": {
+          "version": "v2-single-source-bound-prevalidation",
+          "body_words": 47,
+          "source_context_changed": false,
+          "quality_gates_weakened": false
+        },
+        "category": "technology_ai",
+        "content_editor_version": "v27-topic-safe-cta-runtime",
+        "context_metrics": {
+          "audible_cta_budget_compaction": [],
+          "body_words": 47,
+          "cta_start_ratio": 0.783,
+          "cta_words": 13,
+          "editorial_body_words": 47,
+          "follow_conversion_gate": "PASS",
+          "maximum_script_words": 63,
+          "minimum_script_words": 51,
+          "retention_contract_v5_locked": true,
+          "return_viewer_gate": "PASS",
+          "script_words": 60,
+          "semantic_pre_render_gate": true,
+          "validator_minimum_words": 51
+        },
+        "continuity_hook": null,
+        "cta": "Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "cta_text": "Folge TAYVORIQ für weitere Vergleiche zu Elektroautos, Hybriden und dem Laden im Alltag.",
+        "cta_type": "EXPERTISE",
+        "editorial_answers": {
+          "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+          "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+          "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+          "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+          "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung."
+        },
+        "editorial_depth_gate": {
+          "applicable": true,
+          "available_source_bound_details": 4,
+          "blockers": [],
+          "consumed": [
+            {
+              "anchors": [],
+              "group": "confirmed_details",
+              "matched": [
+                "38 Prozent",
+                "Reine E-Autos"
+              ],
+              "text": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen."
+            },
+            {
+              "anchors": [],
+              "group": "confirmed_details",
+              "matched": [
+                "Laut EY"
+              ],
+              "text": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie."
+            },
+            {
+              "anchors": [],
+              "group": "confirmed_details",
+              "matched": [
+                "37,2 Prozent"
+              ],
+              "text": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent."
+            },
+            {
+              "anchors": [],
+              "group": "confirmed_details",
+              "matched": [
+                "Autokauf Förderbedingungen"
+              ],
+              "text": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze."
+            }
+          ],
+          "consumed_source_bound_details": 4,
+          "contract_derived_from_sources": true,
+          "contract_version": "v1-verified-request-five-answer-recovery",
+          "minimum_details_in_script": 3,
+          "missing": [],
+          "passed": true,
+          "planned_detail_available": false,
+          "planned_detail_consumed": false,
+          "quality_gates_weakened": false,
+          "rumor_or_unconfirmed_count": 0
+        },
+        "editorial_quality_gate": {
+          "checklist": {
+            "beginner_clear": true,
+            "interesting": true,
+            "no_filler": true,
+            "visual_explanatory": true,
+            "visually_distinct": true,
+            "voice_pacing": true,
+            "watch_to_end": true
+          },
+          "issues": [],
+          "metrics": {
+            "callout_count": 3,
+            "duration_spread_seconds": 1.99,
+            "estimated_wpm": 97.5,
+            "generated_explainer_scenes": 0,
+            "scene_count": 6,
+            "script_words": 56,
+            "unique_visual_queries": 6,
+            "unique_visual_types": 6
+          },
+          "passed": true,
+          "version": "tayvoriq-editorial-visual-standard-v1"
+        },
+        "editorial_repair_strategy": "verified-request-canonical-no-reexpand",
+        "editorial_story_contract_version": 0,
+        "editorial_visual_standard": {
+          "domain": "technology",
+          "explanatory_graphics_enabled": true,
+          "filler_scenes_forbidden": true,
+          "full_voiceover_as_overlay_forbidden": true,
+          "music_arc": "immediate restrained pulse -> explanatory space -> short resolve",
+          "music_policy": "No generic continuous loop. Use silence plus sparse accents unless a topic-appropriate licensed bed is explicitly configured.",
+          "platform": "tiktok",
+          "platform_specific_master_required": true,
+          "quality_gates_weakened": false,
+          "random_decorative_visuals_forbidden": true,
+          "same_master_reuse_forbidden": true,
+          "supporting_callouts_only": true,
+          "topic": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "treatment_id": "SYSTEMS_LAB",
+          "version": "tayvoriq-editorial-visual-standard-v1",
+          "visual_signature": "01bfcf5ed04c0f11",
+          "voice_priority": true
+        },
+        "episode_id": null,
+        "episode_number": null,
+        "explanation_core": "In Deutschland waren im November 38 Prozent der neu zugelassenen Pkw reine E-Autos. Hybridfahrzeuge kamen auf 37,2 Prozent, darin enthalten sind die Plug-in-Hybride.",
+        "fallback_policy": "cloud-primary-local-last-resort",
+        "fallback_used": true,
+        "final_package_contract": {
+          "maximum_words": 63,
+          "minimum_words": 51,
+          "quality_gates_weakened": false,
+          "version": "v27-topic-safe-cta-runtime",
+          "word_count": 59
+        },
+        "follow_conversion_gate": {
+          "result": "PASS",
+          "repair": null,
+          "issues": []
+        },
+        "follow_reason": "TAYVORIQ erklärt, wie sich die Zulassungszahlen und Förderbedingungen auf die Auswahl von Neuwagen auswirken.",
+        "generic_contract_repair": {
+          "version": "v40-human-story-contract-aware-source-field-repair-before-render",
+          "script_words": 60,
+          "repair_target_words": 53,
+          "source_bound_minimum_only": true,
+          "repair_target_met": true,
+          "validator_minimum_words": 51,
+          "quality_gates_weakened": false,
+          "semantic_pre_render_gate": true,
+          "legacy_validator_passed": true,
+          "human_story_contract_applied": false,
+          "source_bound_editorial_preserved": true,
+          "placeholder_language_blocked": true,
+          "boundary": "captured-v25-to-v20-render-call"
+        },
+        "golden_quality_floor": {
+          "version": "v1",
+          "passed": true,
+          "accepted_quality_may_not_regress": true,
+          "operator_rejections_are_negative_fixtures": true,
+          "quality_gates_weakened": false
+        },
+        "hook": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+        "instagram_status": "NOT_CONFIGURED_EXCLUDED",
+        "language": "Deutsch",
+        "llm_provider": "template:fallback",
+        "named_entities": [],
+        "next_episode_candidate": null,
+        "open_loop": "",
+        "open_loop_status": "NONE",
+        "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+        "platform": "tiktok",
+        "platform_cta_contract": {
+          "version": "v4-platform-specific-editorial-storytelling",
+          "platform": "tiktok",
+          "cta": "Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "source_bound_viewer_value": false,
+          "viewer_value": "",
+          "next_video_bridge": "",
+          "youtube_uses_subscribe_only": true,
+          "tiktok_uses_follow_only": true,
+          "llm_action_allowed": false,
+          "voice_and_captions_share_editorial_source": true,
+          "visible_script_audio_overlay_same_source": true,
+          "overlay_repeats_full_voiceover": false,
+          "quality_gates_weakened": false
+        },
+        "platform_gate_validation": {
+          "platform_action": {
+            "passed": false,
+            "platform": "tiktok",
+            "expected_prefix": "folge tayvoriq"
+          },
+          "verified_benefit": {
+            "passed": true,
+            "required": [
+              "verifiziert",
+              "konkrete schritte"
+            ],
+            "accepted_viewer_value_markers": [
+              "konkret",
+              "warnlag",
+              "reisehinweis",
+              "prüf"
+            ],
+            "matched_viewer_value_markers": [
+              "konkret"
+            ],
+            "source_bound_alternatives_allowed": true
+          },
+          "ethical_length": {
+            "passed": true,
+            "word_count": 9,
+            "manipulative_pressure": false
+          }
+        },
+        "platform_story_profile": {
+          "beats": [
+            "hook",
+            "why_it_matters",
+            "context",
+            "explanation",
+            "key_insight",
+            "consequence_outlook"
+          ],
+          "caption_policy": "readable full captions plus sparse semantic callouts",
+          "cutting_policy": "idea-driven cuts; important explanatory shots may hold longer",
+          "estimated_wpm": 97.5,
+          "hard_max_wpm": 165,
+          "narrative_priority": "immediate relevance and vertical guidance",
+          "platform": "tiktok",
+          "preferred_wpm": [
+            118,
+            145
+          ],
+          "scene_count": 6
+        },
+        "practical_relevance": "Wenn du einen Neuwagen suchst, prüfe, ob die Förderung und die Lademöglichkeiten zu deinem Alltag passen.",
+        "primary_hook": "Fast vier von zehn Neuzulassungen im November waren reine E-Autos.",
+        "pronunciation_contract": {
+          "version": "v4-human-natural-explanatory-narrator",
+          "visible_script_preserved": true,
+          "terms": {},
+          "voice_router": "chatterbox-v3-human-narrator-v28",
+          "artificial_compound_splitting": false,
+          "narrator_pitch_shift_applied": false,
+          "calm_explanatory_pacing_required": true,
+          "max_atempo": 1.2,
+          "audio_end_padding_seconds": 0.55,
+          "quality_gates_weakened": false
+        },
+        "pronunciation_map": {
+          "TAYVORIQ": "Tayvorik"
+        },
+        "retention_contract_locked": true,
+        "retention_contract_v5": {
+          "schema_version": "tayvoriq-retention-v5",
+          "contract_mode": "native_v5",
+          "request_id": "telegram-4060-trend-1",
+          "topic": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "trend_scope": "mobility_energy",
+          "content_angle": "Die neue KBA-Zulassungsstatistik für Deutschland und ihre Bedeutung für die Kaufentscheidung einordnen.",
+          "source_context_sha256": "093304d5d027a436f0e3ef263d838f5b0ff8817148582397099e5d579626ce7e",
+          "series_id": null,
+          "series_name": null,
+          "episode_id": null,
+          "episode_number": null,
+          "continuity_hook": null,
+          "next_episode_candidate": null,
+          "primary_hook": "Fast vier von zehn Neuzulassungen im November waren reine E-Autos.",
+          "viewer_question": "Wie knapp lagen reine E-Autos vor Hybriden und was treibt den Anstieg?",
+          "explanation_core": "In Deutschland waren im November 38 Prozent der neu zugelassenen Pkw reine E-Autos. Hybridfahrzeuge kamen auf 37,2 Prozent, darin enthalten sind die Plug-in-Hybride.",
+          "surprise_or_reframe": "Der Elektroanteil lag im Vorjahresmonat noch bei 22,2 Prozent. EY sieht in der staatlichen Prämie einen wichtigen Treiber der höheren Nachfrage.",
+          "practical_relevance": "Wenn du einen Neuwagen suchst, prüfe, ob die Förderung und die Lademöglichkeiten zu deinem Alltag passen.",
+          "follow_reason": "TAYVORIQ erklärt, wie sich die Zulassungszahlen und Förderbedingungen auf die Auswahl von Neuwagen auswirken.",
+          "open_loop": "",
+          "open_loop_status": "NONE",
+          "cta_type": "EXPERTISE",
+          "cta_text": "Folge TAYVORIQ für weitere Vergleiche zu Elektroautos, Hybriden und dem Laden im Alltag.",
+          "next_episode_queue_status": null,
+          "sensitive_story": false,
+          "approved_story_body": null,
+          "editorial_story_contract_version": 0,
+          "quality_gates_weakened": false,
+          "lifecycle_state": "RETENTION_CONTRACT_LOCKED",
+          "follow_conversion_gate": {
+            "result": "PASS",
+            "repair": null,
+            "issues": []
+          },
+          "story_depth_gate": {
+            "result": "PASS",
+            "repair": null,
+            "issues": []
+          },
+          "contract_sha256": "f86f753aefc806ddfd3e1e4f25b2a8da5f0d05b4b50e04301626e4524a1b18fd"
+        },
+        "return_viewer_gate": {
+          "result": "PASS",
+          "issues": []
+        },
+        "scenes": [
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "electric cars parked at car dealership",
+            "overlay_text": "",
+            "spoken_chunk": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen."
+          },
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "electric vehicle plugged into a charging station",
+            "overlay_text": "",
+            "spoken_chunk": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie."
+          },
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "hybrid car driving city street",
+            "overlay_text": "",
+            "spoken_chunk": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent."
+          },
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "electric vehicle driving into public charging station",
+            "overlay_text": "",
+            "spoken_chunk": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze."
+          },
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "driver plugs car charging cable close up",
+            "overlay_text": "",
+            "spoken_chunk": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung."
+          },
+          {
+            "duration_seconds": 5.0,
+            "visual_query": "customer inspecting an electric car at dealership",
+            "overlay_text": "",
+            "spoken_chunk": "Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte."
+          }
+        ],
+        "script": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "script_body": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung.",
+        "series_id": null,
+        "series_name": null,
+        "series_next": "",
+        "shared_master_render_requested": true,
+        "source_bound_editorial_compiler": "verified-request-canonical-v2",
+        "source_context": {
+          "audience_growth_v3": {
+            "continuation_score": 68,
+            "hook_strength_score": 55,
+            "optimization_goal": "turn qualified viewers into returning viewers and followers without weakening quality gates",
+            "paid_boost_auto_enabled": false,
+            "promotion_requires_observed_performance": true,
+            "promotion_test_candidate": true,
+            "returning_viewer_score": 85,
+            "selection_priority_score": 86,
+            "standalone_payoff_score": 94,
+            "subscriber_conversion_score": 81
+          },
+          "claim_coherence": {
+            "passed": true,
+            "reasons": []
+          },
+          "duplicate_check": {
+            "content_fingerprint_sha256": "1cc481b8238f0bfec7158282192cea8472223c418e7395ef153117cacb9e568b",
+            "history_candidates_checked": 82,
+            "state": "PASSED"
+          },
+          "fallback_editorial_answers": {
+            "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung.",
+            "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+            "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+            "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+            "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie."
+          },
+          "growth_v2": {
+            "binding_score": 92,
+            "growth_score": 87,
+            "priority_score": 88,
+            "series_candidate": false,
+            "targets": "10k/20k/50k/100k are optimization targets, never guarantees",
+            "tier": "primary"
+          },
+          "independent_news_count": 3,
+          "reach_gate": {
+            "local_only_rejected": false,
+            "policy": "REGIONAL_GERMANY_CHANNEL_EVIDENCE_V2",
+            "reach_score": 112,
+            "scope": "germany"
+          },
+          "retention_v5": {
+            "cta_text": "Folge TAYVORIQ für weitere Vergleiche zu Elektroautos, Hybriden und dem Laden im Alltag.",
+            "cta_type": "EXPERTISE",
+            "explanation_core": "In Deutschland waren im November 38 Prozent der neu zugelassenen Pkw reine E-Autos. Hybridfahrzeuge kamen auf 37,2 Prozent, darin enthalten sind die Plug-in-Hybride.",
+            "follow_conversion_potential": 84,
+            "follow_reason": "TAYVORIQ erklärt, wie sich die Zulassungszahlen und Förderbedingungen auf die Auswahl von Neuwagen auswirken.",
+            "next_episode_candidate": "",
+            "novelty_score": 91,
+            "open_loop": "",
+            "open_loop_potential": 62,
+            "open_loop_status": "NONE",
+            "practical_relevance": "Wenn du einen Neuwagen suchst, prüfe, ob die Förderung und die Lademöglichkeiten zu deinem Alltag passen.",
+            "primary_hook": "Fast vier von zehn Neuzulassungen im November waren reine E-Autos.",
+            "proposed_series_id": "",
+            "proposed_series_name": "",
+            "recommended_cta_type": "EXPERTISE",
+            "return_viewer_score": 86,
+            "series_fit_score": 82,
+            "surprise_or_reframe": "Der Elektroanteil lag im Vorjahresmonat noch bei 22,2 Prozent. EY sieht in der staatlichen Prämie einen wichtigen Treiber der höheren Nachfrage.",
+            "tayvoriq_fit": 94,
+            "trend_selection_score": 87,
+            "viewer_question": "Wie knapp lagen reine E-Autos vor Hybriden und was treibt den Anstieg?",
+            "viral_potential": 84
+          },
+          "sources": [
+            {
+              "published_at": "2026-12-03T14:35:00+01:00",
+              "publisher": "tagesschau.de",
+              "reporting_origin": "tagesschau.de, redaktioneller Bericht zu KBA-Neuzulassungen mit Berichtigung",
+              "supports": "Im November 2026 waren 38,0 Prozent der Neuzulassungen in Deutschland reine E-Autos, im Vorjahresmonat 22,2 Prozent. Hybride erreichten 37,2 Prozent, darunter Plug-in-Hybride mit 12,1 Prozent aller Neuzulassungen. EY führt den Nachfrageanstieg auf die staatliche Prämie zurück. Eine Korrektur stellt klar, dass E-Autos bereits im August 2023 einmal vor Hybriden lagen.",
+              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html"
+            },
+            {
+              "published_at": "2026-12-03T13:45:00+01:00",
+              "publisher": "Reuters",
+              "reporting_origin": "Reuters, Bericht von Ilona Wissenbach zum KBA und Stellungnahmen aus der Branche",
+              "supports": "Reuters nennt auf Basis der KBA-Daten für November einen Anteil von 38 Prozent für reine E-Autos in Deutschland. Dazu kommen Plug-in-Hybride; gemeinsam liegen beide bei rund 50 Prozent. EY sieht die staatliche Förderung als Treiber, während der VDIK auch robuste Flottennachfrage sieht.",
+              "url": "https://de.marketscreener.com/boerse-nachrichten/elektroautos-boomen-in-deutschland-wie-lange-noch-ce7851dddd8cf521"
+            },
+            {
+              "published_at": "2026-12-03T00:00:00+01:00",
+              "publisher": "ecomento.de",
+              "reporting_origin": "ecomento.de, Datenbericht von Thomas Langenbucher",
+              "supports": "Der Datenbericht nennt 99.389 reine Elektro-Pkw und 97.229 Hybrid-Pkw bei den deutschen Neuzulassungen im November 2026. Das entspricht Anteilen von 38,0 und 37,2 Prozent. Von den Hybrid-Pkw waren 31.578 Plug-in-Hybride.",
+              "url": "https://ecomento.de/2026/12/03/elektroauto-hybridauto-neuzulassungen-november-2026/"
+            }
+          ],
+          "verified_at": "2026-12-03T21:30:11.930992Z"
+        },
+        "speech_preflight": {
+          "passed": true,
+          "visible_script_preserved": true,
+          "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "number_replacements": {
+            "38": "achtunddreißig",
+            "37,2": "siebenunddreißig Komma zwei"
+          },
+          "brand_spoken": false,
+          "brand_pronunciation": "TAYVORIQ=>Tayvorik",
+          "version": "v24-visible-to-tts-number-and-brand-proof",
+          "brand_replacements": {
+            "TAYVORIQ": "Tayvorik"
+          },
+          "brand_normalization_version": "final-v20-tayvorik-v1"
+        },
+        "story_depth_gate": {
+          "result": "PASS",
+          "repair": null,
+          "issues": []
+        },
+        "surprise_or_reframe": "Der Elektroanteil lag im Vorjahresmonat noch bei 22,2 Prozent. EY sieht in der staatlichen Prämie einen wichtigen Treiber der höheren Nachfrage.",
+        "target_duration": 35,
+        "tiktok_metadata": {
+          "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "caption": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. #TAYVORIQ #Trendjagd #Technologie #KI",
+          "hashtags": [
+            "#TAYVORIQ",
+            "#Trendjagd",
+            "#Technologie",
+            "#KI"
+          ],
+          "privacy_default": "PUBLIC_TO_EVERYONE",
+          "review_visibility": "PUBLIC_REVIEW_AFTER_APPROVAL"
+        },
+        "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+        "trend_angle": "Welche konkrete Veränderung hinter E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden wirklich steckt.",
+        "trend_origin": "manual-or-provider-only",
+        "trend_signal": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+        "universal_platform_cta": true,
+        "upload_status": "NOT_STARTED_PENDING_APPROVAL",
+        "viewer_payoff": "Du erhältst verifizierte Einordnung und den nächsten konkreten Schritt.",
+        "viewer_question": "Wie knapp lagen reine E-Autos vor Hybriden und was treibt den Anstieg?",
+        "viewer_questions": {
+          "what_changes_for_me": "Achte auf bestätigte Funktionen, Termin und konkrete Alltagsfolge.",
+          "what_happened": "Aktuelle Meldungen richten Aufmerksamkeit auf E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden.",
+          "what_is_certain": "Sicher ist nur der nachvollziehbar bestätigte Kern der Meldung.",
+          "what_is_uncertain": "Offen bleibt, wie stark und wie schnell sich die Entwicklung tatsächlich auswirkt.",
+          "what_should_i_watch": "Achte auf bestätigte Funktionen, Termin und konkrete Alltagsfolge.",
+          "why_should_i_care": "Aus einer Ankündigung kann gerade eine praktisch relevante Veränderung werden."
+        },
+        "viewer_test": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung.",
+        "visual_topic_guard": "strict-topic-bound-v23",
+        "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+        "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+        "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+        "why_now": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+        "youtube_metadata": {
+          "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "description": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. #TAYVORIQ #Trendjagd #Technologie #KI",
+          "hashtags": [
+            "#TAYVORIQ",
+            "#Trendjagd",
+            "#Technologie",
+            "#KI"
+          ],
+          "tags": [
+            "technology_ai",
+            "TAYVORIQ",
+            "Trendjagd",
+            "Shorts"
+          ]
+        }
+      },
+      "quality_report": {
+        "passed": true,
+        "issues": [],
+        "word_count": 52,
+        "body_words": 47,
+        "cta_words": 5,
+        "cta_start_ratio": 0.904,
+        "self_contained": true,
+        "native_language_voice_configured": true,
+        "quality_version": "v20.1-provider-aware-german-narration",
+        "checked_at": "2026-12-04T16:35:08+00:00",
+        "editorial_five_answers": {
+          "passed": true,
+          "answers": {
+            "what_happened": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen.",
+            "why_happening": "Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie.",
+            "who_is_affected": "Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent.",
+            "personal_impact": "Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze.",
+            "action_now": "Prüfe vor der Entscheidung dein Ladeprofil und die Förderung."
+          }
+        },
+        "v11_quality_cycle_guard": {
+          "passed": true,
+          "cycle_removed": true,
+          "base_quality": "v5-captured-by-v11",
+          "human_story_forced_prefix_suppressed": false,
+          "quality_gates_weakened": false
+        },
+        "editorial_repair_strategy": "verified-request-canonical-no-reexpand",
+        "content_editor_version": "v27-topic-safe-cta-runtime",
+        "factual_cause_guard": "standard",
+        "speech_preflight": {
+          "passed": true,
+          "visible_script_preserved": true,
+          "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "number_replacements": {
+            "38": "achtunddreißig",
+            "37,2": "siebenunddreißig Komma zwei"
+          },
+          "brand_spoken": false,
+          "brand_pronunciation": "TAYVORIQ=>Tayvorik",
+          "version": "v24-visible-to-tts-number-and-brand-proof",
+          "brand_replacements": {
+            "TAYVORIQ": "Tayvorik"
+          },
+          "brand_normalization_version": "final-v20-tayvorik-v1"
+        },
+        "tts_preview": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "policy_grounding_guard": "standard",
+        "authoritative_length_contract": {
+          "reconciled": false,
+          "reason": "no-legacy-shortfall",
+          "quality_gates_weakened": false
+        },
+        "native_language_voice": {
+          "configured": true,
+          "language_is_german": true,
+          "provider_requested": "chatterbox_v3",
+          "provider_id": "chatterbox-multilingual-v3:de",
+          "elevenlabs_german_voice_present": false,
+          "chatterbox_enabled": true,
+          "chatterbox_language": "de",
+          "edge_voice": "de-DE-ConradNeural",
+          "version": "v20.1-provider-aware-native-german-voice-gate"
+        }
+      },
+      "audio": {
+        "voice_path": "voice.mp3",
+        "voice_duration_seconds": 26.34,
+        "provider": "chatterbox_multilingual_v3",
+        "voice_provider_requested": "chatterbox_multilingual_v3",
+        "voice_provider_used": "chatterbox_multilingual_v3",
+        "model_id": "v3",
+        "voice_settings": {
+          "language_id": "de",
+          "exaggeration": 0.5,
+          "cfg_weight": 0.47,
+          "reference_audio_used": true,
+          "chunk_count": 1,
+          "loudness_target_lufs": -16,
+          "narrator_pitch_factor": 1.0,
+          "narrator_pitch_shift_applied": false,
+          "narrator_articulation_preserved": true,
+          "narrator_loudness_target_lufs": -16,
+          "narrator_mastering_profile": "neutral-native-v2",
+          "deep_voice_gate": {
+            "passed": true,
+            "repair_applied": false,
+            "repair_factor": 1.0,
+            "repair_factors": [],
+            "repair_passes": [],
+            "maximum_repair_passes": 0,
+            "minimum_cumulative_feedback_factor": 1.0,
+            "feedback_measurement_required": true,
+            "before": {
+              "median_f0_hz": 132.23,
+              "p10_f0_hz": 101.27,
+              "p90_f0_hz": 192.77,
+              "pitch_span_hz": 91.51,
+              "silence_ratio": 0.068
+            },
+            "after": {
+              "median_f0_hz": 132.23,
+              "p10_f0_hz": 101.27,
+              "p90_f0_hz": 192.77,
+              "pitch_span_hz": 91.51,
+              "silence_ratio": 0.068
+            },
+            "allowed_f0_hz": [
+              65.0,
+              230.0
+            ],
+            "bounded_repair_window_hz": [
+              65.0,
+              230.0
+            ],
+            "repair_window_basis": "final-gate-divided-by-bounded-pitch-factor",
+            "provider_required": "chatterbox_multilingual_v3",
+            "fallback_allowed": false,
+            "quality_gates_weakened": false,
+            "contract_version": "golden-path-deep-voice-self-heal-v3"
+          },
+          "quality_gates_weakened": false
+        },
+        "target_voice_duration_seconds": 26.364,
+        "raw_voice_duration_seconds": 24.0,
+        "duration_delta_seconds": -0.024,
+        "generation_elapsed_seconds": 345.169,
+        "fallback": false,
+        "quality_profile": "tayvoriq-native-natural-narrator-chatterbox-v38",
+        "worker_report": {
+          "provider": "chatterbox_multilingual",
+          "requested_model_version": "v3",
+          "model_version": "v3",
+          "installed_package_version": "0.1.7",
+          "language_id": "de",
+          "device": "cpu",
+          "hf_auth_mode": "anonymous-public-model",
+          "passed": true,
+          "compatibility_mode": "native-version-selection",
+          "model_version_fallback": false,
+          "sample_rate": 24000,
+          "duration_seconds": 24.0,
+          "chunks": [
+            "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte."
+          ],
+          "chunk_count": 1,
+          "model_load_seconds": 23.867,
+          "generation_seconds": [
+            302.773
+          ],
+          "total_seconds": 338.151,
+          "reference_audio_used": true,
+          "exaggeration": 0.5,
+          "cfg_weight": 0.47,
+          "output": "out/tayvoriq-youtube-tiktok/candidate-01/20261204_140420_e-autos-liegen-im-november-bei-den-neuzulassungen-knapp-vor-hybriden/tiktok/voice_chatterbox_raw.wav",
+          "output_bytes": 1152044,
+          "audio_container": "wav-pcm16-standard-library"
+        },
+        "natural_voice_target_seconds": 26.364,
+        "natural_voice_wpm": 132.0,
+        "full_short_target_seconds": 35.0,
+        "coherent_chunk_limit": 1,
+        "configured_max_chars": 520,
+        "premium_voice_timeout_budget_seconds": 480,
+        "pronunciation_prepared": true,
+        "pronunciation_profile": "de-critical-terms-v1",
+        "narrator_tone_applied": false,
+        "narrator_pitch_shift_applied": false,
+        "human_narrator_quality_profile": true,
+        "natural_pacing_contract_passed": true,
+        "premium_voice_required": true,
+        "premium_voice_contract_passed": true,
+        "continuous_narrator_take": true,
+        "artificial_compound_splitting": false,
+        "internal_hyphen_preserved": true,
+        "human_pronunciation_profile": "de-critical-san-disk-ka-i-v1",
+        "targeted_acronym_pronunciation_aid": true,
+        "sandisk_spoken_form": "San Disk",
+        "critical_term_pronunciation_aid": true,
+        "critical_term_pronunciation_terms": [
+          "EY"
+        ],
+        "critical_term_speech_surface_only": true,
+        "pronunciation_contract_version": "de-acronym-letter-names-v2",
+        "all_visible_acronyms_normalized": true,
+        "pronunciation_replacements": {
+          "38": "achtunddreißig",
+          "37,2": "siebenunddreißig Komma zwei",
+          "TAYVORIQ": "Tayvorik"
+        },
+        "spoken_contract_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "tayvoriq_spoken_replacement": "",
+        "brand_spoken_fallback_used": false,
+        "brand_spoken_fallback_semantic_only": false,
+        "visible_script_unchanged": true,
+        "canonical_review_contract_unchanged": true,
+        "exact_chatterbox_model_required": "v3",
+        "exact_chatterbox_model_passed": true,
+        "golden_human_reference_required": true,
+        "golden_human_reference_used": true,
+        "golden_human_reference_commit": "08e2dada47d4e823ae139d1151a07fea1ff5d92c",
+        "quality_gates_weakened": false,
+        "deep_voice_gate": {
+          "passed": true,
+          "repair_applied": false,
+          "repair_factor": 1.0,
+          "repair_factors": [],
+          "repair_passes": [],
+          "maximum_repair_passes": 0,
+          "minimum_cumulative_feedback_factor": 1.0,
+          "feedback_measurement_required": true,
+          "before": {
+            "median_f0_hz": 132.23,
+            "p10_f0_hz": 101.27,
+            "p90_f0_hz": 192.77,
+            "pitch_span_hz": 91.51,
+            "silence_ratio": 0.068
+          },
+          "after": {
+            "median_f0_hz": 132.23,
+            "p10_f0_hz": 101.27,
+            "p90_f0_hz": 192.77,
+            "pitch_span_hz": 91.51,
+            "silence_ratio": 0.068
+          },
+          "allowed_f0_hz": [
+            65.0,
+            230.0
+          ],
+          "bounded_repair_window_hz": [
+            65.0,
+            230.0
+          ],
+          "repair_window_basis": "final-gate-divided-by-bounded-pitch-factor",
+          "provider_required": "chatterbox_multilingual_v3",
+          "fallback_allowed": false,
+          "quality_gates_weakened": false,
+          "contract_version": "golden-path-deep-voice-self-heal-v3"
+        },
+        "golden_voice_floor": {
+          "version": "v1",
+          "passed": true,
+          "artificial_pitch_shift_forbidden": true,
+          "narrator_pitch_factor": 1.0,
+          "human_rejected_profiles_forbidden": true,
+          "quality_gates_weakened": false
+        },
+        "pre_render_transcript_validation": {
+          "passed": true,
+          "similarity": 0.9833,
+          "missing_critical_terms": [],
+          "expected_tokens": 61,
+          "actual_tokens": 59,
+          "excessive_extra_words": false,
+          "forbidden_tail": false,
+          "transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "contract_expected": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "contract_actual": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "role": "final",
+          "raw_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "normalized_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "normalized_contract_expected": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "asr_orthographic_equivalence_applied": true,
+          "hallucinated_tail": false,
+          "terminal_token_match": true,
+          "segment_min_similarity": 0.95,
+          "similarity_gate_passed": true,
+          "transcription_attempt": 1,
+          "postmux_min_similarity": 0.95,
+          "base_gate_passed": true,
+          "attempts": [
+            {
+              "passed": true,
+              "similarity": 0.9833,
+              "missing_critical_terms": [],
+              "expected_tokens": 61,
+              "actual_tokens": 59,
+              "excessive_extra_words": false,
+              "forbidden_tail": false,
+              "transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "contract_expected": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "contract_actual": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "role": "final",
+              "raw_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "normalized_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "normalized_contract_expected": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+              "asr_orthographic_equivalence_applied": true,
+              "hallucinated_tail": false,
+              "terminal_token_match": true,
+              "segment_min_similarity": 0.95,
+              "similarity_gate_passed": true,
+              "transcription_attempt": 1,
+              "postmux_min_similarity": 0.95,
+              "base_gate_passed": true
+            }
+          ],
+          "attempt": 2,
+          "required": true,
+          "min_similarity": 0.95,
+          "quality_gates_weakened": false
+        },
+        "pre_render_voice_attempt": 2,
+        "post_audio_quality_gate": {
+          "passed": true,
+          "provider": "chatterbox_multilingual_v3",
+          "duration_seconds": 26.34,
+          "target_duration_seconds": 35,
+          "fallback": false,
+          "fallback_from": null,
+          "pre_render_transcript_passed": true,
+          "pre_render_transcript_similarity": 0.9833,
+          "pre_render_cta_morphology_passed": true,
+          "required_spoken_cta": "folge dem kanal",
+          "quality_gates_weakened": false
+        },
+        "number_pronunciation_replacements": {
+          "38": "achtunddreißig",
+          "37,2": "siebenunddreißig Komma zwei"
+        },
+        "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "spoken_number_normalization_required": true,
+        "spoken_number_normalization_passed": true,
+        "speech_preflight_version": "v20-german-number-verbalization",
+        "native_language_voice_configured": true,
+        "native_language_voice": {
+          "configured": true,
+          "language_is_german": true,
+          "provider_requested": "chatterbox_v3",
+          "provider_id": "chatterbox-multilingual-v3:de",
+          "elevenlabs_german_voice_present": false,
+          "chatterbox_enabled": true,
+          "chatterbox_language": "de",
+          "edge_voice": "de-DE-ConradNeural",
+          "version": "v20.1-provider-aware-native-german-voice-gate"
+        }
+      },
+      "render": {
+        "video_path": "short.mp4",
+        "asset_report": [
+          {
+            "scene": 1,
+            "duration": 4.233,
+            "source": "pexels_video",
+            "frame_range": [
+              0,
+              127
+            ],
+            "query": "electric cars at charging stations",
+            "requested_query": "electric cars parked at car dealership",
+            "asset": "stock.mp4",
+            "pexels_source_sha256": "6033a719f472e28462b20aa372806d7b4264c5d155bea58daa43296ea6f13991",
+            "source_clip_sha256": "f157bde4407dc7f722fdce5983620f0c6d4a3ad409c42e5e18ed5194dc665dae",
+            "subtitle_present": true,
+            "source_media_url": "https://videos.pexels.com/video-files/9790211/9790211-hd_1080_1920_30fps.mp4",
+            "real_video_provider_attempts": 1
+          },
+          {
+            "scene": 2,
+            "source": "pexels_video",
+            "query": "electric vehicle plugged into a charging station",
+            "requested_query": "electric vehicle plugged into a charging station",
+            "visual_query_repaired": false,
+            "real_video_provider_attempts": 1,
+            "duration": 5.174,
+            "subtitle_present": true,
+            "asset": "scene_02.mp4",
+            "pexels_source_sha256": "e6a1b21763b81773c1afef102a7ebe0a492416155853ad1ed6e51c5c83405d14",
+            "source_clip_sha256": "3fa440addc93c5005950851b962f87e6d4575eecbc0b0bec37a7b7f85ec0f69e",
+            "frame_range": [
+              127,
+              283
+            ]
+          },
+          {
+            "scene": 3,
+            "duration": 4.233,
+            "source": "pexels_video",
+            "frame_range": [
+              283,
+              410
+            ],
+            "query": "hybrid car charging station",
+            "requested_query": "hybrid car driving city street",
+            "asset": "stock.mp4",
+            "pexels_source_sha256": "472b37316cb5747ccfb4f2f31e01707baaf951b1f2d308cb5d94083d11dde42c",
+            "source_clip_sha256": "416aec3868c75e2184f9e721b1445aa98ad0c471f2df80519608b9dae0aba5f8",
+            "subtitle_present": true,
+            "source_media_url": "https://videos.pexels.com/video-files/9790212/9790212-hd_1080_1920_30fps.mp4",
+            "real_video_provider_attempts": 3
+          },
+          {
+            "scene": 4,
+            "source": "pexels_video",
+            "query": "electric vehicle driving into public charging station",
+            "requested_query": "electric vehicle driving into public charging station",
+            "visual_query_repaired": false,
+            "real_video_provider_attempts": 1,
+            "duration": 4.233,
+            "subtitle_present": true,
+            "asset": "scene_04.mp4",
+            "pexels_source_sha256": "842c6fb28bb278f84e0bcba03df5d50f618c2318ab745c0ee3b47764b89be0fd",
+            "source_clip_sha256": "f2b5fd9c4570c6dea0efe3aef21dbcd34cd51cc990719fda1a85cf6b7d3183a5",
+            "frame_range": [
+              410,
+              537
+            ]
+          },
+          {
+            "scene": 5,
+            "source": "pexels_video",
+            "query": "driver plugs car charging cable close up",
+            "requested_query": "driver plugs car charging cable close up",
+            "visual_query_repaired": false,
+            "real_video_provider_attempts": 1,
+            "duration": 4.233,
+            "subtitle_present": true,
+            "asset": "scene_05.mp4",
+            "pexels_source_sha256": "d79c47b51973fe184d286fcf4989b25585f8995416f91a87ec65e7d1f1f9726d",
+            "source_clip_sha256": "d7ac0fb5d654ad742858444fb24c2ebab37e53bf5f816516b0fcf0feb0dbb83a",
+            "frame_range": [
+              537,
+              664
+            ]
+          },
+          {
+            "scene": 6,
+            "source": "pexels_video",
+            "query": "customer inspecting an electric car at dealership",
+            "requested_query": "customer inspecting an electric car at dealership",
+            "visual_query_repaired": false,
+            "real_video_provider_attempts": 1,
+            "duration": 4.86,
+            "subtitle_present": true,
+            "asset": "scene_06.mp4",
+            "pexels_source_sha256": "ea47cf209775d46a443c7f9d48c7e83862e9021c095c246a18baec51862088ed",
+            "source_clip_sha256": "1f1980eefed04942140d925a828c3f40079c05d17c2510ae22bcad745b8dc77e",
+            "frame_range": [
+              664,
+              828
+            ]
+          }
+        ],
+        "render_size": "1080x1920",
+        "bytes": 18455017,
+        "voice_duration_seconds": 26.34,
+        "final_duration_seconds": 26.967,
+        "end_padding_seconds": 0.627,
+        "requested_duration_seconds": 35.0,
+        "duration_delta_seconds": -8.033,
+        "duration_status": "REVIEW"
+      },
+      "video_path": "short_tiktok.mp4",
+      "upload_status": "PENDING_APPROVAL",
+      "visual_checkpoint_repair": {
+        "profile": "single-audited-scene-replacement-v1",
+        "target_platform": "tiktok",
+        "replacement_frame_checks": [
+          {
+            "source_clip_sha256": "416aec3868c75e2184f9e721b1445aa98ad0c471f2df80519608b9dae0aba5f8",
+            "provider": "gemini:gemini-3.5-flash",
+            "passed": true,
+            "observation": "Nahaufnahme des Ladeanschlusses eines Fahrzeugs mit eingestecktem Ladekabel.",
+            "relevant": true,
+            "sharp": true,
+            "unobstructed": true
+          }
+        ],
+        "visual_motion_package_prevalidated": true,
+        "actual_frame_semantics_prevalidated": false,
+        "script_changed": false,
+        "sources_changed": false,
+        "voice_changed": false,
+        "full_pipeline_restarted": false,
+        "quality_gates_weakened": false,
+        "scene": 3,
+        "frames": [
+          283,
+          410
+        ],
+        "unchanged_video_frames": 701,
+        "audio_sha256": {
+          "copy": "a0df573ae8445196ea28aa50c79e9cc34c3ae3d292b8bae85a86f83e4b88bd28",
+          "pcm_s16le": "1b140cb27480586e3a3f2dd04502d5a4207b992fb949f8212c366d33725db053"
+        },
+        "revised_export_sha256": "8e1fca52e9561cfe7bb8b37d63defd498a4081704d6381897756400e3516fb70"
+      }
+    }
+  },
+  "platform_package": {
+    "requested_platform": "youtube_tiktok",
+    "targets": [
+      "youtube_shorts",
+      "tiktok"
+    ],
+    "packages": [
+      {
+        "platform": "youtube_shorts",
+        "status": "PENDING_APPROVAL",
+        "video_file": "short_youtube.mp4",
+        "metadata": {
+          "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "description": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. #TAYVORIQ #Trendjagd #Technologie #KI",
+          "hashtags": [
+            "#TAYVORIQ",
+            "#Trendjagd",
+            "#Technologie",
+            "#KI"
+          ],
+          "tags": [
+            "technology_ai",
+            "TAYVORIQ",
+            "Trendjagd",
+            "Shorts"
+          ]
+        },
+        "cta": "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "viewer_payoff": "Du erhältst verifizierte Einordnung und den nächsten konkreten Schritt."
+      },
+      {
+        "platform": "tiktok",
+        "status": "PENDING_APPROVAL",
+        "video_file": "short_tiktok.mp4",
+        "metadata": {
+          "title": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+          "caption": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. #TAYVORIQ #Trendjagd #Technologie #KI",
+          "hashtags": [
+            "#TAYVORIQ",
+            "#Trendjagd",
+            "#Technologie",
+            "#KI"
+          ],
+          "privacy_default": "PUBLIC_TO_EVERYONE",
+          "review_visibility": "PUBLIC_REVIEW_AFTER_APPROVAL"
+        },
+        "cta": "Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "viewer_payoff": "Du erhältst verifizierte Einordnung und den nächsten konkreten Schritt."
+      }
+    ]
+  },
+  "visual_checkpoint_repair": {
+    "profile": "explained-audited-scene-batch-v1",
+    "changes": [
+      {
+        "profile": "single-audited-scene-replacement-v1",
+        "target_platform": "tiktok",
+        "replacement_frame_checks": [
+          {
+            "source_clip_sha256": "416aec3868c75e2184f9e721b1445aa98ad0c471f2df80519608b9dae0aba5f8",
+            "provider": "gemini:gemini-3.5-flash",
+            "passed": true,
+            "observation": "Nahaufnahme des Ladeanschlusses eines Fahrzeugs mit eingestecktem Ladekabel.",
+            "relevant": true,
+            "sharp": true,
+            "unobstructed": true
+          }
+        ],
+        "visual_motion_package_prevalidated": true,
+        "actual_frame_semantics_prevalidated": false,
+        "script_changed": false,
+        "sources_changed": false,
+        "voice_changed": false,
+        "full_pipeline_restarted": false,
+        "quality_gates_weakened": false,
+        "scene": 3,
+        "frames": [
+          283,
+          410
+        ],
+        "unchanged_video_frames": 701,
+        "audio_sha256": {
+          "copy": "a0df573ae8445196ea28aa50c79e9cc34c3ae3d292b8bae85a86f83e4b88bd28",
+          "pcm_s16le": "1b140cb27480586e3a3f2dd04502d5a4207b992fb949f8212c366d33725db053"
+        },
+        "revised_export_sha256": "8e1fca52e9561cfe7bb8b37d63defd498a4081704d6381897756400e3516fb70"
+      },
+      {
+        "profile": "single-audited-scene-replacement-v1",
+        "target_platform": "youtube_shorts",
+        "replacement_frame_checks": [
+          {
+            "source_clip_sha256": "f2b5fd9c4570c6dea0efe3aef21dbcd34cd51cc990719fda1a85cf6b7d3183a5",
+            "provider": "gemini:gemini-3.5-flash",
+            "passed": true,
+            "observation": "Nahaufnahme eines Ladesteckers an einer roten Tesla-Supercharger-Ladesäule",
+            "relevant": true,
+            "sharp": true,
+            "unobstructed": true
+          }
+        ],
+        "visual_motion_package_prevalidated": true,
+        "actual_frame_semantics_prevalidated": false,
+        "script_changed": false,
+        "sources_changed": false,
+        "voice_changed": false,
+        "full_pipeline_restarted": false,
+        "quality_gates_weakened": false,
+        "scene": 3,
+        "frames": [
+          283,
+          410
+        ],
+        "unchanged_video_frames": 701,
+        "audio_sha256": {
+          "copy": "c77f64ea05113337043ba45861c965f6c46c121e396706a9dabeebf29aac57d3",
+          "pcm_s16le": "97739c54403d6dfadd80cd1c5f74ec834d5c5a64fd3fd2ec6e92ec883f6c8627"
+        },
+        "revised_export_sha256": "b9cf3b9dbca601fcb869ff0c4db215d5d038234e6fa54d3cde517a2e6ccb6bc9"
+      },
+      {
+        "profile": "single-audited-scene-replacement-v1",
+        "target_platform": "youtube_shorts",
+        "replacement_frame_checks": [
+          {
+            "source_clip_sha256": "6ac86e4b7025af16f1e21ae74022d5cf49f52a5b2d0ca1be02b369e551b926c4",
+            "provider": "gemini:gemini-3.5-flash",
+            "passed": true,
+            "observation": "Eine Frau steigt auf einem Parkplatz vor einem Supermarkt in ein hellblaues Elektroauto ein.",
+            "relevant": true,
+            "sharp": true,
+            "unobstructed": true
+          }
+        ],
+        "visual_motion_package_prevalidated": true,
+        "actual_frame_semantics_prevalidated": false,
+        "script_changed": false,
+        "sources_changed": false,
+        "voice_changed": false,
+        "full_pipeline_restarted": false,
+        "quality_gates_weakened": false,
+        "scene": 5,
+        "frames": [
+          537,
+          664
+        ],
+        "unchanged_video_frames": 701,
+        "audio_sha256": {
+          "copy": "c77f64ea05113337043ba45861c965f6c46c121e396706a9dabeebf29aac57d3",
+          "pcm_s16le": "97739c54403d6dfadd80cd1c5f74ec834d5c5a64fd3fd2ec6e92ec883f6c8627"
+        },
+        "revised_export_sha256": "18ade73e21c705ecb40d715ca3b2fb1b9c6c5257222a1fadfc38786cba41c07b"
+      }
+    ],
+    "script_changed": false,
+    "sources_changed": false,
+    "voice_changed": false,
+    "full_pipeline_restarted": false,
+    "quality_gates_weakened": false
+  },
+  "checkpoint_migration": {
+    "from_implementation_sha": "b885079504f6047657583cc0dc4c86cc34d8ca46",
+    "to_implementation_sha": "719cdbcc0bce1e564e2c6bef15d179beb31866f7",
+    "changed_paths": [
+      ".automation/tayvoriq-quality-status.json",
+      "tests/test_tayvoriq_vw_bargaining_checkpoint.py",
+      "tools/tayvoriq_silent_tail_repair_v1.py"
+    ],
+    "scope": "localized-quality-repair-input-only",
+    "repair_targets": [
+      "VOICE"
+    ],
+    "full_reaudit_required": true,
+    "old_quality_proof_reused": false,
+    "old_master_approval_reused": false,
+    "quality_gates_weakened": false
+  },
+  "tail_trim_visual_review": {
+    "review": {
+      "score": 94,
+      "passed": true,
+      "blockers": [],
+      "findings": [
+        "Alle Szenen auf beiden Plattformen nutzen qualitativ hochwertiges, reales Videomaterial ohne Renderfehler oder KI-Artefakte.",
+        "Die Text-Overlays sind durch das dunkle Pill-Background-Design auf allen Hintergründen hervorragend mobil lesbar.",
+        "Der inhaltliche Bezug zwischen gesprochenem Text und visueller Ebene ist durchgehend schlüssig (Zulassungen, Ladetechnik, Kaufentscheidung, Autohaus).",
+        "Innerhalb jeder Plattform ist jede Szene visuell einzigartig und bietet Abwechslung im Bildfluss."
+      ],
+      "marketing_visual_strengths": [
+        "Starke visuelle Varianz durch den Mix aus Nahaufnahmen (Ladestecker, Ladesäulen), Totalen (Parkplatz/Bestand) und human-centric Szenen (Autohaus, Einstieg ins Fahrzeug).",
+        "Hohe Vertrauenswirkung durch authentische Produkt- und Infrastrukturaufnahmen.",
+        "Perfekte mobile Textlesbarkeit dank konsistentem typografischen Overlay."
+      ],
+      "score_rationale": "Das Bildmaterial erfüllt höchste professionelle Standards für Short-Form-Marketing. Es gibt keine Blocker, Renderfehler oder irreführende Darstellungen. Ein kleiner Abzug erfolgt lediglich, weil in einigen Ladeszenen sehr ähnliche Motive der Ladeinfrastruktur (z. B. Tesla Supercharger) auf beiden Plattformen wiederverwendet wurden, was aber innerhalb der jeweiligen Plattformen vollkommen korrekt und variabel gelöst ist.",
+      "quality_defects": [],
+      "scene_checks": [
+        {
+          "platform": "youtube_shorts",
+          "scene": 1,
+          "visible_subject": "Übersichtsaufnahme eines großen Autoparkplatzes mit zahlreichen Neufahrzeugen",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "youtube_shorts",
+          "scene": 2,
+          "visible_subject": "Nahaufnahme eines eingesteckten Ladekabel-Steckers an der Ladeklappe eines E-Autos",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "youtube_shorts",
+          "scene": 3,
+          "visible_subject": "Detailansicht eines eingehängten Tesla Supercharger-Ladesteckers an der Säule",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "youtube_shorts",
+          "scene": 4,
+          "visible_subject": "Dunkle Limousine beim Ladevorgang an einer Station im Freien",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "youtube_shorts",
+          "scene": 5,
+          "visible_subject": "Frau steigt auf einem Parkplatz in ein hellblaues Kompakt-Elektroauto ein",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "youtube_shorts",
+          "scene": 6,
+          "visible_subject": "Kundin begutachtet den Außenspiegel eines Neuwagens im Autohaus",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 1,
+          "visible_subject": "Freistehende PowerCharge Ladesäule im Grünen",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 2,
+          "visible_subject": "Weißes Elektrofahrzeug an der Ladesäule aus tiefem Blickwinkel",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 3,
+          "visible_subject": "Nahaufnahme des Ladeanschlusses eines grauen Fahrzeugs mit eingestecktem Kabel",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 4,
+          "visible_subject": "Rote Tesla Supercharger Ladesäule mit eingehängter Ladekupplung",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 5,
+          "visible_subject": "Hand hält einen Elektroauto-Schnellladestecker (NACS/DC) in die Kamera",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 6,
+          "visible_subject": "Zwei Personen sitzen freudig im Innenraum eines Neufahrzeugs im Showroom",
+          "relevant": true,
+          "distinct": true
+        }
+      ],
+      "cinematic_export_evidence": {},
+      "scene_export_sha256": {
+        "youtube_shorts": "0654c7da28fcb2641c473ee484eccf97520f59c31c6d3fc5ef5b189b85154c68",
+        "tiktok": "3a9c3b97cb910944a9fa49ad748acbdb9d131af0d3489d5197cc91322c42801e"
+      },
+      "provider": "gemini:gemini-3.5-flash",
+      "reviewed_frames": [
+        "youtube_shorts-scene-01.jpg",
+        "youtube_shorts-scene-02.jpg",
+        "youtube_shorts-scene-03.jpg",
+        "youtube_shorts-scene-04.jpg",
+        "youtube_shorts-scene-05.jpg",
+        "youtube_shorts-scene-06.jpg",
+        "tiktok-scene-01.jpg",
+        "tiktok-scene-02.jpg",
+        "tiktok-scene-03.jpg",
+        "tiktok-scene-04.jpg",
+        "tiktok-scene-05.jpg",
+        "tiktok-scene-06.jpg"
+      ],
+      "score_contract_version": "visual-score-v1",
+      "provider_model_fallback": {
+        "selected_model": "gemini-3.5-flash",
+        "attempted_models": [
+          "gemini-3.5-flash"
+        ],
+        "provider_failures_before_success": [],
+        "same_frames_and_prompt": true,
+        "quality_gate_weakened": false,
+        "fail_closed": true
+      }
+    },
+    "binding": {
+      "topic": "E-Autos liegen im November bei den Neuzulassungen knapp vor Hybriden",
+      "text_packages_sha256": "8369d01821ad9eeee3f111c149c7438fd357453894d34dd334718d7049fb9fb7",
+      "exports": {
+        "youtube_shorts": "0654c7da28fcb2641c473ee484eccf97520f59c31c6d3fc5ef5b189b85154c68",
+        "tiktok": "3a9c3b97cb910944a9fa49ad748acbdb9d131af0d3489d5197cc91322c42801e"
+      }
+    },
+    "source_exports": {
+      "youtube_shorts": "0654c7da28fcb2641c473ee484eccf97520f59c31c6d3fc5ef5b189b85154c68",
+      "tiktok": "83cfcd7951102ac0e1a0043a4d080745d9924139b73d2db1c01f6e8f99037233"
+    }
+  },
+  "preapproval_ai_audit": {
+    "schema_version": 3,
+    "agent": "TAYVORIQ_PREAPPROVAL_EVIDENCE_CALIBRATED_AGENT_V3",
+    "passed": true,
+    "scores": {
+      "factual_accuracy": 98,
+      "pronunciation": 98,
+      "marketing": 92,
+      "sales": 94,
+      "platform_fit": 96,
+      "visual": 94,
+      "overall": 95
+    },
+    "thresholds": {
+      "factual_accuracy": 90,
+      "pronunciation": 95,
+      "marketing": 80,
+      "sales": 75,
+      "platform_fit": 80,
+      "visual": 78,
+      "overall": 85
+    },
+    "audio_reports": {
+      "youtube_shorts": {
+        "platform": "youtube_shorts",
+        "passed": true,
+        "expected_spoken_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "similarity": 0.9833,
+        "average_logprob": -0.077,
+        "critical_terms": [
+          {
+            "source": "38",
+            "spoken": "achtunddreißig",
+            "kind": "number"
+          },
+          {
+            "source": "37,2",
+            "spoken": "siebenunddreißig Komma zwei",
+            "kind": "number"
+          }
+        ],
+        "missing_critical_terms": [],
+        "blockers": [],
+        "transcription_model": "whisper-large-v3",
+        "orthographic_pronunciation_alias_proofs": [],
+        "number_orthographic_alias_proofs": [
+          {
+            "source": "38",
+            "canonical_spoken_form_de": "achtunddreißig",
+            "tts_contract_proved": true,
+            "independent_asr_orthography": "38",
+            "quality_gates_weakened": false
+          },
+          {
+            "source": "37,2",
+            "canonical_spoken_form_de": "siebenunddreißig Komma zwei",
+            "tts_contract_proved": true,
+            "independent_asr_orthography": "37,2",
+            "quality_gates_weakened": false
+          }
+        ],
+        "pronunciation_contract_version": "de-acronym-letter-names-v2",
+        "strict_number_audit": {
+          "required": true,
+          "visible_script": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "number_replacements": {
+            "38": "achtunddreißig",
+            "37,2": "siebenunddreißig Komma zwei"
+          },
+          "transcription_prompt_used": false,
+          "version": "v2-unbiased-number-proof-compressed-audio"
+        },
+        "raw_similarity_before_safe_normalization": 0.9831,
+        "safe_orthographic_contract_normalization": true,
+        "normalized_expected_spoken_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "normalized_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "minimum_transcript_similarity": 0.82,
+        "request_bound_voice_quality_contract": false
+      },
+      "tiktok": {
+        "platform": "tiktok",
+        "passed": true,
+        "expected_spoken_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "similarity": 0.9667,
+        "average_logprob": -0.0623,
+        "critical_terms": [
+          {
+            "source": "38",
+            "spoken": "achtunddreißig",
+            "kind": "number"
+          },
+          {
+            "source": "37,2",
+            "spoken": "siebenunddreißig Komma zwei",
+            "kind": "number"
+          }
+        ],
+        "missing_critical_terms": [],
+        "blockers": [],
+        "transcription_model": "whisper-large-v3",
+        "orthographic_pronunciation_alias_proofs": [],
+        "number_orthographic_alias_proofs": [
+          {
+            "source": "38",
+            "canonical_spoken_form_de": "achtunddreißig",
+            "tts_contract_proved": true,
+            "independent_asr_orthography": "38",
+            "quality_gates_weakened": false
+          },
+          {
+            "source": "37,2",
+            "canonical_spoken_form_de": "siebenunddreißig Komma zwei",
+            "tts_contract_proved": true,
+            "independent_asr_orthography": "37,2",
+            "quality_gates_weakened": false
+          }
+        ],
+        "pronunciation_contract_version": "de-acronym-letter-names-v2",
+        "strict_number_audit": {
+          "required": true,
+          "visible_script": "Reine E-Autos erreichten im November 38 Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2 Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "tts_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut EY stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+          "number_replacements": {
+            "38": "achtunddreißig",
+            "37,2": "siebenunddreißig Komma zwei"
+          },
+          "transcription_prompt_used": false,
+          "version": "v2-unbiased-number-proof-compressed-audio"
+        },
+        "raw_similarity_before_safe_normalization": 0.9661,
+        "safe_orthographic_contract_normalization": true,
+        "normalized_expected_spoken_text": "Reine E-Autos erreichten im November achtunddreißig Prozent der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf siebenunddreißig Komma zwei Prozent. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "normalized_transcript": "Reine E-Autos erreichten im November 38% der Neuzulassungen. Laut Eh Ypsilon stieg die Nachfrage vor allem wegen der staatlichen Prämie. Hybride inklusive Plug-in-Hybride kamen zusammen auf 37,2%. Für dich zählen beim Autokauf Förderbedingungen und verfügbare Ladeplätze. Prüfe vor der Entscheidung dein Ladeprofil und die Förderung. Folge dem Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "minimum_transcript_similarity": 0.82,
+        "request_bound_voice_quality_contract": false
+      }
+    },
+    "spoken_claim_reports": {},
+    "marketing_review": {
+      "factual_accuracy": {
+        "score": 98.0,
+        "blockers": [],
+        "findings": [
+          "Alle genannten Daten (38 % E-Auto-Anteil, 37,2 % Hybride) und Kausalzusammenhänge (Erklärung von EY zur staatlichen Prämie) sind durch die gelieferten Quellen (Tagesschau, Reuters, ecomento) vollständig belegt."
+        ]
+      },
+      "pronunciation_interpretation": {
+        "score": 95.0,
+        "blockers": [],
+        "findings": [
+          "Das Audio-Transkript stimmt inhaltlich präzise mit dem sichtbaren Skript überein. Die Abweichung bei TikTok ('dem Kanal' statt 'diesem Kanal') ist grammatikalisch korrekt und entstellt den Sinn nicht."
+        ]
+      },
+      "marketing_effectiveness": {
+        "score": 92.0,
+        "blockers": [],
+        "findings": [
+          "Der Hook zieht mit konkreten Marktdaten sofort Aufmerksamkeit an. Der Nutzen für den Zuschauer (Überprüfung von Ladeprofil und Förderung) wird direkt und ohne Clickbait vermittelt."
+        ]
+      },
+      "sales_effectiveness": {
+        "score": 94.0,
+        "blockers": [],
+        "findings": [
+          "Klarer, nachvollziehbarer Expertise-CTA. Der Grund zum Folgen/Abonnieren basiert auf verifizierter Einordnung und echtem Informationswert ohne künstlichen Druck."
+        ]
+      },
+      "platform_fit": {
+        "score": 96.0,
+        "blockers": [],
+        "findings": [
+          "Plattformgerechte Trennung der Handlungsaufforderungen ('Abonniere' für YouTube Shorts, 'Folge' für TikTok) sowie passende Hashtags und Metadaten."
+        ]
+      },
+      "overall_score": 95.0,
+      "approval_recommendation": "PASS",
+      "blockers": [],
+      "strengths": [
+        "Faktisch lückenlose Absicherung durch drei unabhängige Medienquellen.",
+        "Plattformgerechte Differenzierung der Calls-to-Action.",
+        "Starke Verknüpfung von Marktstatistik und persönlicher Relevanz für den Zuschauer."
+      ],
+      "repair_instructions": [],
+      "score_scale_normalized": true,
+      "provider_model_fallback": {
+        "selected_model": "gemini-3.5-flash",
+        "attempted_models": [
+          "gemini-3.5-flash"
+        ],
+        "provider_failures_before_success": [],
+        "same_prompt": true,
+        "quality_gate_weakened": false
+      }
+    },
+    "visual_review": {
+      "score": 94,
+      "passed": true,
+      "blockers": [],
+      "findings": [
+        "Alle Szenen auf beiden Plattformen nutzen qualitativ hochwertiges, reales Videomaterial ohne Renderfehler oder KI-Artefakte.",
+        "Die Text-Overlays sind durch das dunkle Pill-Background-Design auf allen Hintergründen hervorragend mobil lesbar.",
+        "Der inhaltliche Bezug zwischen gesprochenem Text und visueller Ebene ist durchgehend schlüssig (Zulassungen, Ladetechnik, Kaufentscheidung, Autohaus).",
+        "Innerhalb jeder Plattform ist jede Szene visuell einzigartig und bietet Abwechslung im Bildfluss."
+      ],
+      "marketing_visual_strengths": [
+        "Starke visuelle Varianz durch den Mix aus Nahaufnahmen (Ladestecker, Ladesäulen), Totalen (Parkplatz/Bestand) und human-centric Szenen (Autohaus, Einstieg ins Fahrzeug).",
+        "Hohe Vertrauenswirkung durch authentische Produkt- und Infrastrukturaufnahmen.",
+        "Perfekte mobile Textlesbarkeit dank konsistentem typografischen Overlay."
+      ],
+      "score_rationale": "Das Bildmaterial erfüllt höchste professionelle Standards für Short-Form-Marketing. Es gibt keine Blocker, Renderfehler oder irreführende Darstellungen. Ein kleiner Abzug erfolgt lediglich, weil in einigen Ladeszenen sehr ähnliche Motive der Ladeinfrastruktur (z. B. Tesla Supercharger) auf beiden Plattformen wiederverwendet wurden, was aber innerhalb der jeweiligen Plattformen vollkommen korrekt und variabel gelöst ist.",
+      "quality_defects": [],
+      "scene_checks": [
+        {
+          "platform": "youtube_shorts",
+          "scene": 1,
+          "visible_subject": "Übersichtsaufnahme eines großen Autoparkplatzes mit zahlreichen Neufahrzeugen",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "youtube_shorts",
+          "scene": 2,
+          "visible_subject": "Nahaufnahme eines eingesteckten Ladekabel-Steckers an der Ladeklappe eines E-Autos",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "youtube_shorts",
+          "scene": 3,
+          "visible_subject": "Detailansicht eines eingehängten Tesla Supercharger-Ladesteckers an der Säule",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "youtube_shorts",
+          "scene": 4,
+          "visible_subject": "Dunkle Limousine beim Ladevorgang an einer Station im Freien",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "youtube_shorts",
+          "scene": 5,
+          "visible_subject": "Frau steigt auf einem Parkplatz in ein hellblaues Kompakt-Elektroauto ein",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "youtube_shorts",
+          "scene": 6,
+          "visible_subject": "Kundin begutachtet den Außenspiegel eines Neuwagens im Autohaus",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 1,
+          "visible_subject": "Freistehende PowerCharge Ladesäule im Grünen",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 2,
+          "visible_subject": "Weißes Elektrofahrzeug an der Ladesäule aus tiefem Blickwinkel",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 3,
+          "visible_subject": "Nahaufnahme des Ladeanschlusses eines grauen Fahrzeugs mit eingestecktem Kabel",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 4,
+          "visible_subject": "Rote Tesla Supercharger Ladesäule mit eingehängter Ladekupplung",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 5,
+          "visible_subject": "Hand hält einen Elektroauto-Schnellladestecker (NACS/DC) in die Kamera",
+          "relevant": true,
+          "distinct": true
+        },
+        {
+          "platform": "tiktok",
+          "scene": 6,
+          "visible_subject": "Zwei Personen sitzen freudig im Innenraum eines Neufahrzeugs im Showroom",
+          "relevant": true,
+          "distinct": true
+        }
+      ],
+      "cinematic_export_evidence": {},
+      "scene_export_sha256": {
+        "youtube_shorts": "0654c7da28fcb2641c473ee484eccf97520f59c31c6d3fc5ef5b189b85154c68",
+        "tiktok": "3a9c3b97cb910944a9fa49ad748acbdb9d131af0d3489d5197cc91322c42801e"
+      },
+      "provider": "gemini:gemini-3.5-flash",
+      "reviewed_frames": [
+        "youtube_shorts-scene-01.jpg",
+        "youtube_shorts-scene-02.jpg",
+        "youtube_shorts-scene-03.jpg",
+        "youtube_shorts-scene-04.jpg",
+        "youtube_shorts-scene-05.jpg",
+        "youtube_shorts-scene-06.jpg",
+        "tiktok-scene-01.jpg",
+        "tiktok-scene-02.jpg",
+        "tiktok-scene-03.jpg",
+        "tiktok-scene-04.jpg",
+        "tiktok-scene-05.jpg",
+        "tiktok-scene-06.jpg"
+      ],
+      "score_contract_version": "visual-score-v1",
+      "provider_model_fallback": {
+        "selected_model": "gemini-3.5-flash",
+        "attempted_models": [
+          "gemini-3.5-flash"
+        ],
+        "provider_failures_before_success": [],
+        "same_frames_and_prompt": true,
+        "quality_gate_weakened": false,
+        "fail_closed": true
+      }
+    },
+    "objective_conversion_review": {
+      "passed": true,
+      "score": 83,
+      "action_ok": true,
+      "platform_specific_actions_ok": true,
+      "youtube_action_ok": true,
+      "tiktok_action_ok": true,
+      "required_platforms_present": true,
+      "benefit_hits": [
+        "verifiziert",
+        "konkrete schritte"
+      ],
+      "length_words": 9,
+      "length_ok": true,
+      "consistent_across_platforms": true,
+      "semantic_tail_consistent": true,
+      "platform_contracts_ok": true,
+      "manipulative_pressure": false,
+      "ctas": [
+        "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte."
+      ],
+      "ctas_by_platform": {
+        "youtube_shorts": "Abonniere diesen Kanal für verifizierte Einordnung und konkrete Schritte.",
+        "tiktok": "Folge diesem Kanal für verifizierte Einordnung und konkrete Schritte."
+      },
+      "semantic_tails": [
+        "für verifizierte einordnung und konkrete schritte.",
+        "für verifizierte einordnung und konkrete schritte."
+      ],
+      "quality_gate_weakened": false
+    },
+    "blockers": [],
+    "strengths": [
+      "Faktisch lückenlose Absicherung durch drei unabhängige Medienquellen.",
+      "Plattformgerechte Differenzierung der Calls-to-Action.",
+      "Starke Verknüpfung von Marktstatistik und persönlicher Relevanz für den Zuschauer."
+    ],
+    "repair_instructions": [],
+    "providers": {
+      "marketing": "gemini:gemini-3.5-flash",
+      "visual": "gemini:gemini-3.5-flash",
+      "audio": "groq:whisper-large-v3-objective-score",
+      "conversion": "deterministic-cta-benefit-gate-v1"
+    },
+    "human_review_allowed": true,
+    "quality_gates_weakened": false,
+    "score_calibration": {
+      "provider_scales": "0-1-or-0-10-or-0-100-to-percent",
+      "pronunciation": "objective-transcript-similarity-and-confidence",
+      "sales": "max-independent-judge-and-objective-cta-benefit-score",
+      "overall": "fixed-weight-evidence-score",
+      "spoken_claim_coverage": "minimum-final-script-and-final-media-evidence",
+      "marketing_provider_order": "gemini-retry-first-groq-fallback",
+      "visual_provider_order": "configured-gemini-then-3.6-flash-then-3.5-flash-lite"
+    }
+  }
+}
