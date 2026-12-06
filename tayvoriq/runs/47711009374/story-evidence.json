@@ -1,0 +1,309 @@
+{
+  "audio_assembly": {
+    "approved_voice_sha256": "a84adb0269cad95af15b1226cc77ff5a3c2c872be80e7e162263eecc5e5c3e3c",
+    "visuals_reviewed": true,
+    "final_postmux_speech_checked": true
+  },
+  "plan_sha256": "308a8ce173d6703959ee5a76f9a4ef702edb8ef625967f6f0e6b4238804e0cd9",
+  "source_context_sha256": "d05b58bb8145e3ff4f6a536abcd326ec9c38dec4b14125accee43a533aa95116",
+  "masters": {
+    "youtube_shorts": {
+      "sha256": "1ffbca64f6de0880ac3d74c63977fb946077b7618e5196af02b3a355ecbf7fb8",
+      "postmux_checked": true,
+      "audio_sha256": "b37ee769ca4a8e9b375b6fed3270f5543499c22999684b200302e499de053c87",
+      "scenes": [
+        {
+          "scene_id": "opening",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Warum liegen hier drei Schienen? Zwei Stuttgarter Bahnen mit verschiedenen Spurweiten teilten sich dieses Gleis.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "assets": [
+              {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Verschiedene_Spurweiten_Stra%C3%9Fenbahn_Stuttgart_%28Haltestelle_Rathaus%29.jpg",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Verschiedene_Spurweiten_Stra%C3%9Fenbahn_Stuttgart_(Haltestelle_Rathaus).jpg",
+                "creator": "Ubahnverleih",
+                "license": "CC0 1.0",
+                "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+                "motif": "Haltestelle Rathaus, Dreischienengleis",
+                "edit": "Ausschnitt, gedreht",
+                "sha256": "0f0926afb62097c703bf45dbaebea75f012917d93c86d284419d6e6cad42672f",
+                "render_sha256": "d0c47b390b2b335bf02b4577f979022f7deb40303903aca612e5b4ae0964abd9"
+              }
+            ]
+          }
+        },
+        {
+          "scene_id": "archive-transition",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die alte Straßenbahn fuhr auf der schmaleren Spur. Als Stuttgart auf Stadtbahn umstellte, waren auf manchen Strecken eine Zeit lang beide unterwegs.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "assets": [
+              {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Stuttgart_tramline_15_in_1991_9.jpg",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_tramline_15_in_1991_9.jpg",
+                "creator": "Smiley.toerist",
+                "license": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "motif": "Straßenbahnlinie 15 am Olgaeck, 1991",
+                "edit": "Vollbild, skaliert",
+                "sha256": "183a3237f97ff535cd0af611caeca8a96bca03a7ea06c211f5516a1f2693aef6",
+                "render_sha256": "64eb1aed317682f34b78dc04a74b54f928d987f198b487a6edbefbcac2ef9896"
+              },
+              {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Stuttgart_Stadtbahn_1991_1.jpg",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Stadtbahn_1991_1.jpg",
+                "creator": "Smiley.toerist",
+                "license": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "motif": "Stadtbahnlinie 5 am Olgaeck, 1991",
+                "edit": "Vollbild, skaliert",
+                "sha256": "1259dd8e9d547ce6945ea60fe89b4004b47b41d8df799f47d17e803836caa61f",
+                "render_sha256": "c47e9dff21d6048343bdc6d2c2c9a63f2e9ae4a0946af16121f86f2b9552693a"
+              }
+            ]
+          }
+        },
+        {
+          "scene_id": "two-gauges",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Schau auf die beiden äußeren Schienen. Die Stadtbahn braucht das breite Paar. Die Straßenbahn nimmt eine der äußeren Schienen und die dritte dazwischen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "own_explanatory_animation",
+            "assets": []
+          }
+        },
+        {
+          "scene_id": "shared-rail",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Genau darin steckt der Trick. Eine Schiene benutzen beide gemeinsam. Deshalb brauchte es für zwei Spurweiten nur drei Schienen auf dieser Strecke.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "own_explanatory_animation",
+            "assets": []
+          }
+        },
+        {
+          "scene_id": "olduse",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Und warum liegt die dritte Schiene stellenweise noch da? Auf erhaltenen Abschnitten können die historischen Straßenbahnen bis heute auf ihrer schmalen Spur fahren.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "assets": [
+              {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Stra%C3%9Fenbahn_Stuttgart_Budapester_Platz_23_Tw_276.JPG",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenbahn_Stuttgart_Budapester_Platz_23_Tw_276.JPG",
+                "creator": "Joma2411",
+                "license": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "motif": "Oldtimerlinie 23 am Budapester Platz, 2018",
+                "edit": "Vollbild, skaliert",
+                "sha256": "46e9f19f5d643bdce56b63faf2f4b4469a68395fcddbff4a4ecd605485d8ea35",
+                "render_sha256": "779d52eeb6359a66748ba35f3f404f0d1d69cf58c0d0c1122a4425f35b971d44"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "tiktok": {
+      "sha256": "1ffbca64f6de0880ac3d74c63977fb946077b7618e5196af02b3a355ecbf7fb8",
+      "postmux_checked": true,
+      "audio_sha256": "b37ee769ca4a8e9b375b6fed3270f5543499c22999684b200302e499de053c87",
+      "scenes": [
+        {
+          "scene_id": "opening",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Warum liegen hier drei Schienen? Zwei Stuttgarter Bahnen mit verschiedenen Spurweiten teilten sich dieses Gleis.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "assets": [
+              {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Verschiedene_Spurweiten_Stra%C3%9Fenbahn_Stuttgart_%28Haltestelle_Rathaus%29.jpg",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Verschiedene_Spurweiten_Stra%C3%9Fenbahn_Stuttgart_(Haltestelle_Rathaus).jpg",
+                "creator": "Ubahnverleih",
+                "license": "CC0 1.0",
+                "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+                "motif": "Haltestelle Rathaus, Dreischienengleis",
+                "edit": "Ausschnitt, gedreht",
+                "sha256": "0f0926afb62097c703bf45dbaebea75f012917d93c86d284419d6e6cad42672f",
+                "render_sha256": "d0c47b390b2b335bf02b4577f979022f7deb40303903aca612e5b4ae0964abd9"
+              }
+            ]
+          }
+        },
+        {
+          "scene_id": "archive-transition",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die alte Straßenbahn fuhr auf der schmaleren Spur. Als Stuttgart auf Stadtbahn umstellte, waren auf manchen Strecken eine Zeit lang beide unterwegs.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "assets": [
+              {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Stuttgart_tramline_15_in_1991_9.jpg",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_tramline_15_in_1991_9.jpg",
+                "creator": "Smiley.toerist",
+                "license": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "motif": "Straßenbahnlinie 15 am Olgaeck, 1991",
+                "edit": "Vollbild, skaliert",
+                "sha256": "183a3237f97ff535cd0af611caeca8a96bca03a7ea06c211f5516a1f2693aef6",
+                "render_sha256": "64eb1aed317682f34b78dc04a74b54f928d987f198b487a6edbefbcac2ef9896"
+              },
+              {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Stuttgart_Stadtbahn_1991_1.jpg",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Stadtbahn_1991_1.jpg",
+                "creator": "Smiley.toerist",
+                "license": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "motif": "Stadtbahnlinie 5 am Olgaeck, 1991",
+                "edit": "Vollbild, skaliert",
+                "sha256": "1259dd8e9d547ce6945ea60fe89b4004b47b41d8df799f47d17e803836caa61f",
+                "render_sha256": "c47e9dff21d6048343bdc6d2c2c9a63f2e9ae4a0946af16121f86f2b9552693a"
+              }
+            ]
+          }
+        },
+        {
+          "scene_id": "two-gauges",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Schau auf die beiden äußeren Schienen. Die Stadtbahn braucht das breite Paar. Die Straßenbahn nimmt eine der äußeren Schienen und die dritte dazwischen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "own_explanatory_animation",
+            "assets": []
+          }
+        },
+        {
+          "scene_id": "shared-rail",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Genau darin steckt der Trick. Eine Schiene benutzen beide gemeinsam. Deshalb brauchte es für zwei Spurweiten nur drei Schienen auf dieser Strecke.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "own_explanatory_animation",
+            "assets": []
+          }
+        },
+        {
+          "scene_id": "olduse",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Und warum liegt die dritte Schiene stellenweise noch da? Auf erhaltenen Abschnitten können die historischen Straßenbahnen bis heute auf ihrer schmalen Spur fahren.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "assets": [
+              {
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Stra%C3%9Fenbahn_Stuttgart_Budapester_Platz_23_Tw_276.JPG",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenbahn_Stuttgart_Budapester_Platz_23_Tw_276.JPG",
+                "creator": "Joma2411",
+                "license": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "motif": "Oldtimerlinie 23 am Budapester Platz, 2018",
+                "edit": "Vollbild, skaliert",
+                "sha256": "46e9f19f5d643bdce56b63faf2f4b4469a68395fcddbff4a4ecd605485d8ea35",
+                "render_sha256": "779d52eeb6359a66748ba35f3f404f0d1d69cf58c0d0c1122a4425f35b971d44"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
