@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "human_review_allowed": true,
+  "quality_gates_weakened": false,
+  "visual_review": {
+    "passed": true,
+    "scenes": [
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert-Bosch-Work-rules-1906.webp",
+        "asset_sha1": "46429aee9e3c6cd8c5ac9d1fa34e202fe73ba5e3",
+        "creator": "Robert Bosch",
+        "license": "Public Domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_036.jpg",
+        "asset_sha1": "49a88d8bb94999f2deb6baab39efa625a0555a20",
+        "creator": "Unbekannter Fotograf",
+        "license": "Public Domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_035.jpg",
+        "asset_sha1": "65676c7403f206a4dbbba73afb65b466087caa68",
+        "creator": "Unbekannter Fotograf",
+        "license": "Public Domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Bosch_im_Chefb%C3%BCro_1906.jpg",
+        "asset_sha1": "6101f9c4c3af9ef7a38a1d7699f1d779c8b0a8bf",
+        "creator": "Unbekannter Fotograf",
+        "license": "Public Domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_036.jpg",
+        "asset_sha1": "49a88d8bb94999f2deb6baab39efa625a0555a20",
+        "creator": "Unbekannter Fotograf",
+        "license": "Public Domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert-Bosch-Work-rules-1906.webp",
+        "asset_sha1": "c31a407e080e4ae645f7e2902f03b23adb57fa17",
+        "creator": "Robert Bosch",
+        "license": "Public Domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert-Bosch-Work-rules-1906.webp",
+        "asset_sha1": "46429aee9e3c6cd8c5ac9d1fa34e202fe73ba5e3",
+        "creator": "Robert Bosch",
+        "license": "Public Domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_035.jpg",
+        "asset_sha1": "65676c7403f206a4dbbba73afb65b466087caa68",
+        "creator": "Unbekannter Fotograf",
+        "license": "Public Domain"
+      }
+    ]
+  },
+  "audio_reports": {
+    "youtube_shorts": {
+      "passed": true,
+      "postmux_checked": true
+    },
+    "tiktok": {
+      "passed": true,
+      "postmux_checked": true
+    }
+  }
+}

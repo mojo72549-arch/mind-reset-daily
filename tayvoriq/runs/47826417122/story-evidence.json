@@ -1,0 +1,376 @@
+{
+  "audio_assembly": {
+    "retained_voice": true,
+    "postmux_checked": true
+  },
+  "plan_sha256": "7142badec5f035bff25e9a6c4d5f8547c7a69251ff3914f988043b746af5506f",
+  "source_context_sha256": "3d349665148073719082fb76c1c6b55633392f0138cec74ebbd327d81ab2995a",
+  "masters": {
+    "youtube_shorts": {
+      "sha256": "f0103da78e3ad27761dac3e8fc1aedc1b2776a080c87e0290b64841229044f5a",
+      "postmux_checked": true,
+      "audio_sha256": "8858e899599d444c6defdd7bfb8089a4af6ba3e551a51775742511c670669f91",
+      "scenes": [
+        {
+          "scene_id": "bosch-1",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Acht Stunden Arbeit. Zehn Stunden bis Feierabend. Bei Bosch lag das an zwei Stunden Mittagspause.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert-Bosch-Work-rules-1906.webp",
+            "asset_sha1": "46429aee9e3c6cd8c5ac9d1fa34e202fe73ba5e3",
+            "creator": "Robert Bosch",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-2",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Das steht in einer Arbeitsordnung von 1906.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_036.jpg",
+            "asset_sha1": "49a88d8bb94999f2deb6baab39efa625a0555a20",
+            "creator": "Unbekannter Fotograf",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-3",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Im Sommer ging es um halb acht los und um halb sechs nach Hause. Acht Stunden bedeutete Arbeitszeit, nicht die gesamte Spanne des Tages.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_035.jpg",
+            "asset_sha1": "65676c7403f206a4dbbba73afb65b466087caa68",
+            "creator": "Unbekannter Fotograf",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-4",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Robert Bosch gehörte damit zu den frühen Unternehmern mit Achtstundentag.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Bosch_im_Chefb%C3%BCro_1906.jpg",
+            "asset_sha1": "6101f9c4c3af9ef7a38a1d7699f1d779c8b0a8bf",
+            "creator": "Unbekannter Fotograf",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-5",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Dahinter standen soziale und wirtschaftliche Gründe. Kürzere Schichten sollten Kräfte schonen. Außerdem wurde ein Zweischichtbetrieb möglich.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_036.jpg",
+            "asset_sha1": "49a88d8bb94999f2deb6baab39efa625a0555a20",
+            "creator": "Unbekannter Fotograf",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-6",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Reform hatte aber Grenzen. Für die in der Ordnung genannten Feiertage gab es keinen Lohn.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert-Bosch-Work-rules-1906.webp",
+            "asset_sha1": "c31a407e080e4ae645f7e2902f03b23adb57fa17",
+            "creator": "Robert Bosch",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-7",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Kürzere Arbeitszeiten waren also noch längst nicht die heutigen Arbeitsbedingungen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert-Bosch-Work-rules-1906.webp",
+            "asset_sha1": "46429aee9e3c6cd8c5ac9d1fa34e202fe73ba5e3",
+            "creator": "Robert Bosch",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-8",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Eine alte Fabrikregel führt zu einer Frage von heute, wie viel von deinem Tag gehört eigentlich der Arbeit?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_035.jpg",
+            "asset_sha1": "65676c7403f206a4dbbba73afb65b466087caa68",
+            "creator": "Unbekannter Fotograf",
+            "license": "Public Domain"
+          }
+        }
+      ]
+    },
+    "tiktok": {
+      "sha256": "f0103da78e3ad27761dac3e8fc1aedc1b2776a080c87e0290b64841229044f5a",
+      "postmux_checked": true,
+      "audio_sha256": "8858e899599d444c6defdd7bfb8089a4af6ba3e551a51775742511c670669f91",
+      "scenes": [
+        {
+          "scene_id": "bosch-1",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Acht Stunden Arbeit. Zehn Stunden bis Feierabend. Bei Bosch lag das an zwei Stunden Mittagspause.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert-Bosch-Work-rules-1906.webp",
+            "asset_sha1": "46429aee9e3c6cd8c5ac9d1fa34e202fe73ba5e3",
+            "creator": "Robert Bosch",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-2",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Das steht in einer Arbeitsordnung von 1906.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_036.jpg",
+            "asset_sha1": "49a88d8bb94999f2deb6baab39efa625a0555a20",
+            "creator": "Unbekannter Fotograf",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-3",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Im Sommer ging es um halb acht los und um halb sechs nach Hause. Acht Stunden bedeutete Arbeitszeit, nicht die gesamte Spanne des Tages.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_035.jpg",
+            "asset_sha1": "65676c7403f206a4dbbba73afb65b466087caa68",
+            "creator": "Unbekannter Fotograf",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-4",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Robert Bosch gehörte damit zu den frühen Unternehmern mit Achtstundentag.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Bosch_im_Chefb%C3%BCro_1906.jpg",
+            "asset_sha1": "6101f9c4c3af9ef7a38a1d7699f1d779c8b0a8bf",
+            "creator": "Unbekannter Fotograf",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-5",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Dahinter standen soziale und wirtschaftliche Gründe. Kürzere Schichten sollten Kräfte schonen. Außerdem wurde ein Zweischichtbetrieb möglich.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_036.jpg",
+            "asset_sha1": "49a88d8bb94999f2deb6baab39efa625a0555a20",
+            "creator": "Unbekannter Fotograf",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-6",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Reform hatte aber Grenzen. Für die in der Ordnung genannten Feiertage gab es keinen Lohn.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert-Bosch-Work-rules-1906.webp",
+            "asset_sha1": "c31a407e080e4ae645f7e2902f03b23adb57fa17",
+            "creator": "Robert Bosch",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-7",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Kürzere Arbeitszeiten waren also noch längst nicht die heutigen Arbeitsbedingungen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert-Bosch-Work-rules-1906.webp",
+            "asset_sha1": "46429aee9e3c6cd8c5ac9d1fa34e202fe73ba5e3",
+            "creator": "Robert Bosch",
+            "license": "Public Domain"
+          }
+        },
+        {
+          "scene_id": "bosch-8",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Eine alte Fabrikregel führt zu einer Frage von heute, wie viel von deinem Tag gehört eigentlich der Arbeit?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Boschareal,_035.jpg",
+            "asset_sha1": "65676c7403f206a4dbbba73afb65b466087caa68",
+            "creator": "Unbekannter Fotograf",
+            "license": "Public Domain"
+          }
+        }
+      ]
+    }
+  }
+}
