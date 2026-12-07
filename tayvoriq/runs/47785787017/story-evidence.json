@@ -1,0 +1,288 @@
+{
+  "audio_assembly": {
+    "retained_voice": true,
+    "postmux_checked": true
+  },
+  "plan_sha256": "86ac0e4aabb09b178a95e242cb81414d612efb4fa717f16841158278662b24f7",
+  "source_context_sha256": "ebabf29dd38a11790a2adb4786a1e24532c18031f6be0f286a981b8499d84211",
+  "masters": {
+    "youtube_shorts": {
+      "sha256": "93aca577be8db4a4e7cb3a89a8ffc23132628dc3c70875509e9fa97a95b549dc",
+      "postmux_checked": true,
+      "audio_sha256": "0dc4e829171e37bfc0d56b0c6bbeb1c6629ab59f7c0b342a3f9525ba7e9b86ba",
+      "scenes": [
+        {
+          "scene_id": "fahrrad-vorne",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " In Stuttgart fährt dein Fahrrad vorne mit, aber nur bergauf. Auf der Zacke kommt es auf einen eigenen Wagen, du sitzt dahinter.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart_Fahrradvorstellwagen_1111_Degerloch.jpg",
+            "asset_sha1": "a7bc2f4c5f068cb7fbf31623794ebb7c8e6ea1cc",
+            "creator": "Joma2411",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "scene_id": "anstieg",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Vom Marienplatz geht es hinauf nach Degerloch. Auf gut zwei Kilometern überwindet die Bahn mehr als 200 Höhenmeter.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20241216_Zahnradbahn_Stuttgart_-_A6401861.jpg",
+            "asset_sha1": "2d117691cb52808798ef03805eabae519d2460bc",
+            "creator": "Zinnmann",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "scene_id": "antrieb",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Strecke ist so steil, dass ein Zahnrad in eine Zahnstange zwischen den Schienen greift.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart._Schiene.JPG",
+            "asset_sha1": "8e8fbc0b80a36355c3601039452b0f6e793aebd3",
+            "creator": "MSeses",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "scene_id": "geschichte",
+          "speech": {
+            "passed": true,
+            "similarity": 0.9924242424242424,
+            "transcript": " Seit 1884 verbindet die Bahn die Stadt mit den Filtern. Früher transportierte sie auch Waren. Heute hilft sie Radfahrern über den Berg.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart_Zahnradbahnhof.jpg",
+            "asset_sha1": "54671392dea369bebb9e35cf822d4f217c2c3b01",
+            "creator": "Frank Nowotny",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "scene_id": "mitnahme",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Fahrradmitnahme ist kostenlos, aber nur durchgehend vom Marienplatz bis Degerloch erlaubt. Du stellst dein Rad selbst auf den Vorstellwagen und holst es oben wieder ab.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart_Fahrradvorstellwagen_1111_Degerloch.jpg",
+            "asset_sha1": "a7bc2f4c5f068cb7fbf31623794ebb7c8e6ea1cc",
+            "creator": "Joma2411",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "scene_id": "alltag",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " So wird aus der alten Bergbahn eine praktische Hilfe im Alltag. Hast du dein Fahrrad dort schon einmal mitgenommen?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20241216_Zahnradbahn_Stuttgart_-_A6401861.jpg",
+            "asset_sha1": "2d117691cb52808798ef03805eabae519d2460bc",
+            "creator": "Zinnmann",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    },
+    "tiktok": {
+      "sha256": "93aca577be8db4a4e7cb3a89a8ffc23132628dc3c70875509e9fa97a95b549dc",
+      "postmux_checked": true,
+      "audio_sha256": "0dc4e829171e37bfc0d56b0c6bbeb1c6629ab59f7c0b342a3f9525ba7e9b86ba",
+      "scenes": [
+        {
+          "scene_id": "fahrrad-vorne",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " In Stuttgart fährt dein Fahrrad vorne mit, aber nur bergauf. Auf der Zacke kommt es auf einen eigenen Wagen, du sitzt dahinter.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart_Fahrradvorstellwagen_1111_Degerloch.jpg",
+            "asset_sha1": "a7bc2f4c5f068cb7fbf31623794ebb7c8e6ea1cc",
+            "creator": "Joma2411",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "scene_id": "anstieg",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Vom Marienplatz geht es hinauf nach Degerloch. Auf gut zwei Kilometern überwindet die Bahn mehr als 200 Höhenmeter.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20241216_Zahnradbahn_Stuttgart_-_A6401861.jpg",
+            "asset_sha1": "2d117691cb52808798ef03805eabae519d2460bc",
+            "creator": "Zinnmann",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "scene_id": "antrieb",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Strecke ist so steil, dass ein Zahnrad in eine Zahnstange zwischen den Schienen greift.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart._Schiene.JPG",
+            "asset_sha1": "8e8fbc0b80a36355c3601039452b0f6e793aebd3",
+            "creator": "MSeses",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "scene_id": "geschichte",
+          "speech": {
+            "passed": true,
+            "similarity": 0.9924242424242424,
+            "transcript": " Seit 1884 verbindet die Bahn die Stadt mit den Filtern. Früher transportierte sie auch Waren. Heute hilft sie Radfahrern über den Berg.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart_Zahnradbahnhof.jpg",
+            "asset_sha1": "54671392dea369bebb9e35cf822d4f217c2c3b01",
+            "creator": "Frank Nowotny",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "scene_id": "mitnahme",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Fahrradmitnahme ist kostenlos, aber nur durchgehend vom Marienplatz bis Degerloch erlaubt. Du stellst dein Rad selbst auf den Vorstellwagen und holst es oben wieder ab.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart_Fahrradvorstellwagen_1111_Degerloch.jpg",
+            "asset_sha1": "a7bc2f4c5f068cb7fbf31623794ebb7c8e6ea1cc",
+            "creator": "Joma2411",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "scene_id": "alltag",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " So wird aus der alten Bergbahn eine praktische Hilfe im Alltag. Hast du dein Fahrrad dort schon einmal mitgenommen?",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20241216_Zahnradbahn_Stuttgart_-_A6401861.jpg",
+            "asset_sha1": "2d117691cb52808798ef03805eabae519d2460bc",
+            "creator": "Zinnmann",
+            "license": "CC BY-SA 4.0"
+          }
+        }
+      ]
+    }
+  }
+}

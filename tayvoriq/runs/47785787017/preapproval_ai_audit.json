@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "human_review_allowed": true,
+  "quality_gates_weakened": false,
+  "visual_review": {
+    "passed": true,
+    "scenes": [
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart_Fahrradvorstellwagen_1111_Degerloch.jpg",
+        "asset_sha1": "a7bc2f4c5f068cb7fbf31623794ebb7c8e6ea1cc",
+        "creator": "Joma2411",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20241216_Zahnradbahn_Stuttgart_-_A6401861.jpg",
+        "asset_sha1": "2d117691cb52808798ef03805eabae519d2460bc",
+        "creator": "Zinnmann",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart._Schiene.JPG",
+        "asset_sha1": "8e8fbc0b80a36355c3601039452b0f6e793aebd3",
+        "creator": "MSeses",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart_Zahnradbahnhof.jpg",
+        "asset_sha1": "54671392dea369bebb9e35cf822d4f217c2c3b01",
+        "creator": "Frank Nowotny",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zahnradbahn_Stuttgart_Fahrradvorstellwagen_1111_Degerloch.jpg",
+        "asset_sha1": "a7bc2f4c5f068cb7fbf31623794ebb7c8e6ea1cc",
+        "creator": "Joma2411",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20241216_Zahnradbahn_Stuttgart_-_A6401861.jpg",
+        "asset_sha1": "2d117691cb52808798ef03805eabae519d2460bc",
+        "creator": "Zinnmann",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "audio_reports": {
+    "youtube_shorts": {
+      "passed": true,
+      "postmux_checked": true
+    },
+    "tiktok": {
+      "passed": true,
+      "postmux_checked": true
+    }
+  }
+}
