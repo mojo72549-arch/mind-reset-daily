@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "human_review_allowed": true,
+  "quality_gates_weakened": false,
+  "visual_review": {
+    "passed": true,
+    "scenes": [
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+        "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+        "creator": "Andreas Praefcke",
+        "license": "CC BY 3.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_vom_Fernsehturm_1.jpg",
+        "asset_sha1": "72904678b45f448b5a736adde27182787eb7f44f",
+        "creator": "Andreas Praefcke",
+        "license": "CC BY 3.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+        "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+        "creator": "Andreas Praefcke",
+        "license": "CC BY 3.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_02.jpg",
+        "asset_sha1": "801b3f3fa632b965465dcf26e5b91f0279f4acbc",
+        "creator": "Andreas Praefcke",
+        "license": "CC BY 3.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+        "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+        "creator": "Andreas Praefcke",
+        "license": "CC BY 3.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_02.jpg",
+        "asset_sha1": "801b3f3fa632b965465dcf26e5b91f0279f4acbc",
+        "creator": "Andreas Praefcke",
+        "license": "CC BY 3.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_vom_Fernsehturm_1.jpg",
+        "asset_sha1": "72904678b45f448b5a736adde27182787eb7f44f",
+        "creator": "Andreas Praefcke",
+        "license": "CC BY 3.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+        "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+        "creator": "Andreas Praefcke",
+        "license": "CC BY 3.0"
+      }
+    ]
+  },
+  "audio_reports": {
+    "youtube_shorts": {
+      "passed": true,
+      "postmux_checked": true
+    },
+    "tiktok": {
+      "passed": true,
+      "postmux_checked": true
+    }
+  }
+}

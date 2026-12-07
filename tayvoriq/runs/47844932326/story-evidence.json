@@ -1,0 +1,376 @@
+{
+  "audio_assembly": {
+    "retained_voice": true,
+    "postmux_checked": true
+  },
+  "plan_sha256": "e815d2aa043217471cf54ece42164263124466363b309ba8e2e1f99914d81978",
+  "source_context_sha256": "4603d8803ff0e2d81a5b480ebadd14388daaba6af3b777c980441e72ba882bab",
+  "masters": {
+    "youtube_shorts": {
+      "sha256": "c80dac1e5090204aaf7597653441f644b556142ae7f48f043db2ef680053eda4",
+      "postmux_checked": true,
+      "audio_sha256": "d9b5bcf4af10f7ca5f6be8ff36709d1288762cb98dccf586c2510f03eaaaed3d",
+      "scenes": [
+        {
+          "scene_id": "turm-1",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Stuttgarts Fernsehturm sollte ein Stahlmast werden. Ein Ingenieur schlug einen Betonturm mit Aussicht vor.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+            "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-2",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Anfang der 50er Jahre brauchte der Süddeutsche Rundfunk eine neue Sendeantenne. Geplant war ein hoher Gittermast mit Halteseilen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_vom_Fernsehturm_1.jpg",
+            "asset_sha1": "72904678b45f448b5a736adde27182787eb7f44f",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-3",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Fritz Leonhardt überzeugte die Verantwortlichen von einem anderen Konzept.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+            "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-4",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Ein schlanker Turm aus Stahlbeton. Oben sollten Besucher die Aussicht genießen und einkehren.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_02.jpg",
+            "asset_sha1": "801b3f3fa632b965465dcf26e5b91f0279f4acbc",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-5",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " 1956 wurde der Turm eröffnet.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+            "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-6",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Er war der erste Fernsehturm dieser Bauart weltweit und wurde zum Vorbild für viele weitere Türme.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_02.jpg",
+            "asset_sha1": "801b3f3fa632b965465dcf26e5b91f0279f4acbc",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-7",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Idee verband also Sendetechnik mit einem Ausflugsziel. Aus einer technischen Anlage wurde ein Wahrzeichen für die Stadt.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_vom_Fernsehturm_1.jpg",
+            "asset_sha1": "72904678b45f448b5a736adde27182787eb7f44f",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-8",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Wenn du den Turm heute siehst, steckt dahinter eine Frage, welche Alltagsbauten könnten mehr sein als reine Zweckbauten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+            "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        }
+      ]
+    },
+    "tiktok": {
+      "sha256": "c80dac1e5090204aaf7597653441f644b556142ae7f48f043db2ef680053eda4",
+      "postmux_checked": true,
+      "audio_sha256": "d9b5bcf4af10f7ca5f6be8ff36709d1288762cb98dccf586c2510f03eaaaed3d",
+      "scenes": [
+        {
+          "scene_id": "turm-1",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Stuttgarts Fernsehturm sollte ein Stahlmast werden. Ein Ingenieur schlug einen Betonturm mit Aussicht vor.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+            "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-2",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Anfang der 50er Jahre brauchte der Süddeutsche Rundfunk eine neue Sendeantenne. Geplant war ein hoher Gittermast mit Halteseilen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_vom_Fernsehturm_1.jpg",
+            "asset_sha1": "72904678b45f448b5a736adde27182787eb7f44f",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-3",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Fritz Leonhardt überzeugte die Verantwortlichen von einem anderen Konzept.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+            "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-4",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Ein schlanker Turm aus Stahlbeton. Oben sollten Besucher die Aussicht genießen und einkehren.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_02.jpg",
+            "asset_sha1": "801b3f3fa632b965465dcf26e5b91f0279f4acbc",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-5",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " 1956 wurde der Turm eröffnet.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+            "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-6",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Er war der erste Fernsehturm dieser Bauart weltweit und wurde zum Vorbild für viele weitere Türme.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_02.jpg",
+            "asset_sha1": "801b3f3fa632b965465dcf26e5b91f0279f4acbc",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-7",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Idee verband also Sendetechnik mit einem Ausflugsziel. Aus einer technischen Anlage wurde ein Wahrzeichen für die Stadt.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_vom_Fernsehturm_1.jpg",
+            "asset_sha1": "72904678b45f448b5a736adde27182787eb7f44f",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "scene_id": "turm-8",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Wenn du den Turm heute siehst, steckt dahinter eine Frage, welche Alltagsbauten könnten mehr sein als reine Zweckbauten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stuttgart_Fernsehturm_01.jpg",
+            "asset_sha1": "9c45a96baf094959867c82e33813b79e0040f162",
+            "creator": "Andreas Praefcke",
+            "license": "CC BY 3.0"
+          }
+        }
+      ]
+    }
+  }
+}
