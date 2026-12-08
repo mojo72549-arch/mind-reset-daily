@@ -1,0 +1,332 @@
+{
+  "audio_assembly": {
+    "retained_voice": true,
+    "postmux_checked": true
+  },
+  "plan_sha256": "877f7561b16d92e4ed15c771979a40237d306cd38f28a8539297fd2bd594e5bf",
+  "source_context_sha256": "95f6aa115fb4760116429154c751cbbc644926099a3cc7805607881c12409c32",
+  "masters": {
+    "youtube_shorts": {
+      "sha256": "73dafef2b785d32f8bab2c5143e3d93d8fcb4e2643b5cf8639f8b7ea457aa52f",
+      "postmux_checked": true,
+      "audio_sha256": "1e19c85751bb72bfef18b32108c9c0dfabd0ddae10b220e3e84042642eda3998",
+      "scenes": [
+        {
+          "scene_id": "bertha-1",
+          "speech": {
+            "passed": true,
+            "similarity": 0.9931972789115646,
+            "transcript": " An einer Apotheke tante Bertha Benz ihr Auto. Der Treibstoff hieß Ligroin.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Landappbw_82205_1822_Apotheke_Stadt-Apotheke_Wiesloch_Wiesloch,_Hauptstra%C3%9Fe.jpg",
+            "asset_sha1": "1c62945be13a8ff81fc2dac4e610b4a37d53bc2d",
+            "creator": "Christina",
+            "license": "CC0"
+          }
+        },
+        {
+          "scene_id": "bertha-2",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Im August 1888 fuhr sie mit ihren beiden Söhnen von Mannheim nach Pforzheim, ohne ihren Mann vorher einzuweihen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Berthabenzportrait.jpg",
+            "asset_sha1": "fdd436e2eeedc5817a4c388b1af66bdc802ed859",
+            "creator": "Bühler, Mannheim",
+            "license": "Public domain"
+          }
+        },
+        {
+          "scene_id": "bertha-3",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Strecke führte über größtenteils unbefestigte Wege. Nach mehr als 12 Stunden und über 100 Kilometern kamen sie an.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
+            "asset_sha1": "b7a919b64a0b6c2141922d4d27c593ee6ec9c0c5",
+            "creator": "G. Franz",
+            "license": "Public domain"
+          }
+        },
+        {
+          "scene_id": "bertha-4",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Unterwegs ging ihnen in Wiesloch der Kraftstoff aus. Ein Tankstellennetz wie heute gab es noch nicht.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Landappbw_82205_1822_Apotheke_Stadt-Apotheke_Wiesloch_Wiesloch,_Hauptstra%C3%9Fe.jpg",
+            "asset_sha1": "1c62945be13a8ff81fc2dac4e610b4a37d53bc2d",
+            "creator": "Christina",
+            "license": "CC0"
+          }
+        },
+        {
+          "scene_id": "bertha-5",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Der Apotheker verkaufte ihr Ligroin. Das wurde eigentlich als Reinigungsmittel angeboten, konnte aber auch den Motor antreiben.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Landappbw_82205_1822_Apotheke_Stadt-Apotheke_Wiesloch_Wiesloch,_Hauptstra%C3%9Fe.jpg",
+            "asset_sha1": "1c62945be13a8ff81fc2dac4e610b4a37d53bc2d",
+            "creator": "Christina",
+            "license": "CC0"
+          }
+        },
+        {
+          "scene_id": "bertha-6",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Mit diesem Nachschub konnte die Fahrt weitergehen. Bertha Benz zeigte damit praktisch, wozu das noch skeptisch betrachtete Automobil fähig war.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
+            "asset_sha1": "b7a919b64a0b6c2141922d4d27c593ee6ec9c0c5",
+            "creator": "G. Franz",
+            "license": "Public domain"
+          }
+        },
+        {
+          "scene_id": "bertha-7",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Stadtapotheke in Wiesloch gilt deshalb heute als erste Tankstelle der Welt. Hinter der Autogeschichte stand auch eine Frau am Steuer.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Berthabenzportrait.jpg",
+            "asset_sha1": "fdd436e2eeedc5817a4c388b1af66bdc802ed859",
+            "creator": "Bühler, Mannheim",
+            "license": "Public domain"
+          }
+        }
+      ]
+    },
+    "tiktok": {
+      "sha256": "73dafef2b785d32f8bab2c5143e3d93d8fcb4e2643b5cf8639f8b7ea457aa52f",
+      "postmux_checked": true,
+      "audio_sha256": "1e19c85751bb72bfef18b32108c9c0dfabd0ddae10b220e3e84042642eda3998",
+      "scenes": [
+        {
+          "scene_id": "bertha-1",
+          "speech": {
+            "passed": true,
+            "similarity": 0.9931972789115646,
+            "transcript": " An einer Apotheke tante Bertha Benz ihr Auto. Der Treibstoff hieß Ligroin.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Landappbw_82205_1822_Apotheke_Stadt-Apotheke_Wiesloch_Wiesloch,_Hauptstra%C3%9Fe.jpg",
+            "asset_sha1": "1c62945be13a8ff81fc2dac4e610b4a37d53bc2d",
+            "creator": "Christina",
+            "license": "CC0"
+          }
+        },
+        {
+          "scene_id": "bertha-2",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Im August 1888 fuhr sie mit ihren beiden Söhnen von Mannheim nach Pforzheim, ohne ihren Mann vorher einzuweihen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Berthabenzportrait.jpg",
+            "asset_sha1": "fdd436e2eeedc5817a4c388b1af66bdc802ed859",
+            "creator": "Bühler, Mannheim",
+            "license": "Public domain"
+          }
+        },
+        {
+          "scene_id": "bertha-3",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Strecke führte über größtenteils unbefestigte Wege. Nach mehr als 12 Stunden und über 100 Kilometern kamen sie an.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
+            "asset_sha1": "b7a919b64a0b6c2141922d4d27c593ee6ec9c0c5",
+            "creator": "G. Franz",
+            "license": "Public domain"
+          }
+        },
+        {
+          "scene_id": "bertha-4",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Unterwegs ging ihnen in Wiesloch der Kraftstoff aus. Ein Tankstellennetz wie heute gab es noch nicht.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Landappbw_82205_1822_Apotheke_Stadt-Apotheke_Wiesloch_Wiesloch,_Hauptstra%C3%9Fe.jpg",
+            "asset_sha1": "1c62945be13a8ff81fc2dac4e610b4a37d53bc2d",
+            "creator": "Christina",
+            "license": "CC0"
+          }
+        },
+        {
+          "scene_id": "bertha-5",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Der Apotheker verkaufte ihr Ligroin. Das wurde eigentlich als Reinigungsmittel angeboten, konnte aber auch den Motor antreiben.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Landappbw_82205_1822_Apotheke_Stadt-Apotheke_Wiesloch_Wiesloch,_Hauptstra%C3%9Fe.jpg",
+            "asset_sha1": "1c62945be13a8ff81fc2dac4e610b4a37d53bc2d",
+            "creator": "Christina",
+            "license": "CC0"
+          }
+        },
+        {
+          "scene_id": "bertha-6",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Mit diesem Nachschub konnte die Fahrt weitergehen. Bertha Benz zeigte damit praktisch, wozu das noch skeptisch betrachtete Automobil fähig war.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
+            "asset_sha1": "b7a919b64a0b6c2141922d4d27c593ee6ec9c0c5",
+            "creator": "G. Franz",
+            "license": "Public domain"
+          }
+        },
+        {
+          "scene_id": "bertha-7",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Stadtapotheke in Wiesloch gilt deshalb heute als erste Tankstelle der Welt. Hinter der Autogeschichte stand auch eine Frau am Steuer.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Berthabenzportrait.jpg",
+            "asset_sha1": "fdd436e2eeedc5817a4c388b1af66bdc802ed859",
+            "creator": "Bühler, Mannheim",
+            "license": "Public domain"
+          }
+        }
+      ]
+    }
+  }
+}

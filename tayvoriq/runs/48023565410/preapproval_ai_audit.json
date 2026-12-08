@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "human_review_allowed": true,
+  "quality_gates_weakened": false,
+  "visual_review": {
+    "passed": true,
+    "scenes": [
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Landappbw_82205_1822_Apotheke_Stadt-Apotheke_Wiesloch_Wiesloch,_Hauptstra%C3%9Fe.jpg",
+        "asset_sha1": "1c62945be13a8ff81fc2dac4e610b4a37d53bc2d",
+        "creator": "Christina",
+        "license": "CC0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Berthabenzportrait.jpg",
+        "asset_sha1": "fdd436e2eeedc5817a4c388b1af66bdc802ed859",
+        "creator": "Bühler, Mannheim",
+        "license": "Public domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
+        "asset_sha1": "b7a919b64a0b6c2141922d4d27c593ee6ec9c0c5",
+        "creator": "G. Franz",
+        "license": "Public domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Landappbw_82205_1822_Apotheke_Stadt-Apotheke_Wiesloch_Wiesloch,_Hauptstra%C3%9Fe.jpg",
+        "asset_sha1": "1c62945be13a8ff81fc2dac4e610b4a37d53bc2d",
+        "creator": "Christina",
+        "license": "CC0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Landappbw_82205_1822_Apotheke_Stadt-Apotheke_Wiesloch_Wiesloch,_Hauptstra%C3%9Fe.jpg",
+        "asset_sha1": "1c62945be13a8ff81fc2dac4e610b4a37d53bc2d",
+        "creator": "Christina",
+        "license": "CC0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
+        "asset_sha1": "b7a919b64a0b6c2141922d4d27c593ee6ec9c0c5",
+        "creator": "G. Franz",
+        "license": "Public domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Berthabenzportrait.jpg",
+        "asset_sha1": "fdd436e2eeedc5817a4c388b1af66bdc802ed859",
+        "creator": "Bühler, Mannheim",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "audio_reports": {
+    "youtube_shorts": {
+      "passed": true,
+      "postmux_checked": true
+    },
+    "tiktok": {
+      "passed": true,
+      "postmux_checked": true
+    }
+  }
+}
