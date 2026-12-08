@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "human_review_allowed": true,
+  "quality_gates_weakened": false,
+  "visual_review": {
+    "passed": true,
+    "scenes": [
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+        "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+        "creator": "rohit gowaikar from pune, india",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+        "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+        "creator": "rohit gowaikar from pune, india",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+        "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+        "creator": "rohit gowaikar from pune, india",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Levi_Strauss_1.jpg",
+        "asset_sha1": "4df512ee66a78420e6caaf8493a6222a7d8da21b",
+        "creator": "Unknown authorUnknown author",
+        "license": "Public domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Levi_Strauss_1.jpg",
+        "asset_sha1": "4df512ee66a78420e6caaf8493a6222a7d8da21b",
+        "creator": "Unknown authorUnknown author",
+        "license": "Public domain"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+        "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+        "creator": "rohit gowaikar from pune, india",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "passed": true,
+        "final_export_checked": true,
+        "source": "wikimedia_original_photo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+        "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+        "creator": "rohit gowaikar from pune, india",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  },
+  "audio_reports": {
+    "youtube_shorts": {
+      "passed": true,
+      "postmux_checked": true
+    },
+    "tiktok": {
+      "passed": true,
+      "postmux_checked": true
+    }
+  }
+}

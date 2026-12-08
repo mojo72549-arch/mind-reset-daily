@@ -1,0 +1,332 @@
+{
+  "audio_assembly": {
+    "retained_voice": true,
+    "postmux_checked": true
+  },
+  "plan_sha256": "a414bb054880f09a78156da2af55ae94918f0b3a8b595a998f504fd84879a6d7",
+  "source_context_sha256": "e81a139e8772a254e4cd0541e75953bae967a79918bb4fa51068e3315f662de3",
+  "masters": {
+    "youtube_shorts": {
+      "sha256": "0f5c64d4bea67eb595f7869180bd6606db348337b4e1f8d61caa13298d928183",
+      "postmux_checked": true,
+      "audio_sha256": "730ce7b6d1d1c83397ec85b001f8377db63b87670a182221fb7d40100791c586",
+      "scenes": [
+        {
+          "scene_id": "jeans-1",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Nieten an deiner Jeans sollen verhindern, dass die Taschennähte aufreißen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+            "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+            "creator": "rohit gowaikar from pune, india",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "scene_id": "jeans-2",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Idee entstand für Arbeitshosen. Gerade an den Ecken der Taschen wurde der Stoff stark belastet. Dort konnten die Nähte nachgeben.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+            "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+            "creator": "rohit gowaikar from pune, india",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "scene_id": "jeans-3",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Ein Schneider verstärkte diese Stellen mit kleinen Metallnieten. So sollte die Verbindung den Belastungen besser standhalten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+            "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+            "creator": "rohit gowaikar from pune, india",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "scene_id": "jeans-4",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Für die Vermarktung tat er sich mit dem aus Bayern stammenden Stoffhändler Levi Strauss zusammen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Levi_Strauss_1.jpg",
+            "asset_sha1": "4df512ee66a78420e6caaf8493a6222a7d8da21b",
+            "creator": "Unknown authorUnknown author",
+            "license": "Public domain"
+          }
+        },
+        {
+          "scene_id": "jeans-5",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Im Mai 1873 erhielten die beiden ein amerikanisches Patent für die verstärkten Taschenöffnungen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Levi_Strauss_1.jpg",
+            "asset_sha1": "4df512ee66a78420e6caaf8493a6222a7d8da21b",
+            "creator": "Unknown authorUnknown author",
+            "license": "Public domain"
+          }
+        },
+        {
+          "scene_id": "jeans-6",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Genau dieses Detail wurde zu einem Kennzeichen der Jeans. Die kleinen Punkte waren ursprünglich also eine praktische Verstärkung für Arbeitskleidung.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+            "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+            "creator": "rohit gowaikar from pune, india",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "scene_id": "jeans-7",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Wenn du deine Jeans ansiehst, steckt an den Taschenecken ein Stück Technikgeschichte. Eine kleine Lösung für eine Naht, die halten sollte.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+            "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+            "creator": "rohit gowaikar from pune, india",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ]
+    },
+    "tiktok": {
+      "sha256": "0f5c64d4bea67eb595f7869180bd6606db348337b4e1f8d61caa13298d928183",
+      "postmux_checked": true,
+      "audio_sha256": "730ce7b6d1d1c83397ec85b001f8377db63b87670a182221fb7d40100791c586",
+      "scenes": [
+        {
+          "scene_id": "jeans-1",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Nieten an deiner Jeans sollen verhindern, dass die Taschennähte aufreißen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+            "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+            "creator": "rohit gowaikar from pune, india",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "scene_id": "jeans-2",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Die Idee entstand für Arbeitshosen. Gerade an den Ecken der Taschen wurde der Stoff stark belastet. Dort konnten die Nähte nachgeben.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+            "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+            "creator": "rohit gowaikar from pune, india",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "scene_id": "jeans-3",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Ein Schneider verstärkte diese Stellen mit kleinen Metallnieten. So sollte die Verbindung den Belastungen besser standhalten.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+            "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+            "creator": "rohit gowaikar from pune, india",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "scene_id": "jeans-4",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Für die Vermarktung tat er sich mit dem aus Bayern stammenden Stoffhändler Levi Strauss zusammen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Levi_Strauss_1.jpg",
+            "asset_sha1": "4df512ee66a78420e6caaf8493a6222a7d8da21b",
+            "creator": "Unknown authorUnknown author",
+            "license": "Public domain"
+          }
+        },
+        {
+          "scene_id": "jeans-5",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Im Mai 1873 erhielten die beiden ein amerikanisches Patent für die verstärkten Taschenöffnungen.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Levi_Strauss_1.jpg",
+            "asset_sha1": "4df512ee66a78420e6caaf8493a6222a7d8da21b",
+            "creator": "Unknown authorUnknown author",
+            "license": "Public domain"
+          }
+        },
+        {
+          "scene_id": "jeans-6",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Genau dieses Detail wurde zu einem Kennzeichen der Jeans. Die kleinen Punkte waren ursprünglich also eine praktische Verstärkung für Arbeitskleidung.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+            "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+            "creator": "rohit gowaikar from pune, india",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "scene_id": "jeans-7",
+          "speech": {
+            "passed": true,
+            "similarity": 1.0,
+            "transcript": " Wenn du deine Jeans ansiehst, steckt an den Taschenecken ein Stück Technikgeschichte. Eine kleine Lösung für eine Naht, die halten sollte.",
+            "numbers_passed": true,
+            "negations_passed": true,
+            "ending_passed": true,
+            "expected_script_prompt_used": false
+          },
+          "captions_checked": true,
+          "visual": {
+            "passed": true,
+            "final_export_checked": true,
+            "source": "wikimedia_original_photo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rivets_-_Flickr_-_flickrohit.jpg",
+            "asset_sha1": "72cd2c8466fee151b51a0306d44229bd0e0f0df9",
+            "creator": "rohit gowaikar from pune, india",
+            "license": "CC BY-SA 2.0"
+          }
+        }
+      ]
+    }
+  }
+}
